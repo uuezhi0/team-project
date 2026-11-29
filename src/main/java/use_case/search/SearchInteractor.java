@@ -8,13 +8,14 @@ import java.util.List;
 
 public class SearchInteractor implements SearchInputBoundary{
     private SearchOutputBoundary searchPresenter;
+    private API API = new API();
 
 
     public SearchInteractor(SearchOutputBoundary searchPresenter) {
         this.searchPresenter = searchPresenter;
     }
     public void execute(SearchInputData searchInputData) {
-        if(searchInputData.getTopic().equals("")) {
+        if(searchInputData.getTopic().isEmpty()) {
             searchPresenter.prepareFailView("Enter a topic to search!");
         }
         else {
@@ -30,6 +31,10 @@ public class SearchInteractor implements SearchInputBoundary{
                 }
 
                 List<Book> books = API.getByTopic((searchInputData.getTopic()), numRecords);
+                if(books == null) {
+                    searchPresenter.prepareFailView("Unable to retrieve books. Try again.");
+                    return;
+                }
                 if(books.isEmpty()) {
                     searchPresenter.prepareFailView("No books found in Robarts. Try another topic.");
                     return;
@@ -42,9 +47,10 @@ public class SearchInteractor implements SearchInputBoundary{
                 searchPresenter.prepareFailView("Number of records must be an integer.");
             }
 
-
-
         }
 
+    }
+    public void setAPI(API api) {
+        this.API = api;
     }
 }

@@ -46,7 +46,7 @@ public class AppBuilder {
 
 
     public JFrame build() {
-        final JFrame application = new JFrame("Library App");
+        final JFrame application = new JFrame("Shelf Finder");
         application.setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
         application.setSize(2000, 1500);
         application.revalidate();

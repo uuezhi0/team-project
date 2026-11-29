@@ -11,12 +11,12 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class API {
-    private static final String MARC_NS = "http://www.loc.gov/MARC21/slim";
-    private static final String BASE_LINK =
+    private final String MARC_NS = "http://www.loc.gov/MARC21/slim";
+    private final String BASE_LINK =
       "https://ca01.alma.exlibrisgroup.com/view/sru/01UTORONTO_INST?version=1.2&operation=searchRetrieve&recordSchema=marcxml&maximumRecords=50&query=";
 
 
-    public static List<Book> getByTitle(String title, int numRecords) {
+    public List<Book> getByTitle(String title, int numRecords) {
         String url = BASE_LINK + "alma.title=\"" + title + "\"";
 
         OkHttpClient client = new OkHttpClient();
@@ -41,7 +41,7 @@ public class API {
         return null;
     }
 
-    public static List<Book> getByTopic(String topic, int numRecords) {
+    public List<Book> getByTopic(String topic, int numRecords) {
         String url = BASE_LINK + "alma.subjects=\"" + topic + "\"";
 
         OkHttpClient client = new OkHttpClient();
@@ -77,7 +77,7 @@ public class API {
      * @return the List of Books from the response
      * @throws Exception If something went wrong
      */
-    public static List<Book> parse(Response response, int numRecords) throws Exception {
+    private List<Book> parse(Response response, int numRecords) throws Exception {
         DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
         factory.setNamespaceAware(true); // required!
         factory.setFeature("http://apache.org/xml/features/disallow-doctype-decl", true);
@@ -121,7 +121,7 @@ public class API {
     }
 
     // All <datafield> elements in a record with the given tag
-    static List<Element> getDataFields(Element record, String tag) {
+    private List<Element> getDataFields(Element record, String tag) {
         List<Element> result = new ArrayList<>();
         NodeList fields = record.getElementsByTagNameNS(MARC_NS, "datafield");
         for (int i = 0; i < fields.getLength(); i++) {
@@ -134,7 +134,7 @@ public class API {
     }
 
     // All subfield values with the given code inside one datafield
-    static List<String> getSubfields(Element dataField, String code) {
+    private List<String> getSubfields(Element dataField, String code) {
         List<String> result = new ArrayList<>();
         NodeList subs = dataField.getElementsByTagNameNS(MARC_NS, "subfield");
         for (int i = 0; i < subs.getLength(); i++) {
@@ -147,7 +147,7 @@ public class API {
     }
 
     // Convenience: first subfield value for tag + code, or null
-    static String getFirst(Element record, String tag, String code) {
+    private String getFirst(Element record, String tag, String code) {
         for (Element field : getDataFields(record, tag)) {
             List<String> values = getSubfields(field, code);
             if (!values.isEmpty()) return values.get(0);
@@ -156,7 +156,7 @@ public class API {
     }
 
     // controlfields (001, 005, 008) are a different element with no subfields
-    static String getControlField(Element record, String tag) {
+    private String getControlField(Element record, String tag) {
         NodeList fields = record.getElementsByTagNameNS(MARC_NS, "controlfield");
         for (int i = 0; i < fields.getLength(); i++) {
             Element f = (Element) fields.item(i);
@@ -166,7 +166,7 @@ public class API {
     }
 
     // Strip trailing MARC punctuation like " /", " :", ","
-    static String clean(String s) {
+    private String clean(String s) {
 
         return s == null ? null : s.replaceAll("[\\s/:;,.]+$", "");
     }
