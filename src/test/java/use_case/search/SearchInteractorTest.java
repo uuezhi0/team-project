@@ -36,15 +36,14 @@ public class SearchInteractorTest {
         OutputRecorder recorder = new OutputRecorder();
 
 
-        SearchInputBoundary interactor = new SearchInteractor(recorder);
+
         class FakeAPI extends API {
             @Override
             public List<Book> getByTopic(String topic, int numRecords) {
                 return new ArrayList<>(List.of(new Book("1","title", "author", "callNumber")));
             }
         }
-
-        interactor.setAPI(new FakeAPI());
+    SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPI());
 
         interactor.execute(inputData);
 
@@ -65,7 +64,7 @@ public class SearchInteractorTest {
         OutputRecorder recorder = new OutputRecorder();
 
 
-        SearchInputBoundary interactor = new SearchInteractor(recorder);
+        SearchInputBoundary interactor = new SearchInteractor(recorder, new API());
         interactor.execute(inputData);
 
         assertEquals("Number of records must be at least one.", recorder.fail);
@@ -77,7 +76,7 @@ public class SearchInteractorTest {
         OutputRecorder recorder = new OutputRecorder();
 
 
-        SearchInputBoundary interactor = new SearchInteractor(recorder);
+        SearchInputBoundary interactor = new SearchInteractor(recorder, new API());
         interactor.execute(inputData);
 
         assertEquals("Number of records must be at most 10.", recorder.fail);
@@ -89,7 +88,7 @@ public class SearchInteractorTest {
         OutputRecorder recorder = new OutputRecorder();
 
 
-        SearchInputBoundary interactor = new SearchInteractor(recorder);
+
         class FakeAPI extends API {
             @Override
             public List<Book> getByTopic(String topic, int numRecords) {
@@ -97,7 +96,7 @@ public class SearchInteractorTest {
             }
         }
 
-        interactor.setAPI(new FakeAPI());
+        SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPI());
         interactor.execute(inputData);
 
         assertEquals("Unable to retrieve books. Try again.", recorder.fail);
@@ -109,7 +108,7 @@ public class SearchInteractorTest {
         OutputRecorder recorder = new OutputRecorder();
 
 
-        SearchInputBoundary interactor = new SearchInteractor(recorder);
+
         class FakeAPI extends API {
             @Override
             public List<Book> getByTopic(String topic, int numRecords) {
@@ -117,7 +116,7 @@ public class SearchInteractorTest {
             }
         }
 
-        interactor.setAPI(new FakeAPI());
+        SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPI());
         interactor.execute(inputData);
 
         assertEquals("No books found in Robarts. Try another topic.", recorder.fail);
@@ -129,7 +128,7 @@ public class SearchInteractorTest {
         OutputRecorder recorder = new OutputRecorder();
 
 
-        SearchInputBoundary interactor = new SearchInteractor(recorder);
+        SearchInputBoundary interactor = new SearchInteractor(recorder, new API());
         interactor.execute(inputData);
 
         assertEquals("Number of records must be an integer.", recorder.fail);

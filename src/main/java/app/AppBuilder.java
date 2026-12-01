@@ -4,6 +4,7 @@ import interface_adapter.ViewManagerModel;
 import interface_adapter.search.SearchController;
 import interface_adapter.search.SearchPresenter;
 import interface_adapter.search.SearchViewModel;
+import use_case.search.APIInterface;
 import use_case.search.SearchInputBoundary;
 import use_case.search.SearchInteractor;
 import use_case.search.SearchOutputBoundary;
@@ -36,7 +37,8 @@ public class AppBuilder {
     }
     public AppBuilder addSearchUseCase() {
         final SearchOutputBoundary searchOutputBoundary = new SearchPresenter(viewManagerModel, searchViewModel);
-        final SearchInputBoundary searchInteractor = new SearchInteractor(searchOutputBoundary);
+        final APIInterface api = new API();
+        final SearchInputBoundary searchInteractor = new SearchInteractor(searchOutputBoundary, api);
 
         SearchController searchController = new SearchController(searchInteractor);
         searchView.setSearchController(searchController);

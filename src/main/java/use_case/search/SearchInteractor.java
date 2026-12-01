@@ -1,18 +1,21 @@
 package use_case.search;
 
 
-import app.API;
 import entity.Book;
 
 import java.util.List;
 
-public class SearchInteractor implements SearchInputBoundary{
+public class SearchInteractor implements SearchInputBoundary {
     private SearchOutputBoundary searchPresenter;
-    private API API = new API();
+    private APIInterface API;
 
 
-    public SearchInteractor(SearchOutputBoundary searchPresenter) {
+    public SearchInteractor(SearchOutputBoundary searchPresenter, APIInterface api) {
+
+
         this.searchPresenter = searchPresenter;
+        this.API = api;
+
     }
     public void execute(SearchInputData searchInputData) {
         if(searchInputData.getTopic().isEmpty()) {
@@ -50,7 +53,7 @@ public class SearchInteractor implements SearchInputBoundary{
         }
 
     }
-    public void setAPI(API api) {
+    public void setAPI(APIInterface api) {
         this.API = api;
     }
 }

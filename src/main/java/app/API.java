@@ -5,12 +5,14 @@ import okhttp3.OkHttpClient;
 import okhttp3.Request;
 import okhttp3.Response;
 import org.w3c.dom.*;
+import use_case.search.APIInterface;
+
 import javax.xml.parsers.*;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
-public class API {
+public class API implements APIInterface {
     private final String MARC_NS = "http://www.loc.gov/MARC21/slim";
     private final String BASE_LINK =
       "https://ca01.alma.exlibrisgroup.com/view/sru/01UTORONTO_INST?version=1.2&operation=searchRetrieve&recordSchema=marcxml&maximumRecords=50&query=";
