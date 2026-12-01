@@ -3,7 +3,7 @@ package entity;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-import java.util.Locale;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class ReadingListTest {
 
@@ -32,87 +32,87 @@ public class ReadingListTest {
 
     @Test
     void testInitialEmpty() {
-        assert readingList.getBooks().isEmpty();
+        assertTrue(readingList.getBooks().isEmpty());
     }
 
     @Test
     void testContainsExistingBook() {
         readingList.addBook(book1);
 
-        assert readingList.containsBook(book1.getId());
+        assertTrue(readingList.containsBook(book1.getId()));
     }
 
     @Test
     void testContainsNonExistingBook() {
         readingList.addBook(book1);
 
-        assert !readingList.containsBook(book2.getId());
+        assertFalse(readingList.containsBook(book2.getId()));
     }
 
     @Test
     void testAddBook() {
-        readingList.addBook(book1);
+        assertTrue(readingList.addBook(book1));
 
-        assert readingList.getBooks().size() == 1;
-        assert readingList.getBooks().get(0).equals(book1);
+        assertEquals(1, readingList.getBooks().size());
+        assertEquals(book1, readingList.getBooks().get(0));
     }
 
     @Test
     void testAddMultipleBooks() {
-        readingList.addBook(book1);
-        readingList.addBook(book2);
+        assertTrue(readingList.addBook(book1));
+        assertTrue(readingList.addBook(book2));
 
-        assert readingList.getBooks().size() == 2;
-        assert readingList.getBooks().get(0).equals(book1);
-        assert readingList.getBooks().get(1).equals(book2);
+        assertEquals(2,readingList.getBooks().size());
+        assertEquals(book1, readingList.getBooks().get(0));
+        assertEquals(book2, readingList.getBooks().get(1));
     }
 
     @Test
     void testAddExistingBook() {
         readingList.addBook(book1);
 
-        assert !readingList.addBook(book1);
-        assert readingList.getBooks().size() == 1;
+        assertFalse(readingList.addBook(book1));
+        assertEquals(1, readingList.getBooks().size());
     }
 
     @Test
     void testAddBookWithExistingId() {
         Book duplicateBook = new Book(
                 book1.getId(),
-                book1.getTitle(),
+                "The catcher in the rye / J.D. Salinger.",
                 book1.getAuthor(),
                 book1.getCallNumber()
         );
 
         readingList.addBook(book1);
 
-        assert !readingList.addBook(duplicateBook);
-        assert readingList.getBooks().size() == 1;
+        assertFalse(readingList.addBook(duplicateBook));
+        assertEquals(1, readingList.getBooks().size());
 
         // TODO: check if this test is redundant
     }
 
     @Test
     void testRemoveFromEmptyList() {
-        assert readingList.getBooks().isEmpty();
-        assert !readingList.removeBook(book1.getId());
+        assertTrue(readingList.getBooks().isEmpty());
+        assertFalse(readingList.removeBook(book1.getId()));
     }
 
     @Test
     void testRemoveExistingBook() {
         readingList.addBook(book1);
-        assert readingList.getBooks().size() == 1;
+        assertEquals(1, readingList.getBooks().size());
 
-        readingList.removeBook(book1.getId());
-        assert readingList.getBooks().isEmpty();
+        assertTrue(readingList.removeBook(book1.getId()));
+        assertTrue(readingList.getBooks().isEmpty());
     }
 
     @Test
     void testRemoveNonExistingBook() {
         readingList.addBook(book1);
-        assert !readingList.removeBook(book2.getId());
-        assert readingList.getBooks().size() == 1;
-        assert readingList.getBooks().get(0).equals(book1);
+        assertFalse(readingList.removeBook(book2.getId()));
+        assertEquals(1, readingList.getBooks().size());
+        assertEquals(book1, readingList.getBooks().get(0));
     }
 
     @Test
@@ -120,12 +120,20 @@ public class ReadingListTest {
         readingList.addBook(book1);
         readingList.addBook(book2);
 
-        assert readingList.getBooks().size() == 2;
-        assert readingList.removeBook(book1.getId());
+        assertEquals(2, readingList.getBooks().size());
+        assertTrue(readingList.removeBook(book1.getId()));
 
-        assert readingList.getBooks().size() == 1;
-        assert readingList.getBooks().get(0).equals(book2);
+        assertEquals(1, readingList.getBooks().size());
+        assertEquals(book2, readingList.getBooks().get(0));
     }
 
-    // TODO: convert to JUnit assertions
+    @Test
+    void testGetBooksReturnsCopy() {
+        // ensures when classes call getBooks method that reading list is not modified.
+        readingList.addBook(book1);
+        readingList.getBooks().clear();
+
+        assertEquals(1, readingList.getBooks().size());
+        assertEquals(book1, readingList.getBooks().get(0));
+    }
 }
