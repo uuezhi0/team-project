@@ -5,7 +5,7 @@ import okhttp3.OkHttpClient;
 import okhttp3.Request;
 import okhttp3.Response;
 import org.w3c.dom.*;
-import use_case.search.APIInterface;
+import use_case.APIInterface;
 
 import javax.xml.parsers.*;
 import java.io.IOException;
