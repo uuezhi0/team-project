@@ -62,7 +62,7 @@ public class ReadingListTest {
         assertTrue(readingList.addBook(book1));
         assertTrue(readingList.addBook(book2));
 
-        assertEquals(2,readingList.getBooks().size());
+        assertEquals(2, readingList.getBooks().size());
         assertEquals(book1, readingList.getBooks().get(0));
         assertEquals(book2, readingList.getBooks().get(1));
     }
@@ -79,7 +79,7 @@ public class ReadingListTest {
     void testAddBookWithExistingId() {
         Book duplicateBook = new Book(
                 book1.getId(),
-                "The catcher in the rye / J.D. Salinger.",
+                book1.getTitle(),
                 book1.getAuthor(),
                 book1.getCallNumber()
         );
@@ -129,7 +129,7 @@ public class ReadingListTest {
 
     @Test
     void testGetBooksReturnsCopy() {
-        // ensures when classes call getBooks method that reading list is not modified.
+        // ensures modifying returned list does not affect original list.
         readingList.addBook(book1);
         readingList.getBooks().clear();
 

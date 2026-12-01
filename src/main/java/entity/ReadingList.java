@@ -17,7 +17,7 @@ public class ReadingList {
             }
         }
 
-            return false;
+        return false;
     }
 
     public boolean addBook(Book book) {
@@ -30,9 +30,9 @@ public class ReadingList {
     }
 
     public boolean removeBook(String bookId) {
-        for (Book book : books) {
-            if (book.getId().equals(bookId)) {
-                books.remove(book);
+        for (int i = 0; i < books.size(); i++) {
+            if (books.get(i).getId().equals(bookId)) {
+                books.remove(i);
                 return true;
             }
         }
