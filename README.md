@@ -12,7 +12,7 @@ By keeping this README up-to-date,
 your team will find it easier to prepare for the final presentation
 at the end of the term.
 
-# Project Name: [PROJECT NAME]
+# Project Name: Shelf Finder
 ## Team Information
 ### Team Members
 - Emma Yuezhi Liu
@@ -33,12 +33,10 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 ### User Story 1
 “As a user I want to input a call number and see which classifications it falls under”
 ### User Story 2
-“As a user, I want to enter a call number like “PS3537” and see the Robarts books shelved there, so I can browse a section the way I would in person.”
+“As a user, I want to enter a topic like "english" and see the related Robarts books, so I can browse a section the way I would in person.”
 ### User Story 3
 “As a user, I want to see which floor a book’s call number is on, so I can go straight to the right part of the stacks.”
 ### User Story 4
-“As a user, I want to see how many copies are on the shelf right now, so I don’t make a wasted trip.”
-### User Story 5
 “As a user, I want to save books to a list that’s still there next time I open the app, so I can collect sources over several visits.”
 
 ---
@@ -91,19 +89,11 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 - The book is already in the reading list → The system says so, and the list is unchanged.
 - The list can't be stored → The system says the book wasn't saved and that the student may try again.
 
-(Add additional use cases as needed.)
----
-## Minimal Viable Product (MVP)
-| Team Member | MVP Use Case |
-|-------------|--------------|
-| Name | Use Case |
-| Name | Use Case |
-| Name | Use Case |
 ---
 ## Entities
-### Entity 1
+### Entity 1: Book
+
 ### Entity 2
-(Add additional entities as needed.)
 ---
 ## API Usage
 
@@ -149,6 +139,8 @@ E-books carry an `AVE` field instead of `AVA` and are skipped, since they aren't
 ---
 ## Design Diagrams
 ### UML Class Diagram
+[Search use case UML](https://github.com/uuezhi0/team-project/blob/main/SearchUseCaseUML.png)
+
 ### Sequence Diagrams
 ---
 ## How to Run
