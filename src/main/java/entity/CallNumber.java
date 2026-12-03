@@ -11,7 +11,7 @@ import java.util.regex.Pattern;
  * cutters ["P4", "S245515"] and remainder "2013"
  */
 
-public class CallNumber {
+public class CallNumber implements Comparable<CallNumber> {
   // Matches the start of a call number
   //  ([A-Z]{1,3})        class letters, eg "PN"
   //  \s*                 optional space, e.g. "PN 6728" or "PN6728"
@@ -22,7 +22,7 @@ public class CallNumber {
           Pattern.compile("^([A-Z]{1,3})\\s*(\\d+(\\.\\d+)?)?(.*)$");
 
   // Matches one cutter at the front of the text
-  //   \.?\s*              optional dot and space, e.g."P4" or " P4"
+  //   \.?\s*              optional dot and space, e.g. "P4" or " P4"
   //   ([A-Z])             the cutter letter
   //   (\d+)               the cutter digits
   //   (.*)                everything after, checked for another cutter
@@ -99,6 +99,7 @@ public class CallNumber {
    *
    */
   public String getCode() {
+
     return code;
   }
 
@@ -108,6 +109,7 @@ public class CallNumber {
    * @return the class letters, e.g. "PN"
    */
   public String getClassLetters () {
+
     return classLetters;
   }
 
@@ -117,6 +119,7 @@ public class CallNumber {
    * @return the class e.g 6728
    */
   public double getClassNumber() {
+
     return classNumber;
   }
 
@@ -126,6 +129,7 @@ public class CallNumber {
    * @return false for class-only class numbers like "DA" or "FC"
    */
   public boolean hasClassNumber() {
+
     return hasClassNumber;
   }
 
@@ -136,6 +140,7 @@ public class CallNumber {
    *
    */
   public List<String> getCutters() {
+
     return new ArrayList<>(cutters);
   }
 
@@ -145,9 +150,56 @@ public class CallNumber {
    * @return the remainder, or an empty string if there is none
    */
   public String getRemainder() {
+
     return remainder;
   }
 
+
+  /**
+   * Compares this call number with another in shelf order
+   *
+   * @param other the call number to compare with
+   * @return a negative number if this comes first on the shelf
+   * 0 if they are the same, or a postive nunber if this comes after
+   */
+
+  @Override
+  public  int compareTo(CallNumber other) {
+    // Step 1L compare class letters, e.g "D" , "DA < "DK"
+    int result = classLetters.compareTo(other.classLetters);
+    if (result != 0) {
+      return result;
+    }
+
+    //  Step 2: compare class numbers as numbers, so 840 < 1040
+    // (class-only values like "DA" have 0, so they come first)
+    result = Double.compare(classNumber, other.classNumber);
+    if (result != 0) {
+      return result;
+    }
+
+    // Step 3: compare cutters one pair at a time
+    // Cutter digits are decimals so "P35" < "P4" (.35 < .4)
+    // which is the same order String's compareTo gives
+    final int shared = Math.min(cutters.size(), other.cutters.size());
+    for (int i = 0; i < shared; i++) {
+      result = cutters.get(i).compareTo(other.cutters.get(i));
+      if (result != 0) {
+        return result;
+      }
+    }
+
+    // Step 4: if all shared cutters match, fewer cutters comes first
+    result = Integer.compare(cutters.size(), other.cutters.size());
+    if (result != 0) {
+      return result;
+    }
+
+    // Step 5: ;ast compare the remainder (year, volume, copy)
+    return remainder.compareTo(other.remainder);
+  }
+  @Override
+  public boolean eq
   @Override
   public String toString(){
     return code;
