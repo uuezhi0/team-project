@@ -2,6 +2,7 @@ package entity;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Objects;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -116,7 +117,7 @@ public class CallNumber implements Comparable<CallNumber> {
   /**
    * Returns the class number, or 0 if the call number has none
    *
-   * @return the class e.g 6728
+   * @return the class e.g. 6728
    */
   public double getClassNumber() {
 
@@ -160,12 +161,11 @@ public class CallNumber implements Comparable<CallNumber> {
    *
    * @param other the call number to compare with
    * @return a negative number if this comes first on the shelf
-   * 0 if they are the same, or a postive nunber if this comes after
+   * 0 if they are the same, or a positive number if this comes after
    */
-
   @Override
-  public  int compareTo(CallNumber other) {
-    // Step 1L compare class letters, e.g "D" , "DA < "DK"
+  public int compareTo(CallNumber other) {
+    // Step 1L compare class letters, e.g "D" < "DA < "DK"
     int result = classLetters.compareTo(other.classLetters);
     if (result != 0) {
       return result;
@@ -195,11 +195,41 @@ public class CallNumber implements Comparable<CallNumber> {
       return result;
     }
 
-    // Step 5: ;ast compare the remainder (year, volume, copy)
+    // Step 5: last compare the remainder (year, volume, copy)
     return remainder.compareTo(other.remainder);
   }
+
+  /**
+   * Returns whether o is a CallNumber in the same shelf position as this one
+   *
+   * @param o the object to compare with
+   * @return true if o is a CallNumber and compareTo gives 0
+   */
   @Override
-  public boolean eq
+  public boolean equals (Object o) {
+    // Step 1: same object, so equal
+    if (this == o) {
+      return true;
+    }
+
+    // Step 2: null or not a CallNumber, so not equal
+    if (!( o instanceof CallNumber)) {
+      return false;
+    }
+    // Step 3: equal exactly when compareTO says they're in the same spot
+    return compareTo((CallNumber) o) == 0;
+  }
+
+  /**
+   * Returns a hash code that matches equals: equal call numbers give the same value
+   *
+   * @return a hash code built from the same parts compareTo uses
+   */
+  @Override
+  public int hashCode() {
+    return Objects.hash(classLetters, classNumber, cutters, remainder);
+  }
+
   @Override
   public String toString(){
     return code;
