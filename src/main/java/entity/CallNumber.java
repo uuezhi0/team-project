@@ -25,11 +25,12 @@ public class CallNumber implements Comparable<CallNumber> {
   // Matches one cutter at the front of the text
   //   \.?\s*              optional dot and space, e.g. "P4" or " P4"
   //   ([A-Z])             the cutter letter
-  //   (\d+)               the cutter digits
+  //   (\d+|(?=\s|$))      the cutter digits, or none if the letter stands alone,
+  //                       e.g. the "B" in "HD 1445 B" on a range-end sign
   //   (.*)                everything after, checked for another cutter
 
   private static final Pattern CUTTER =
-          Pattern.compile("^\\.?\\s*([A-Z])(\\d+)(.*)$");
+          Pattern.compile("^\\.?\\s*([A-Z])(\\d+|(?=\\s|$))(.*)$");
   // LC call numbers have at most three cutters.
   private static final int MAX_CUTTERS = 3;
 

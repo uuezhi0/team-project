@@ -77,4 +77,24 @@ public class CallNumberTest {
     assertThrows(IllegalArgumentException.class, () -> new CallNumber("123"));
   }
 
+  @Test
+  void parsesLetterOnlyCutterFromRangeSign() {
+    CallNumber cn = new CallNumber("HD 1445 B");
+    assertEquals(List.of("B"), cn.getCutters());
+    assertEquals("", cn.getRemainder());
+  }
+
+  @Test
+  void letterOnlyCutterSortsBeforeSameLetterWithDigits() {
+    CallNumber sign = new CallNumber("HD 1445 B");
+    assertTrue(new CallNumber("HD1445 .A3").compareTo(sign) < 0);
+    assertTrue(sign.compareTo(new CallNumber("HD1445 .B5")) < 0);
+  }
+
+  @Test
+  void doesNotTreatWordAfterCuttersAsCutter() {
+    CallNumber cn = new CallNumber("QA76 .J38 SUPPL");
+    assertEquals(List.of("J38"), cn.getCutters());
+    assertEquals("SUPPL", cn.getRemainder());
+  }
 }
