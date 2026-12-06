@@ -100,27 +100,23 @@ public class API implements APIInterface {
             String mmsId = getControlField(record, "001");
             String author    = clean(getFirst(record, "100", "a"));
             String title     = clean(getFirst(record, "245", "a"));
-            String callNumber = clean(getFirst(record, "AVA", "d"));
+            // A record has one AVA field per holding (library + location)
+            // check every one, and take the call number from the Robarts holding itself
+            for (Element ava: getDataFields(record, "AVA")) {
+                String library = firstOrNull(getSubfields(ava, "b"));
+                String location = firstOrNull(getSubfields(ava, "j"));
 
-            String library = clean(getFirst(record, "AVA", "b"));
-            String location = clean(getFirst(record, "AVA", "j"));
-            String available = clean(getFirst(record, "AVA", "e"));
-
-            if(!(library == null || location == null) && library.equals("ROBARTS") && location.equals("STACKS")) {
-                result.add(new Book(mmsId, title, author, callNumber));
+                if ("ROBARTS".equals(library) && "STACKS".equals(location)) {
+                    String callNumber = clean(firstOrNull(getSubfields(ava, "d")));
+                    result.add(new Book(mmsId, title, author, callNumber));
+                    break; // one entry per book, even if Robarts has several holdings
+                }
             }
-
-//            System.out.println("author: " + author);
-//            System.out.println("title: " + title);
-//            System.out.println("call number: " + callNumber);
-//            System.out.println("mms ID: " + mmsId);
-//            System.out.println("library: " + library);
-//            System.out.println("location: " + location);
-//            System.out.println("available: " + available);
-//            System.out.println("-----------------------------------------------------------------");
         }
         return result.size() > numRecords ? result.subList(0, numRecords) : result;
     }
+
+
 
     // All <datafield> elements in a record with the given tag
     private List<Element> getDataFields(Element record, String tag) {
@@ -147,6 +143,12 @@ public class API implements APIInterface {
         }
         return result;
     }
+
+    // First element of a list, or null if it's empty
+    private String firstOrNull(List<String> values) {
+        return values.isEmpty() ? null : values.get(0);
+    }
+
 
     // Convenience: first subfield value for tag + code, or null
     private String getFirst(Element record, String tag, String code) {
