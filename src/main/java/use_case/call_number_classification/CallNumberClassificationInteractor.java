@@ -11,6 +11,13 @@ public class CallNumberClassificationInteractor {
         this.classifications = classifications;
     }
 
+    /**
+     * Finds all classifications whose ranges match the given call number.
+     *
+     * @param prefix the class letters of the call number
+     * @param number the numerical part of the call number
+     * @return a list of matching classifications, or an empty list if none match
+     */
     public List<Classification> findMatches(String prefix, double number) {
         List<Classification> matches = new ArrayList<>();
 
@@ -22,7 +29,14 @@ public class CallNumberClassificationInteractor {
         return matches;
     }
 
-
+    /**
+     * Finds all matching classifications and their parent classifications.
+     * Each classification is included only once, with parents before children.
+     *
+     * @param prefix the class letters of the call number
+     * @param number the numerical part of the call number
+     * @return a list of classifications, or an empty list if none match
+     */
     public Classification findMostSpecificMatch(String prefix, double number) {
         List<Classification> matches = findMatches(prefix, number);
 
@@ -46,6 +60,14 @@ public class CallNumberClassificationInteractor {
         return mostSpecific;
     }
 
+    /**
+     * Finds all the classifications that match a call number
+     *
+     * @param prefix the class letters of the call number
+     * @param number the numerical part of the call number
+     * @return a list containing all the classifications in order from broader to most specific,
+     *      or an empty string if the input is invalid
+     */
     public List<Classification> findAllClassifications(String prefix, double number) {
         List<Classification> result = new ArrayList<>();
         List<Classification> matches = findMatches(prefix, number);
@@ -56,6 +78,13 @@ public class CallNumberClassificationInteractor {
         return result;
     }
 
+    /**
+     * Recursively adds a classification and its ancestors to the result list.
+     * Parents are added before their children, without duplicates.
+     *
+     * @param current the classification being processed
+     * @param result the list to which classifications are added
+     */
     private void addWithParents(Classification current, List<Classification> result) {
         if (containsId(result, current.getId())){
             return;
@@ -76,6 +105,13 @@ public class CallNumberClassificationInteractor {
         }
     }
 
+    /**
+     * Checks whether a classification with the given ID is already in the list.
+     *
+     * @param result the list of classifications to search
+     * @param id the classification ID to look for
+     * @return true if the ID is present, false otherwise
+     */
     private boolean containsId(List<Classification> result, String id) {
 
         for (Classification classification : result) {
