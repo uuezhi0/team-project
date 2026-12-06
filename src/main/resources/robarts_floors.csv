@@ -9,9 +9,15 @@ floor,colour,start,end
 11,Blue,G,HD 1445 B
 11,Red,HD 1445 B,HT 151 C
 11,Yellow,HT 151 E,KZD 4326
-12,Blue,L,ND 623 C
+12,Blue,L,LT
+12,Blue,N,ND 623 C
 12,Red,ND 623 C,PG 1408.2 A
 12,Yellow,PG 1408.2 A,PM
 13,Blue,PN,PQ 8259.2 V
 13,Red,PQ 8259.3 A,PS 8595 A
-13,Yellow,PS 8595 A,ZA
+13,Yellow,PS 8595 A,PT
+13,Yellow,TR,TR
+13,Yellow,TT,TT
+13,Yellow,U,UH
+13,Yellow,V,VM
+13,Yellow,Z,ZA
