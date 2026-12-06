@@ -1,9 +1,16 @@
 package use_case.call_number_classification;
 
 import entity.Classification;
+
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
+import java.util.HashSet;
 
+/**
+ * Finds the subjects related to a call number.
+ * Checks which ranges match and finds their parent classifications.
+ */
 public class CallNumberClassificationInteractor {
     private final List<Classification> classifications;
 
@@ -73,7 +80,8 @@ public class CallNumberClassificationInteractor {
         List<Classification> matches = findMatches(prefix, number);
 
         for (Classification match : matches) {
-            addWithParents(match, result);
+            Set<String> visited = new HashSet<>();
+            addWithParents(match, result, visited);
         }
         return result;
     }
@@ -84,10 +92,16 @@ public class CallNumberClassificationInteractor {
      *
      * @param current the classification being processed
      * @param result the list to which classifications are added
+     * @param visited the IDs already visited in the current search
      */
-    private void addWithParents(Classification current, List<Classification> result) {
+    private void addWithParents(Classification current, List<Classification> result, Set<String> visited) {
         if (containsId(result, current.getId())){
             return;
+        }
+
+        // Check if this classification was already visited
+        if (!visited.add(current.getId())) {
+            throw new IllegalStateException("Cycle found in classifications: " + current.getId());
         }
 
         String parentId = current.getParentId();
@@ -95,7 +109,7 @@ public class CallNumberClassificationInteractor {
         if (parentId != null && !parentId.isEmpty()) {
             for  (Classification classification : classifications) {
                 if (classification.getId().equals(parentId)) {
-                    addWithParents(classification, result);
+                    addWithParents(classification, result, visited);
                     break;
                 }
             }

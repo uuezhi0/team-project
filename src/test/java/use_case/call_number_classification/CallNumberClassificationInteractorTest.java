@@ -201,4 +201,45 @@ public class CallNumberClassificationInteractorTest {
         ));
     }
 
+
+    @Test
+    void testFindAllClassificationsWithCycle() {
+        // Create two classifications that point to each other
+        Classification classificationA = new Classification(
+                "QA70-90",
+                "QA",
+                70,
+                90,
+                "Classification A",
+                "QA20-60",
+                false,
+                false
+        );
+
+        Classification classificationB = new Classification(
+                "QA20-60",
+                "QA",
+                20,
+                60,
+                "Classification B",
+                "QA70-90",
+                false,
+                false
+        );
+
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(
+                        List.of(classificationA, classificationB)
+                );
+
+        // Check that a cycle causes an exception
+        IllegalStateException exception = assertThrows(
+                IllegalStateException.class,
+                () -> interactor.findAllClassifications("QA", 75)
+        );
+
+        assertTrue(exception.getMessage().contains("Cycle found"));
+    }
+
+
 }
