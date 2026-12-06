@@ -98,14 +98,42 @@ public class FindFloorInteractorTest {
 
     @Test
     void wordWithoutClassNumberIsInvalid() {
-        // "HELLO" parses as letters "HEL" with no number, which no book has
+        // "HELLO" is rejected by CallNumber: letters with no class number must stand alone
         assertTrue(run("hello").error.contains("not a valid"));
     }
 
-    @Test
-    void callNumberInGapBetweenSectionsIsUnknown() {
+     @Test
+    void callNumberInGapBetweenSectionsGoesToEarlierSection() {
         // Between the Red end (HT 151 C) and the Yellow start (HT 151 E)
         final RecordingPresenter presenter = run("HT151 .D4");
+        assertNull(presenter.error);
+        assertEquals(11, presenter.success.getFloor());
+        assertEquals("Red", presenter.success.getColour());
+    }
+
+    @Test
+    void callNumberOnSharedBoundaryGoesToEarlierSection() {
+        // Blue ends and Red starts at "HD 1445 B"
+        assertEquals("Blue", run("HD1445 .B").success.getColour());
+    }
+
+    @Test
+    void callNumberJustAfterSharedBoundaryGoesToLaterSection() {
+        assertEquals("Red", run("HD1445 .C2").success.getColour());
+    }
+
+    @Test
+    void callNumberBeforeFirstSectionIsUnknown() {
+        // Floor 11 starts at "G"; F comes before it
+        final RecordingPresenter presenter = run("F1001 .A1");
+        assertNull(presenter.success);
+        assertTrue(presenter.error.contains("ask at a library service desk"));
+    }
+
+    @Test
+    void callNumberPastLastSectionIsUnknown() {
+        // After the Yellow end (KZD 4326), with no section after it
+        final RecordingPresenter presenter = run("KZD5000 .A1");
         assertNull(presenter.success);
         assertTrue(presenter.error.contains("ask at a library service desk"));
     }
