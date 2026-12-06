@@ -1962,12 +1962,316 @@ DU810-819,DU,810,819,Samoan Islands,DU520-950,false,false
 DX101-301,DX,101,301,History of Romanies,D,false,false
 E,E,,,History of America,,false,false
 E11-143,E,11,143,America,E,false,false
+E11-29,E,11,29,General,E11-143,false,false
+E29,E,29,29,Elements in the population,E11-29,false,false
+E31-49.2,E,31,49.2,North America,E11-143,false,false
+E51-73,E,51,73,Pre-Columbian America. The Indians,E11-143,false,false
+E75-99,E,75,99,Indians of North America,E11-143,false,false
+E81-83,E,81,83,Indian wars,E75-99,false,false
+E99,E,99,99,Indian tribes and cultures,E75-99,false,false
+E101-135,E,101,135,Discovery of America and early explorations,E11-143,false,false
+E103-110,E,103,110,Pre-Columbian period,E101-135,false,false
+E111-120,E,111,120,Columbus,E101-135,false,false
+E121-135,E,121,135,Post-Columbian period. El Dorado,E101-135,false,false
+E141-143,E,141,143,Descriptive accounts of America. Earliest to 1810,E11-143,false,false
 E151-904,E,151,904,United States,E,false,false
+E151-889,E,151,889,United States,E151-904,false,false
+E151-169.12,E,151,169.12,General,E151-889,false,false
+E171-183.9,E,171,183.9,History,E151-889,false,false
+E171-180,E,171,180,General,E171-183.9,false,false
+E173,E,173,173,Sources and documents,E171-180,false,false
+E175-175.7,E,175,175.7,Historiography,E171-180,false,false
+E176-176.8,E,176,176.8,Biography,E171-180,false,false
+E179.5,E,179.5,179.5,Historical geography,E171-180,false,false
+E181,E,181,181,Military history,E171-183.9,false,false
+E182,E,182,182,Naval history,E171-183.9,false,false
+E183-183.3,E,183,183.3,Political history,E171-183.9,false,false
+E183.7-183.9,E,183.7,183.9,Diplomatic history. Foreign and general relations.,E151-889,false,false
+E183.8,E,183.8,183.8,Relations with individual countries,E183.7-183.9,false,false
+E184-185.98,E,184,185.98,Elements in the population,E151-889,false,false
+E184.5-185.98,E,184.5,185.98,Afro-Americans,E184-185.98,false,false
+E185.2-185.89,E,185.2,185.89,Status and development since emancipation,E184.5-185.98,false,false
+E185.96-185.98,E,185.96,185.98,Biography. Genealogy,E184.5-185.98,false,false
+E186-199,E,186,199,Colonial history (1607-1775),E151-889,false,false
+E186-189,E,186,189,General,E186-199,false,false
+E191-199,E,191,199,By period,E186-199,false,false
+E191,E,191,191,1607-1689,E191-199,false,false
+E195-199,E,195,199,1689-1775,E191-199,false,false
+E196,E,196,196,King William's War. 1689-1697,E195-199,false,false
+E197,E,197,197,Queen Anne's War. 1702-1713,E195-199,false,false
+E198,E,198,198,King George's War. 1744-1748,E195-199,false,false
+E199,E,199,199,French and Indian War. 1755-1763,E195-199,false,false
+E201-298,E,201,298,The Revolution. 1775-1783,E151-889,false,false
+E300-453,E,300,453,Revolution to the Civil War. 1775/1783-1861,E151-889,false,false
+E300-302.6,E,300,302.6,General,E300-453,false,false
+E302,E,302,302,Collected works of American statemen,E300-302.6,false,false
+E302.1,E,302.1,302.1,Political history,E300-302.6,false,false
+E302.5-302.6,E,302.5,302.6,Biography (Late eighteenth century),E300-302.6,false,false
+E303-440.5,E,303,440.5,By period,E300-453,false,false
+E303-309,E,303,309,1775-1789. The Confederation. 1783-1789,E303-440.5,false,false
+E310-337,E,310,337,1789-1809. Constitutional period,E303-440.5,false,false
+E310.7,E,310.7,310.7,Diplomatic history. Foreign and general relations,E310-337,false,false
+E311-320,E,311,320,Washington's administrations. 1789-1797,E310-337,false,false
+E321-330,E,321,330,John Adams' administration. 1797-1801,E310-337,false,false
+E323,E,323,323,Troubles with France. 1796-1800,E321-330,false,false
+E331-337,E,331,337,Jefferson's administrations. 1801-1809,E310-337,false,false
+E333,E,333,333,Purchase of Louisiana. 1803,E331-337,false,false
+E335,E,335,335,War with Tripoli. 1801-1805,E331-337,false,false
+E336-336.5,E,336,336.5,Neutral trade and its restrictions. 1800-1810,E331-337,false,false
+E337.5,E,337.5,337.5,Nineteenth century (General),E303-440.5,false,false
+E337.8-400,E,337.8,400,Early nineteenth century. 1801/1809-1845,E303-440.5,false,false
+E337.8-340,E,337.8,340,General,E337.8-400,false,false
+E337.8,E,337.8,337.8,Collected works of American statesmen,E337.8-340,false,false
+E339-340,E,339,340,Biography,E337.8-340,false,false
+E341-370,E,341,370,Madison's administrations. 1809-1817,E337.8-400,false,false
+E351.5-364.9,E,351.5,364.9,War of 1812,E341-370,false,false
+E365,E,365,365,War with Algeria. 1815,E341-370,false,false
+E371-375,E,371,375,Monroe's administrations. 1817-1825,E337.8-400,false,false
+E373,E,373,373,Missouri Compromise. 1820,E371-375,false,false
+E374,E,374,374,Diplomatic history. Foreign relations,E371-375,false,false
+E376-380,E,376,380,John Quincy Adams' administration. 1825-1829,E337.8-400,false,false
+E381-385,E,381,385,Jackson's administrations. 1829-1837,E337.8-400,false,false
+E384.3,E,384.3,384.3,Nullification,E381-385,false,false
+E386-390,E,386,390,Van Buren's administration. 1837-1841,E337.8-400,false,false
+E391-392,E,391,392,William H. Harrison's administration. March 4-April 4. 1841,E337.8-400,false,false
+E396-400,E,396,400,Tyler's administration. April 4. 1841-1845,E337.8-400,false,false
+E398,E,398,398,Northeastern boundary disputes. 1783-1845,E396-400,false,false
+E401-415.2,E,401,415.2,Mexican War. 1846-1848,E303-440.5,false,false
+E408,E,408,408,Mexican cessions of 1848,E401-415.2,false,false
+E415.6-440.5,E,415.6,440.5,Middle nineteenth century. 1845/1848-1861,E303-440.5,false,false
+E415.6-415.9,E,415.6,415.9,General,E415.6-440.5,false,false
+E415.6,E,415.6,415.6,Collected works of American statesmen,E415.6-415.9,false,false
+E415.8-415.9,E,415.8,415.9,Biography,E415.6-415.9,false,false
+E416-420,E,416,420,Polk's administration. 1845-1849,E415.6-440.5,false,false
+E421-423,E,421,423,Taylor's administiration. 1849-July 9. 1850,E415.6-440.5,false,false
+E423,E,423,423,Slavery question. 1849-1853,E421-423,false,false
+E426-430,E,426,430,Fillmore's administration. July 9. 1850-1853,E415.6-440.5,false,false
+E431-435,E,431,435,Pierce's administration. 1853-1857,E415.6-440.5,false,false
+E433,E,433,433,Slavery question. 1853-1857,E431-435,false,false
+E436-440.5,E,436,440.5,Buchanan's administration. 1857-1861,E415.6-440.5,false,false
+E438,E,438,438,Slavery question. 1857-1861,E436-440.5,false,false
+E440.5,E,440.5,440.5,State of the country. November 1860-March 4. 1861,E436-440.5,false,false
+E441-453,E,441,453,Slavery in the United States. Antislavery movements,E300-453,false,false
+E456-655,E,456,655,Civil War period. 1861-1865,E151-889,false,false
+E456-459,E,456,459,Lincoln's administrations. 1861-April 15. 1865,E456-655,false,false
+E461-655,E,461,655,The Civil War. 1861-1865,E456-655,false,false
+E482-489,E,482,489,Confederate States of America,E456-655,false,false
+E491-586,E,491,586,Armies. Troops,E456-655,false,false
+E591-600,E,591,600,Naval history,E456-655,false,false
+E660-738,E,660,738,Late nineteenth century. 1865-1900,E151-889,false,false
+E660-664,E,660,664,General,E660-738,false,false
+E660,E,660,660,Collected works of American statesmen,E660-664,false,false
+E661.7,E,661.7,661.7,Diplomatic history. Foreign and general relations,E660-664,false,false
+E663-664,E,663,664,Biography,E660-664,false,false
+E666-670,E,666,670,Andrew Johnson's administration. April 15. 1865-1869,E660-738,false,false
+E668,E,668,668,Reconstruction. 1865-1877,E666-670,false,false
+E669,E,669,669,Purchase of Alaska. 1867,E666-670,false,false
+E671-680,E,671,680,Grant's administrations. 1869-1877,E660-738,false,false
+E681-685,E,681,685,Hayes' administration. 1877-1881,E660-738,false,false
+E686-687.9,E,686,687.9,Garfield's administration. March 4-September 19. 1881,E660-738,false,false
+E691-695,E,691,695,Arthur's administration. September 19. 1881-1885,E660-738,false,false
+E696-700,E,696,700,Cleveland's first administration. 1885-1889,E660-738,false,false
+E701-705,E,701,705,Benjamin Harrison's administration. 1889-1893,E660-738,false,false
+E706-710,E,706,710,Cleveland's second administration. 1893-1897,E660-738,false,false
+E711-738,E,711,738,McKinley's first administration. 1897-1901,E660-738,false,false
+E713,E,713,713,Annexation in 1898 of Hawaii. the Philippines. and Puerto Rico,E711-738,false,false
+E714-735,E,714,735,War of 1898 (Spanish-American War),E711-738,false,false
+E740-837.7,E,740,837.7,Twentieth century,E151-889,false,false
+E740-749,E,740,749,General,E740-837.7,false,false
+E740.5,E,740.5,740.5,Sources and documents,E740-749,false,false
+E742.5,E,742.5,742.5,Collected works of American statesmen,E740-749,false,false
+E743-743.5,E,743,743.5,Political history,E740-749,false,false
+E743.5,E,743.5,743.5,Un-American activities,E743-743.5,false,false
+E744-744.5,E,744,744.5,Diplomatic history. Foreign and general relations,E740-749,false,false
+E745,E,745,745,Military history,E740-749,false,false
+E746,E,746,746,Naval history,E740-749,false,false
+E747-748,E,747,748,Biography,E740-749,false,false
+E751,E,751,751,McKinley's second administration. March 4-September 14. 1901,E740-837.7,false,false
+E756-760,E,756,760,Theodore Roosevelt's administrations. September 14. 1901-1909,E740-837.7,false,false
+E761-765,E,761,765,Taft's administration. 1909-1913,E740-837.7,false,false
+E766-783,E,766,783,Wilson's administrations. 1913-1921,E740-837.7,false,false
+E768,E,768,768,Purchase of Danish West Indies (Virgin Islands). 1917,E766-783,false,false
+E780,E,780,780,Internal history during World War I,E766-783,false,false
+E784-805,E,784,805,"1919-1933. Harding-Coolidge-Hoover era. ""The twenties""",E740-837.7,false,false
+E785-786,E,785,786,Harding's administration. 1921-August 2. 1923,E784-805,false,false
+E791-796,E,791,796,Coolidge's administration. August 2. 1923-1929,E784-805,false,false
+E801-805,E,801,805,Hoover's administration. 1919-1933,E784-805,false,false
+E806-812,E,806,812,Franklin Delano Roosevelt's administrations. 1933-April 12. 1945,E740-837.7,false,false
+E813-816,E,813,816,Truman's administrations. April 12. 1945-1953,E740-837.7,false,false
+E835-837.7,E,835,837.7,Eisenhower's administrations. 1953-1961,E740-837.7,false,false
+E838-889,E,838,889,Later twentieth century. 1961-2000,E151-889,false,false
+E838-840.8,E,838,840.8,General,E838-889,false,false
+E838.3,E,838.3,838.3,Sources and documents,E838-840.8,false,false
+E839.5-839.8,E,839.5,839.8,Political history,E838-840.8,false,false
+E839.8,E,839.8,839.8,Un-American activities,E839.5-839.8,false,false
+E840-840.2,E,840,840.2,Diplomatic history. Foreign and general relations,E838-840.8,false,false
+E840.6-840.8,E,840.6,840.8,Biography (General),E838-840.8,false,false
+E841-843,E,841,843,Kennedy's administration. 1961-November 22. 1963,E838-889,false,false
+E842.9,E,842.9,842.9,Assassination. funeral. memorial services. etc.,E841-843,false,false
+E846-851,E,846,851,Johnson's administrations. November 22. 1963-1969,E838-889,false,false
+E855-861,E,855,861,Nixon's administrations. 1969-August 9. 1974,E838-889,false,false
+E860-861,E,860,861,Watergate Affair. Resignation,E855-861,false,false
+E865-868,E,865,868,Ford's administration. August 9. 1974-1977,E838-889,false,false
+E872-875,E,872,875,Carter's administration. 1977-1981,E838-889,false,false
+E876-880,E,876,880,Reagan's administrations. 1981-1989,E838-889,false,false
+E877.3,E,877.3,877.3,Assassination attempt,E876-880,false,false
+E881-884,E,881,884,George H. W. Bush's administration. 1989-1993,E838-889,false,false
+E885-889,E,885,889,Clinton's administrations. 1993-2001,E838-889,false,false
+E895-904,E,895,904,Twenty-first century,E151-904,false,false
+E902-904,E,902,904,George W. Bush's administrations. 2001-2009,E895-904,false,false
+E907-909,E,907,909,Barack Obama's administration. 2009-,E895-904,false,false
 F,F,,,Local history of the United States and British. Dutch. French and Latin America,,false,false
 F1-975,F,1,975,United States local history,F,false,false
+F1-15,F,1,15,New England,F1-975,false,false
+F16-30,F,16,30,Maine,F1-15,false,false
+F31-45,F,31,45,New Hampshire,F1-15,false,false
+F46-60,F,46,60,Vermont,F1-15,false,false
+F61-75,F,61,75,Massachusetts,F1-15,false,false
+F76-90,F,76,90,Rhode Island,F1-15,false,false
+F91-105,F,91,105,Connecticut,F1-15,false,false
+F106,F,106,106,Atlantic coast. Middle Atlantic States,F1-975,false,false
+F116-130,F,116,130,New York,F106,false,false
+F131-145,F,131,145,New Jersey,F106,false,false
+F146-160,F,146,160,Pennsylvania,F106,false,false
+F161-175,F,161,175,Delaware,F106,false,false
+F176-190,F,176,190,Maryland,F106,false,false
+F191-205,F,191,205,District of Columbia. Washington,F106,false,false
+F206-220,F,206,220,The South. South Atlantic States,F1-975,false,false
+F221-235,F,221,235,Virginia,F206-220,false,false
+F236-250,F,236,250,West Virginia,F206-220,false,false
+F251-265,F,251,265,North Carolina,F206-220,false,false
+F266-280,F,266,280,South Carolina,F206-220,false,false
+F281-295,F,281,295,Georgia,F206-220,false,false
+F296-301,F,296,301,Gulf States. West Florida,F1-975,false,false
+F306-320,F,306,320,Florida,F296-301,false,false
+F321-335,F,321,335,Alabama,F296-301,false,false
+F336-350,F,336,350,Mississippi,F296-301,false,false
+F350.5-355,F,350.5,355,Mississippi River and Valley. Middle West,F296-301,false,false
+F366-380,F,366,380,Louisiana,F296-301,false,false
+F381-395,F,381,395,Texas,F296-301,false,false
+F396,F,396,396,Old Southwest. Lower Mississippi Valley,F1-975,false,false
+F406-420,F,406,420,Arkansas,F396,false,false
+F431-445,F,431,445,Tennessee,F396,false,false
+F446-460,F,446,460,Kentucky,F396,false,false
+F461-475,F,461,475,Missouri,F396,false,false
+F476-485,F,476,485,Old Northwest. Northwest Territory,F1-975,false,false
+F486-500,F,486,500,Ohio,F476-485,false,false
+F516-520,F,516,520,Ohio River and Valley,F476-485,false,false
+F521-535,F,521,535,Indiana,F476-485,false,false
+F536-550,F,536,550,Illinois,F476-485,false,false
+F550.5-553.2,F,550.5,553.2,The Lake region. Great Lakes,F476-485,false,false
+F561-575,F,561,575,Michigan,F476-485,false,false
+F576-590,F,576,590,Wisconsin,F476-485,false,false
+F590.3-596.3,F,590.3,596.3,The West. Trans-Mississippi Region. Great Plains,F1-975,false,false
+F597,F,597,597,The Northwest,F590.3-596.3,false,false
+F598,F,598,598,Missouri River and Valley,F590.3-596.3,false,false
+F601-615,F,601,615,Minnesota,F590.3-596.3,false,false
+F616-630,F,616,630,Iowa,F590.3-596.3,false,false
+F631-645,F,631,645,North Dakota,F590.3-596.3,false,false
+F646-660,F,646,660,South Dakota,F590.3-596.3,false,false
+F661-675,F,661,675,Nebraska,F590.3-596.3,false,false
+F676-690,F,676,690,Kansas,F590.3-596.3,false,false
+F691-705,F,691,705,Oklahoma,F590.3-596.3,false,false
+F721-722,F,721,722,Rocky Mountains. Yellowstone National Park,F1-975,false,false
+F726-740,F,726,740,Montana,F721-722,false,false
+F741-755,F,741,755,Idaho,F721-722,false,false
+F756-770,F,756,770,Wyoming,F721-722,false,false
+F771-785,F,771,785,Colorado,F721-722,false,false
+F786-790,F,786,790,New Southwest. Colorado River. Canyon. and Valley,F1-975,false,false
+F791-805,F,791,805,New Mexico,F786-790,false,false
+F806-820,F,806,820,Arizona,F786-790,false,false
+F821-835,F,821,835,Utah,F786-790,false,false
+F836-850,F,836,850,Nevada,F786-790,false,false
+F850.5-851.5,F,850.5,851.5,Pacific States,F1-975,false,false
+F851.7,F,851.7,851.7,Cascade Range,F850.5-851.5,false,false
+F852-854,F,852,854,Pacific Northwest. Columbia River and Valley. Northwest boundary since 1846,F850.5-851.5,false,false
+F856-870,F,856,870,California,F850.5-851.5,false,false
+F871-885,F,871,885,Oregon,F850.5-851.5,false,false
+F886-900,F,886,900,Washington,F850.5-851.5,false,false
+F901-951,F,901,951,Alaska,F850.5-851.5,false,false
+F951,F,951,951,Bering Sea and Aleutian Islands,F901-951,false,false
+F965,F,965,965,The territories of the United States (General),F1-975,false,false
+F970,F,970,970,Insular possessions of the United States (General),F1-975,false,false
+F975,F,975,975,Central American. West Indian. and other countries protected by and having close political affiliations with the United States (General),F1-975,false,false
 F1001-1145.2,F,1001,1145.2,British America,F,false,false
+F1001-1035,F,1001,1035,General,F1001-1145.2,false,false
+F1035.8,F,1035.8,1035.8,Maritime provinces. Atlantic coast of Canada,F1001-1145.2,false,false
+F1036-1040,F,1036,1040,Nova Scotia. Acadia,F1035.8,false,false
+F1041-1045,F,1041,1045,New Brunswick,F1035.8,false,false
+F1046-1049.7,F,1046,1049.7,Prince Edward Island,F1035.8,false,false
+F1050,F,1050,1050,St. Lawrence Gulf. River and Valley (General),F1001-1145.2,false,false
+F1051-1055,F,1051,1055,Quebec,F1050,false,false
+F1056-1059.7,F,1056,1059.7,Ontario,F1050,false,false
+F1060-1060.97,F,1060,1060.97,Canadian Northwest. Northwest Territories,F1001-1145.2,false,false
+F1061-1065,F,1061,1065,Manitoba,F1060-1060.97,false,false
+F1067,F,1067,1067,Assiniboia,F1060-1060.97,false,false
+F1070-1074.7,F,1070,1074.7,Saskatchewan,F1060-1060.97,false,false
+F1075-1080,F,1075,1080,Alberta,F1060-1060.97,false,false
+F1086-1089.7,F,1086,1089.7,British Columbia,F1060-1060.97,false,false
+F1090,F,1090,1090,Rocky Mountains of Canada,F1060-1060.97,false,false
+F1090.5,F,1090.5,1090.5,Arctic regions,F1060-1060.97,false,false
+F1091-1095.5,F,1091,1095.5,Yukon,F1060-1060.97,false,false
+F1096-1100.5,F,1096,1100.5,Mackenzie,F1060-1060.97,false,false
+F1101-1105.7,F,1101,1105.7,Franklin,F1060-1060.97,false,false
+F1106-1110.5,F,1106,1110.5,Keewatin,F1060-1060.97,false,false
+F1121-1139,F,1121,1139,Newfoundland,F1001-1145.2,false,false
+F1135-1139,F,1135,1139,Labrador,F1121-1139,false,false
+F1140,F,1140,1140,The Labrador Peninsula,F1001-1145.2,false,false
+F1141-1145.2,F,1141,1145.2,Nunavut,F1001-1145.2,false,false
 F1170,F,1170,1170,French America,F,false,false
 F1201-3799,F,1201,3799,Latin America. Spanish America,F,false,false
+F1201-1392,F,1201,1392,Mexico,F1201-3799,false,false
+F1218.5-1221,F,1218.5,1221,Antiquities. Indians,F1201-1392,false,false
+F1401-1419,F,1401,1419,Latin America (General),F1201-3799,false,false
+F1421-1440,F,1421,1440,Central America,F1201-3799,false,false
+F1435-1435.3,F,1435,1435.3,Mayas,F1421-1440,false,false
+F1441-1457,F,1441,1457,Belize,F1421-1440,false,false
+F1461-1477,F,1461,1477,Guatemala,F1421-1440,false,false
+F1481-1497,F,1481,1497,Salvador (El Salvador),F1421-1440,false,false
+F1501-1517,F,1501,1517,Honduras,F1421-1440,false,false
+F1521-1537,F,1521,1537,Nicaragua,F1421-1440,false,false
+F1541-1557,F,1541,1557,Costa Rica,F1421-1440,false,false
+F1561-1577,F,1561,1577,Panama,F1421-1440,false,false
+F1569.C2,F,1569,1569,Canal Zone. Panama Canal,F1561-1577,false,false
+F1601-1629,F,1601,1629,West Indies,F1201-3799,false,false
+F1630-1640,F,1630,1640,Bermudas,F1601-1629,false,false
+F1650-1660,F,1650,1660,Bahamas,F1601-1629,false,false
+F1741-1991,F,1741,1991,Greater Antilles,F1601-1629,false,false
+F1751-1854.9,F,1751,1854.9,Cuba,F1741-1991,false,false
+F1788-1788.22,F,1788,1788.22,Communist regime,F1751-1854.9,false,false
+F1861-1896,F,1861,1896,Jamaica,F1741-1991,false,false
+F1900-1941,F,1900,1941,Haiti (Island). Hispaniola,F1741-1991,false,false
+F1912-1930,F,1912,1930,Haiti (Republic),F1900-1941,false,false
+F1931-1941,F,1931,1941,Dominican Republic,F1900-1941,false,false
+F1951-1983,F,1951,1983,Puerto Rico,F1741-1991,false,false
+F1991,F,1991,1991,Navassa,F1741-1991,false,false
+F2001-2151,F,2001,2151,Lesser Antilles,F1601-1629,false,false
+F2006,F,2006,2006,Leeward islands,F2001-2151,false,false
+F2011,F,2011,2011,Windward Islands,F2001-2151,false,false
+F2016,F,2016,2016,Islands along Venezuela coast,F2001-2151,false,false
+F2033-2129,F,2033,2129,Individual islands,F2001-2151,false,false
+F2131-2133,F,2131,2133,British West Indies,F2001-2151,false,false
+F2136,F,2136,2136,Virgin Islands of the United States,F2001-2151,false,false
+F2141,F,2141,2141,Netherlands West Indies. Dutch West Indies,F2001-2151,false,false
+F2151,F,2151,2151,French West Indies,F2001-2151,false,false
+F2155-2191,F,2155,2191,Caribbean area. Caribbean Sea,F1201-3799,false,false
+F2201-3799,F,2201,3799,South America,F1201-3799,false,false
+F2201-2239,F,2201,2239,General,F2201-3799,false,false
+F2251-2299,F,2251,2299,Colombia,F2201-3799,false,false
+F2301-2349,F,2301,2349,Venezuela,F2201-3799,false,false
+F2351,F,2351,2351,Guiana,F2201-3799,false,false
+F2361-2391,F,2361,2391,Guyana. British Guiana,F2351,false,false
+F2401-2431,F,2401,2431,Surinam,F2351,false,false
+F2441-2471,F,2441,2471,French Guiana,F2351,false,false
+F2501-2659,F,2501,2659,Brazil,F2201-3799,false,false
+F2661-2699,F,2661,2699,Paraguay,F2201-3799,false,false
+F2701-2799,F,2701,2799,Uruguay,F2201-3799,false,false
+F2801-3021,F,2801,3021,Argentina,F2201-3799,false,false
+F3031-3031.5,F,3031,3031.5,Falkland Islands,F2201-3799,false,false
+F3051-3285,F,3051,3285,Chile,F2201-3799,false,false
+F3301-3359,F,3301,3359,Bolivia,F2201-3799,false,false
+F3401-3619,F,3401,3619,Peru,F2201-3799,false,false
+F3701-3799,F,3701,3799,Ecuador,F2201-3799,false,false
 FC1-4350,FC,1,4350,History of Canada,F,false,false
 G,G,,,Geography. Anthropology. Recreation,,false,false
 G1-9980,G,1,9980,Geography (General). Atlases. Maps,G,false,false
