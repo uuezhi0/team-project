@@ -1,4 +1,951 @@
 id,prefix,start,end,subject,parentId,obsoleteStart,obsoleteEnd
+A,A,,,General works,,false,false
+AC1-999,AC,1,999,Collections. Series. Collected works,A,false,false
+AC1-195,AC,1,195,Collections of monographs. Essays,AC1-999,false,false
+AC1-8,AC,1,8,American and English,AC1-195,false,false
+AC9-195,AC,9,195,Other languages,AC1-195,false,false
+AC200,AC,200,200,Collections for Jewish readers,AC1-999,false,false
+AC801-895,AC,801,895,Inaugural and program dissertations,AC1-999,false,false
+AC901-995,AC,901,995,Pamphlet collections,AC1-999,false,false
+AC999,AC,999,999,Scrapbooks,AC1-999,false,false
+AE1-(90),AE,1,90,Encyclopedias,A,false,true
+AE5-(90),AE,5,90,By language,AE1-(90),false,true
+AG2-600,AG,2,600,Dictionaries and other general reference works,A,false,false
+AI1-21,AI,1,21,Indexes,A,false,false
+AM1-(501),AM,1,501,Museums. Collectors and collecting,A,false,true
+AM10-100,AM,10,100,By country,AM1-(501),false,false
+AM111-160,AM,111,160,Museology. Museum methods. Technique,AM1-(501),false,false
+AM200-(501),AM,200,501,Collectors and collecting,AM1-(501),false,true
+AP1-(271),AP,1,271,Periodicals,A,false,true
+AP101-115,AP,101,115,Humorous periodicals,AP1-(271),false,false
+AP200-230,AP,200,230,Juvenile periodicals,AP1-(271),false,false
+AP(250)-(265),AP,250,265,Periodicals for women,AP1-(271),true,true
+AP(270)-(271),AP,270,271,Periodicals for Blacks,AP1-(271),true,true
+AS1-945,AS,1,945,Academies and learned societies,A,false,false
+AS2.5-4,AS,2.5,4,International associations. Congresses. Conferences,AS1-945,false,false
+AS11-785,AS,11,785,By region or country,AS1-945,false,false
+AY10-2001,AY,10,2001,Yearbooks. Almanacs. Directories,A,false,false
+AY10-29,AY,10,29,Annuals,AY10-2001,false,false
+AY30-1730,AY,30,1730,Almanacs,AY10-2001,false,false
+AY2001,AY,2001,2001,Directories. General works on the compilation of directories,AY10-2001,false,false
+AZ(20)-999,AZ,20,999,History of scholarship and learning. The humanities,A,true,false
+AZ101-(181),AZ,101,181,Philosophy. Theory,AZ(20)-999,false,true
+AZ191-193,AZ,191,193,Evaluation,AZ(20)-999,false,false
+AZ200-361,AZ,200,361,History,AZ(20)-999,false,false
+AZ501-908,AZ,501,908,By region or country,AZ(20)-999,false,false
+B,B,,,Philosophy. Psychology. Religion,,false,false
+B1-5802,B,1,5802,Philosophy (General),B,false,false
+B69-99,B,69,99,General works,B1-5802,false,false
+B108-5802,B,108,5802,By period,B1-5802,false,false
+B108-708,B,108,708,Ancient,B108-5802,false,false
+B720-765,B,720,765,Medieval,B108-5802,false,false
+B770-785,B,770,785,Renaissance,B108-5802,false,false
+B790-5802,B,790,5802,Modern,B108-5802,false,false
+B808-849,B,808,849,Special topics and schools of philosophy,B790-5802,false,false
+B850-5739,B,850,5739,By region or country,B790-5802,false,false
+B5800-5802,B,5800,5802,By religion,B790-5802,false,false
+BC1-199,BC,1,199,Logic,B,false,false
+BC11-39,BC,11,39,History,BC1-199,false,false
+BC25-39,BC,25,39,By period,BC11-39,false,false
+BC60-99,BC,60,99,General works,BC1-199,false,false
+BC171-199,BC,171,199,Special topics,BC1-199,false,false
+BD10-701,BD,10,701,Speculative philosophy,B,false,false
+BD10-41,BD,10,41,General philosophical works,BD10-701,false,false
+BD95-131,BD,95,131,Metaphysics,BD10-701,false,false
+BD143-237,BD,143,237,Epistemology. Theory of knowledge,BD10-701,false,false
+BD240-260,BD,240,260,Methodology,BD10-701,false,false
+BD300-450,BD,300,450,Ontology,BD10-701,false,false
+BD493-701,BD,493,701,Cosmology,BD10-701,false,false
+BF1-2055,BF,1,2055,Psychology,B,false,false
+BF1-990,BF,1,990,Psychology,BF1-2055,false,false
+BF38-64,BF,38,64,Philosophy. Relation to other topics,BF1-990,false,false
+BF173-175.5,BF,173,175.5,Psychoanalysis,BF1-990,false,false
+BF176-176.5,BF,176,176.5,Psychological tests and testing,BF1-990,false,false
+BF180-198.7,BF,180,198.7,Experimental psychology,BF1-990,false,false
+BF203,BF,203,203,Gestalt psychology,BF1-990,false,false
+BF207-209,BF,207,209,Psychotropic drugs and other substances,BF1-990,false,false
+BF231-299,BF,231,299,Sensation. Aesthesiology,BF1-990,false,false
+BF309-499,BF,309,499,Consciousness. Cognition,BF1-990,false,false
+BF501-505,BF,501,505,Motivation,BF1-990,false,false
+BF511-593,BF,511,593,Affection. Feeling. Emotion,BF1-990,false,false
+BF608-635,BF,608,635,Will. Volition. Choice. Control,BF1-990,false,false
+BF636-637,BF,636,637,Applied psychology,BF1-990,false,false
+BF638-648,BF,638,648,New Thought. Menticulture,BF1-990,false,false
+BF660-685,BF,660,685,Comparative psychology. Animal and human psychology,BF1-990,false,false
+BF692-692.5,BF,692,692.5,Psychology of sex. Sexual behavior,BF1-990,false,false
+BF697-697.5,BF,697,697.5,Differential psychology. Individuality. Self,BF1-990,false,false
+BF698-698.9,BF,698,698.9,Personality,BF1-990,false,false
+BF699-711,BF,699,711,Genetic psychology,BF1-990,false,false
+BF712-724.85,BF,712,724.85,Developmental psychology,BF1-990,false,false
+BF725-727,BF,725,727,Class psychology,BF1-990,false,false
+BF795-839,BF,795,839,Temperament. Character,BF1-990,false,false
+BF839.8-885,BF,839.8,885,Physiognomy. Phrenology,BF1-990,false,false
+BF889-905,BF,889,905,Graphology. Study of handwriting,BF1-990,false,false
+BF908-940,BF,908,940,The hand. Palmistry,BF1-990,false,false
+BF1001-1389,BF,1001,1389,Parapsychology,BF1-2055,false,false
+BF1001-1045,BF,1001,1045,Psychic research. Psychology of the conscious,BF1001-1389,false,false
+BF1048-1108,BF,1048,1108,Hallucinations. Sleep. Dreaming. Visions,BF1001-1389,false,false
+BF1111-1156,BF,1111,1156,Hypnotism. Suggestion. Mesmerism. Subliminal projection,BF1001-1389,false,false
+BF1161-1171,BF,1161,1171,Telepathy. Mind reading. Thought transference,BF1001-1389,false,false
+BF1228-1389,BF,1228,1389,Spiritualism,BF1001-1389,false,false
+BF1404-2055,BF,1404,2055,Occult sciences,BF1-2055,false,false
+BF1444-1486,BF,1444,1486,Ghosts. Apparitions. Hauntings,BF1404-2055,false,false
+BF1501-1562,BF,1501,1562,Demonology. Satanism. Possession,BF1404-2055,false,false
+BF1562.5-1584,BF,1562.5,1584,Witchcraft,BF1404-2055,false,false
+BF1585-1623,BF,1585,1623,Magic. Hermetics. Necromancy,BF1404-2055,false,false
+BF1651-1729,BF,1651,1729,Astrology,BF1404-2055,false,false
+BF1745-1779,BF,1745,1779,Oracles. Sibyls. Divinations,BF1404-2055,false,false
+BF1783-1815,BF,1783,1815,Seers. Prophets. Prophecies,BF1404-2055,false,false
+BF1845-1891,BF,1845,1891,Fortune-telling,BF1404-2055,false,false
+BF2050-2055,BF,2050,2055,Human-alien encounters. Contact between humans and extraterrestrials,BF1404-2055,false,false
+BH1-301,BH,1,301,Aesthetics,B,false,false
+BH81-208,BH,81,208,History,BH1-301,false,false
+BH301,BH,301,301,Special topics,BH1-301,false,false
+BJ1-2195,BJ,1,2195,Ethics,B,false,false
+BJ1-1725,BJ,1,1725,Ethics,BJ1-2195,false,false
+BJ71-1185,BJ,71,1185,History and general works,BJ1-1725,false,false
+BJ1188-1295,BJ,1188,1295,Religious ethics,BJ1-1725,false,false
+BJ1298-1335,BJ,1298,1335,Evolutionary and genetic ethics,BJ1-1725,false,false
+BJ1365-1385,BJ,1365,1385,Positivist ethics,BJ1-1725,false,false
+BJ1388,BJ,1388,1388,Socialist ethics,BJ1-1725,false,false
+BJ1390-1390.5,BJ,1390,1390.5,Communist ethics,BJ1-1725,false,false
+BJ1392,BJ,1392,1392,Totalitarian ethics,BJ1-1725,false,false
+BJ1395,BJ,1395,1395,Feminist ethics,BJ1-1725,false,false
+BJ1518-1697,BJ,1518,1697,Individual ethics. Character. Virtue,BJ1-1725,false,false
+BJ1725,BJ,1725,1725,Ethics of social groups. Classes. Professional ethics,BJ1-1725,false,false
+BJ1801-2195,BJ,1801,2195,Social usages. Etiquette,BJ1-2195,false,false
+BJ2021-2078,BJ,2021,2078,Etiquette of entertaining,BJ1801-2195,false,false
+BJ2139-2156,BJ,2139,2156,Etiquette of travel,BJ1801-2195,false,false
+BJ2195,BJ,2195,2195,Telephone etiquette,BJ1801-2195,false,false
+BL1-2790,BL,1,2790,Religions. Mythology. Rationalism,B,false,false
+BL1-50,BL,1,50,Religion (General),BL1-2790,false,false
+BL51-65,BL,51,65,Philosophy of religion. Psychology of religion. Religion in relation to other subjects,BL1-2790,false,false
+BL70-71,BL,70,71,Sacred books (General),BL1-2790,false,false
+BL71.5-73,BL,71.5,73,Biography,BL1-2790,false,false
+BL74-99,BL,74,99,Religions of the world,BL1-2790,false,false
+BL175-265,BL,175,265,Natural theology,BL1-2790,false,false
+BL175-190,BL,175,190,General,BL175-265,false,false
+BL200,BL,200,200,Theism,BL175-265,false,false
+BL205-216,BL,205,216,Nature and attributes of Deity,BL175-265,false,false
+BL217,BL,217,217,Polytheism,BL175-265,false,false
+BL218,BL,218,218,Dualism,BL175-265,false,false
+BL220,BL,220,220,Pantheism,BL175-265,false,false
+BL221,BL,221,221,Monotheism,BL175-265,false,false
+BL224-227,BL,224,227,Creation. Theory of the earth,BL175-265,false,false
+BL239-265,BL,239,265,Religion and science,BL175-265,false,false
+BL270,BL,270,270,Unity and plurality,BL1-2790,false,false
+BL290,BL,290,290,The soul,BL1-2790,false,false
+BL300-325,BL,300,325,The myth. Comparative mythology,BL1-2790,false,false
+BL350-385,BL,350,385,Classification of religions,BL1-2790,false,false
+BL410,BL,410,410,Religions in relation to one another,BL1-2790,false,false
+BL425-490,BL,425,490,Religious doctrines (General),BL1-2790,false,false
+BL430,BL,430,430,Origins of religion,BL425-490,false,false
+BL435-457,BL,435,457,Nature worship,BL425-490,false,false
+BL458,BL,458,458,Women in comparative religion,BL425-490,false,false
+BL460,BL,460,460,Sex worship. Phallicism,BL425-490,false,false
+BL465-470,BL,465,470,Worship of human beings,BL425-490,false,false
+BL473-490,BL,473,490,Other,BL425-490,false,false
+BL500-547,BL,500,547,Eschatology,BL1-2790,false,false
+BL550-619,BL,550,619,Worship. Cultus,BL1-2790,false,false
+BL624-629.5,BL,624,629.5,Religious life,BL1-2790,false,false
+BL630-(632.5),BL,630,632.5,Religious organization,BL1-2790,false,true
+BL660-2680,BL,660,2680,History and principles of religions,BL1-2790,false,false
+BL660,BL,660,660,Indo-European. Aryan,BL660-2680,false,false
+BL685,BL,685,685,Ural-Altaic,BL660-2680,false,false
+BL687,BL,687,687,Mediterranean region,BL660-2680,false,false
+BL689-980,BL,689,980,European. Occidental,BL660-2680,false,false
+BL700-820,BL,700,820,Classical (Etruscan/Greek/Roman),BL689-980,false,false
+BL830-875,BL,830,875,Germanic and Norse,BL689-980,false,false
+BL900-980,BL,900,980,Other European,BL689-980,false,false
+BL1000-2370,BL,1000,2370,Asian. Oriental,BL660-2680,false,false
+BL1000-1035,BL,1000,1035,General,BL1000-2370,false,false
+BL1050,BL,1050,1050,Northern and Central Asia,BL1000-2370,false,false
+BL1055,BL,1055,1055,Southern and Eastern Asia,BL1000-2370,false,false
+BL1060,BL,1060,1060,Southwestern Asia. Asia Minor. Levant,BL1000-2370,false,false
+BL1100-1295,BL,1100,1295,Hinduism,BL1000-2370,false,false
+BL1100-1107.5,BL,1100,1107.5,General,BL1100-1295,false,false
+BL1108.2-1108.7,BL,1108.2,1108.7,Religious education,BL1100-1295,false,false
+BL1109.2-1109.7,BL,1109.2,1109.7,Antiquities. Archaeology. Inscriptions,BL1100-1295,false,false
+BL1111-1143.2,BL,1111,1143.2,Sacred books. Sources,BL1100-1295,false,false
+BL1112.2-1137.5,BL,1112.2,1137.5,Vedic texts,BL1111-1143.2,false,false
+BL1140.2-1140.4,BL,1140.2,1140.4,Puranas,BL1111-1143.2,false,false
+BL1141.2-1142.6,BL,1141.2,1142.6,Tantric texts,BL1111-1143.2,false,false
+BL1145-1146,BL,1145,1146,Hindu literature,BL1100-1295,false,false
+BL1153.7-1168,BL,1153.7,1168,By region or country,BL1100-1295,false,false
+BL1212.32-1215,BL,1212.32,1215,Doctrines. Theology,BL1100-1295,false,false
+BL1216-1225,BL,1216,1225,Hindu pantheon. Deities,BL1100-1295,false,false
+BL1225.2-1243.58,BL,1225.2,1243.58,Religious life,BL1100-1295,false,false
+BL1243.72-1243.78,BL,1243.72,1243.78,Monasteries. Temples,BL1100-1295,false,false
+BL1271.2-1295,BL,1271.2,1295,Modifications. Sects,BL1100-1295,false,false
+BL1284.5-1289.592,BL,1284.5,1289.592,Vaishnavism,BL1271.2-1295,false,false
+BL1300-1380,BL,1300,1380,Jainism,BL1000-2370,false,false
+BL1310-1314.2,BL,1310,1314.2,Sacred books. Sources,BL1300-1380,false,false
+BL1315-1317,BL,1315,1317,Jain literature,BL1300-1380,false,false
+BL1375.3-1375.7,BL,1375.3,1375.7,Jaina pantheon. Deities,BL1300-1380,false,false
+BL1376-1378.85,BL,1376,1378.85,Forms of worship,BL1300-1380,false,false
+BL1379-1380,BL,1379,1380,Modifications,BL1300-1380,false,false
+BL1500-1590,BL,1500,1590,Zoroastrianism (Mazdeism). Parseeism,BL1000-2370,false,false
+BL1595,BL,1595,1595,Yezidis,BL1000-2370,false,false
+BL1600-1695,BL,1600,1695,Semitic religions,BL1000-2370,false,false
+BL1600-1605,BL,1600,1605,General,BL1600-1695,false,false
+BL1610,BL,1610,1610,Aramean,BL1600-1695,false,false
+BL1615-1616,BL,1615,1616,Sumerian,BL1600-1695,false,false
+BL1620-1625,BL,1620,1625,Assyro-Babylonian,BL1600-1695,false,false
+BL1630,BL,1630,1630,Chaldean,BL1600-1695,false,false
+BL1635,BL,1635,1635,Harranian. Pseudo-Sabian,BL1600-1695,false,false
+BL1640-1645,BL,1640,1645,Syrian. Palestinian. Samaritan,BL1600-1695,false,false
+BL1650,BL,1650,1650,Hebrew,BL1600-1695,false,false
+BL1660-1665,BL,1660,1665,Phoenician. Carthaginian,BL1600-1695,false,false
+BL1670-1672,BL,1670,1672,Canaanite,BL1600-1695,false,false
+BL1675,BL,1675,1675,Moabite. Philistine,BL1600-1695,false,false
+BL1680-1685,BL,1680,1685,Arabian (except Islam),BL1600-1695,false,false
+BL1695,BL,1695,1695,Druses,BL1600-1695,false,false
+BL1710,BL,1710,1710,Ethiopian,BL1000-2370,false,false
+BL1750-2350,BL,1750,2350,By region or country,BL1000-2370,false,false
+BL1790-1975,BL,1790,1975,China,BL1750-2350,false,false
+BL1830-1883,BL,1830,1883,Confucianism,BL1790-1975,false,false
+BL1899-1942.85,BL,1899,1942.85,Taoism,BL1790-1975,false,false
+BL2000-2032,BL,2000,2032,India,BL1750-2350,false,false
+BL2017-2018.7,BL,2017,2018.7,Sikhism,BL2000-2032,false,false
+BL2195-2228,BL,2195,2228,Japan,BL1750-2350,false,false
+BL2216-2227.8,BL,2216,2227.8,Shinto,BL2195-2228,false,false
+BL2230-2240,BL,2230,2240,Korea,BL1750-2350,false,false
+BL2390-2490,BL,2390,2490,African,BL660-2680,false,false
+BL2420-2460,BL,2420,2460,Egyptian,BL2390-2490,false,false
+BL2500-2592,BL,2500,2592,American,BL660-2680,false,false
+BL2600-2630,BL,2600,2630,Pacific Ocean islands. Oceania,BL660-2680,false,false
+BL2670,BL,2670,2670,Arctic regions,BL660-2680,false,false
+BL2700-2790,BL,2700,2790,Rationalism,BL1-2790,false,false
+BM1-990,BM,1,990,Judaism,B,false,false
+BM1-449,BM,1,449,General,BM1-990,false,false
+BM70-135,BM,70,135,Study and teaching,BM1-449,false,false
+BM150-449,BM,150,449,History,BM1-449,false,false
+BM201-449,BM,201,449,By region or country,BM150-449,false,false
+BM480-488.8,BM,480,488.8,Pre-Talmudic Jewish literature (non-Biblical),BM1-990,false,false
+BM495-532,BM,495,532,Sources of Jewish religion. Rabbinical literature,BM1-990,false,false
+BM497-509,BM,497,509,Talmudic literature,BM495-532,false,false
+BM497-497.8,BM,497,497.8,Mishnah,BM497-509,false,false
+BM498-498.8,BM,498,498.8,Palestinian Talmud,BM497-509,false,false
+BM499-504.7,BM,499,504.7,Babylonian Talmud,BM497-509,false,false
+BM507-507.5,BM,507,507.5,Baraita,BM497-509,false,false
+BM508-508.5,BM,508,508.5,Tosefta,BM497-509,false,false
+BM510-518,BM,510,518,Midrash,BM495-532,false,false
+BM520-523.7,BM,520,523.7,Halacha,BM495-532,false,false
+BM525-526,BM,525,526,Cabala,BM495-532,false,false
+BM529,BM,529,529,Jewish tradition,BM495-532,false,false
+BM534-538,BM,534,538,Relation of Judaism to special subject fields,BM1-990,false,false
+BM534-536,BM,534,536,Religions,BM534-538,false,false
+BM545-582,BM,545,582,Principles of Judaism (General),BM1-990,false,false
+BM585-585.4,BM,585,585.4,Controversial works against the Jews,BM1-990,false,false
+BM590-591,BM,590,591,Jewish works against Christianity and Islam,BM1-990,false,false
+BM600-645,BM,600,645,Dogmatic Judaism,BM1-990,false,false
+BM646,BM,646,646,Heresy. Heresies,BM1-990,false,false
+BM648,BM,648,648,Apologetics,BM1-990,false,false
+BM650-747,BM,650,747,Practical Judaism,BM1-990,false,false
+BM651-652.7,BM,651,652.7,Priests. Rabbis,BM650-747,false,false
+BM653-653.7,BM,653,653.7,Congregations. Synagogues,BM650-747,false,false
+BM654-655.6,BM,654,655.6,The tabernacle. The temple,BM650-747,false,false
+BM656-657,BM,656,657,Forms of worship,BM650-747,false,false
+BM660-679,BM,660,679,Liturgy and ritual,BM650-747,false,false
+BM690-695,BM,690,695,Festivals and fasts,BM650-747,false,false
+BM700-720,BM,700,720,Rites and customs,BM650-747,false,false
+BM723-729,BM,723,729,Jewish way of life. Spiritual life. Mysticism. Personal religion. Moral theology,BM650-747,false,false
+BM730-747,BM,730,747,Preaching. Homiletics,BM650-747,false,false
+BM750-755,BM,750,755,Biography,BM1-990,false,false
+BM900-990,BM,900,990,Samaritans,BM1-990,false,false
+BP1-610,BP,1,610,Islam. Bahai Faith. Theosophy,B,false,false
+BP1-253,BP,1,253,Islam,BP1-610,false,false
+BP1-68,BP,1,68,General,BP1-253,false,false
+BP42-48,BP,42,48,Study and teaching,BP1-68,false,false
+BP50-68,BP,50,68,History,BP1-68,false,false
+BP70-80,BP,70,80,Biography,BP1-253,false,false
+BP75-77.75,BP,75,77.75,Muhammad (Prophet) d. 632,BP70-80,false,false
+BP87-89,BP,87,89,Islamic literature,BP1-253,false,false
+BP100-(157),BP,100,157,Sacred books,BP1-253,false,true
+BP100-134,BP,100,134,Koran,BP100-(157),false,false
+BP128.15-129.83,BP,128.15,129.83,Special parts and chapters,BP100-134,false,false
+BP130-134,BP,130,134,Works about the Koran,BP100-134,false,false
+BP135-136.9,BP,135,136.9,Hadith literature. Traditions. Sunna,BP100-(157),false,false
+BP137-137.5,BP,137,137.5,Koranic and other Islamic legends,BP100-(157),false,false
+BP160-165,BP,160,165,General works on Islam,BP1-253,false,false
+BP165.5,BP,165.5,165.5,Dogma (Aqa'id),BP1-253,false,false
+BP166-166.94,BP,166,166.94,Theology (Kalam),BP1-253,false,false
+BP167.5,BP,167.5,167.5,Heresy. Heresies. Heretics,BP1-253,false,false
+BP168,BP,168,168,Apostasy from Islam,BP1-253,false,false
+BP169,BP,169,169,Works against Islam and the Koran,BP1-253,false,false
+BP170,BP,170,170,Works in defense of Islam. Islamic apologetics,BP1-253,false,false
+BP170.2,BP,170.2,170.2,Benevolent work. Social work. Welfare work,BP1-253,false,false
+BP170.3-170.5,BP,170.3,170.5,Missionary work of Islam,BP1-253,false,false
+BP171-173,BP,171,173,Relation of Islam to other religions,BP1-253,false,false
+BP173.25-173.45,BP,173.25,173.45,Islamic sociology,BP1-253,false,false
+BP174-190,BP,174,190,The practice of Islam,BP1-253,false,false
+BP176-181,BP,176,181,The five duties of a Moslem. Pillars of Islam,BP174-190,false,false
+BP182,BP,182,182,Jihad (Holy War),BP174-190,false,false
+BP184-184.9,BP,184,184.9,Religious ceremonies. Rites,BP174-190,false,false
+BP186-186.97,BP,186,186.97,Special days and seasons. Fasts. Feasts. Festivals. Relics,BP174-190,false,false
+BP187-187.9,BP,187,187.9,Shrines. Sacred places,BP174-190,false,false
+BP188-190,BP,188,190,Islamic religious life,BP174-190,false,false
+BP188.2-188.3,BP,188.2,188.3,Devotional literature,BP188-190,false,false
+BP188.45-189.65,BP,188.45,189.65,Sufism. Mysticism. Dervishes,BP188-190,false,false
+BP189.68-189.7,BP,189.68,189.7,Monasticism,BP188-190,false,false
+BP191-253,BP,191,253,Branches. Sects,BP1-253,false,false
+BP192-194.9,BP,192,194.9,Shiites,BP191-253,false,false
+BP221-223,BP,221,223,Black Muslims,BP191-253,false,false
+BP232,BP,232,232,Moorish Science Temple of America,BP191-253,false,false
+BP251-253,BP,251,253,Nurculuk,BP191-253,false,false
+BP300-395,BP,300,395,Bahai Faith,BP1-610,false,false
+BP500-585,BP,500,585,Theosophy,BP1-610,false,false
+BP595-597,BP,595,597,Anthroposophy,BP1-610,false,false
+BP600-610,BP,600,610,Other beliefs and movements,BP1-610,false,false
+BQ1-9800,BQ,1,9800,Buddhism,B,false,false
+BQ1-10,BQ,1,10,Periodicals. Yearbooks (General),BQ1-9800,false,false
+BQ12-93,BQ,12,93,Societies. Councils. Associations. Clubs,BQ1-9800,false,false
+BQ96-99,BQ,96,99,Financial institutions. Trusts,BQ1-9800,false,false
+BQ100-102,BQ,100,102,Congresses. Conferences (General),BQ1-9800,false,false
+BQ104-105,BQ,104,105,Directories (General),BQ1-9800,false,false
+BQ107-109,BQ,107,109,Museums. Exhibitions,BQ1-9800,false,false
+BQ115-126,BQ,115,126,General collections. Collected works,BQ1-9800,false,false
+BQ128,BQ,128,128,Encyclopedias (General),BQ1-9800,false,false
+BQ130,BQ,130,130,Dictionaries (General),BQ1-9800,false,false
+BQ133,BQ,133,133,Terminology,BQ1-9800,false,false
+BQ135,BQ,135,135,Questions and answers. Maxims (General),BQ1-9800,false,false
+BQ141-209,BQ,141,209,Religious education (General),BQ1-9800,false,false
+BQ210-219,BQ,210,219,Research,BQ1-9800,false,false
+BQ221-249,BQ,221,249,Antiquities. Archaeology,BQ1-9800,false,false
+BQ240-244,BQ,240,244,Literary discoveries,BQ221-249,false,false
+BQ246-249,BQ,246,249,Inscriptions,BQ221-249,false,false
+BQ251-799,BQ,251,799,History,BQ1-9800,false,false
+BQ800-829,BQ,800,829,Persecutions,BQ1-9800,false,false
+BQ840-999,BQ,840,999,Biography,BQ1-9800,false,false
+BQ840-858,BQ,840,858,Collective,BQ840-999,false,false
+BQ860-999,BQ,860,999,Individual,BQ840-999,false,false
+BQ860-939,BQ,860,939,Gautama Buddha,BQ860-999,false,false
+BQ940-999,BQ,940,999,Other,BQ860-999,false,false
+BQ1001-1045,BQ,1001,1045,Buddhist literature,BQ1-9800,false,false
+BQ1100-3340,BQ,1100,3340,Tripitaka (Canonical literature),BQ1-9800,false,false
+BQ4000-4060,BQ,4000,4060,General works,BQ1-9800,false,false
+BQ4061-4570,BQ,4061,4570,Doctrinal and systematic Buddhism,BQ1-9800,false,false
+BQ4180-4565,BQ,4180,4565,Special doctrines,BQ4061-4570,false,false
+BQ4570,BQ,4570,4570,Special topics and relations to special subjects,BQ4061-4570,false,false
+BQ4600-4610,BQ,4600,4610,Relation to other religious and philosophical systems,BQ1-9800,false,false
+BQ4620-4905,BQ,4620,4905,Buddhist pantheon,BQ1-9800,false,false
+BQ4911-5720,BQ,4911,5720,Practice of Buddhism. Forms of worship,BQ1-9800,false,false
+BQ4965-5030,BQ,4965,5030,Ceremonies and rites. Ceremonial rules,BQ4911-5720,false,false
+BQ5035-5065,BQ,5035,5065,Hymns. Chants. Recitations,BQ4911-5720,false,false
+BQ5070-5075,BQ,5070,5075,Altar. Liturgical objects. Ornaments. Memorials,BQ4911-5720,false,false
+BQ5080-5085,BQ,5080,5085,Vestments. Altar cloths,BQ4911-5720,false,false
+BQ5090-5095,BQ,5090,5095,Liturgical functions,BQ4911-5720,false,false
+BQ5100-5125,BQ,5100,5125,Symbols and symbolism,BQ4911-5720,false,false
+BQ5130-5137,BQ,5130,5137,Temple. Temple organization,BQ4911-5720,false,false
+BQ5140-5355,BQ,5140,5355,Buddhist ministry. Priesthood. Organization,BQ4911-5720,false,false
+BQ5251-5305,BQ,5251,5305,Education and training,BQ5140-5355,false,false
+BQ5310-5350,BQ,5310,5350,Preaching,BQ5140-5355,false,false
+BQ5360-5680,BQ,5360,5680,Religious life,BQ4911-5720,false,false
+BQ5485-5530,BQ,5485,5530,Precepts for laymen,BQ5360-5680,false,false
+BQ5535-5594,BQ,5535,5594,Devotional literature. Meditations. Prayers,BQ5360-5680,false,false
+BQ5595-5633,BQ,5595,5633,Devotion. Meditation. Prayer,BQ5360-5680,false,false
+BQ5635-5675,BQ,5635,5675,Spiritual life. Mysticism. Enlightenment. Perfection,BQ5360-5680,false,false
+BQ5700-5720,BQ,5700,5720,Festivals. Days and seasons,BQ4911-5720,false,false
+BQ5725-5845,BQ,5725,5845,Folklore,BQ1-9800,false,false
+BQ5821-5845,BQ,5821,5845,Miracle literature,BQ5725-5845,false,false
+BQ5851-5899,BQ,5851,5899,Benevolent work. Social work. Welfare work,BQ1-9800,false,false
+BQ5901-5975,BQ,5901,5975,Missionary work,BQ1-9800,false,false
+BQ6001-6160,BQ,6001,6160,Monasticism and monastic life Samgha (Order),BQ1-9800,false,false
+BQ6200-6240,BQ,6200,6240,Asceticism. Hermits. Wayfaring life,BQ1-9800,false,false
+BQ6300-6388,BQ,6300,6388,Monasteries. Temples. Shrines. Sites,BQ1-9800,false,false
+BQ6400-6495,BQ,6400,6495,Pilgrims and pilgrimages,BQ1-9800,false,false
+BQ7001-9800,BQ,7001,9800,Modifications. Schools,BQ1-9800,false,false
+BQ7100-7285,BQ,7100,7285,Theravada (Hinayana) Buddhism,BQ7001-9800,false,false
+BQ7300-7529,BQ,7300,7529,Mahayana Buddhism,BQ7001-9800,false,false
+BQ7530-7950,BQ,7530,7950,Tibetan Buddhism (Lamaism),BQ7001-9800,false,false
+BQ7960-7989,BQ,7960,7989,Bonpo (Sect),BQ7001-9800,false,false
+BQ8000-9800,BQ,8000,9800,Special modifications. Sects,BQ7001-9800,false,false
+BQ8500-8769,BQ,8500,8769,Pure Land Buddhism,BQ8000-9800,false,false
+BQ8900-9099,BQ,8900,9099,Tantric Buddhism,BQ8000-9800,false,false
+BQ9250-9519,BQ,9250,9519,Zen Buddhism,BQ8000-9800,false,false
+BR1-1725,BR,1,1725,Christianity,B,false,false
+BR60-67,BR,60,67,Early Christian literature. Fathers of the Church,BR1-1725,false,false
+BR115,BR,115,115,Christianity in relation to special subjects,BR1-1725,false,false
+BR130-133.5,BR,130,133.5,Christian antiquities. Archaeology. Museums,BR1-1725,false,false
+BR140-1510,BR,140,1510,History,BR1-1725,false,false
+BR160-481,BR,160,481,By period,BR140-1510,false,false
+BR160-275,BR,160,275,Early and medieval,BR160-481,false,false
+BR280,BR,280,280,Renaissance. Renaissance and Reformation,BR160-481,false,false
+BR290-481,BR,290,481,Modern period,BR160-481,false,false
+BR323.5-334.2,BR,323.5,334.2,Martin Luther,BR290-481,false,false
+BR500-1510,BR,500,1510,By region or country,BR140-1510,false,false
+BR1600-1609,BR,1600,1609,Persecution. Martyrs,BR1-1725,false,false
+BR1609.5,BR,1609.5,1609.5,Dissent,BR1-1725,false,false
+BR1610,BR,1610,1610,Tolerance and toleration,BR1-1725,false,false
+BR1615-1617,BR,1615,1617,Liberalism,BR1-1725,false,false
+BR1620,BR,1620,1620,Sacrilege (History),BR1-1725,false,false
+BR1690-1725,BR,1690,1725,Biography,BR1-1725,false,false
+BS1-2970,BS,1,2970,The Bible,B,false,false
+BS11-115,BS,11,115,Early versions,BS1-2970,false,false
+BS125-355,BS,125,355,Modern texts and versions,BS1-2970,false,false
+BS125-198,BS,125,198,English,BS125-355,false,false
+BS199-313,BS,199,313,Other European languages,BS125-355,false,false
+BS315-355,BS,315,355,Non-European languages,BS125-355,false,false
+BS315,BS,315,315,Asian languages,BS315-355,false,false
+BS325,BS,325,325,African languages,BS315-355,false,false
+BS335,BS,335,335,Languages of Oceania and Australasia,BS315-355,false,false
+BS345,BS,345,345,American Indian languages,BS315-355,false,false
+BS350,BS,350,350,Mixed languages,BS315-355,false,false
+BS355,BS,355,355,Artificial languages,BS315-355,false,false
+BS410-680,BS,410,680,Works about the Bible,BS1-2970,false,false
+BS500-534.8,BS,500,534.8,Criticism and interpretation,BS410-680,false,false
+BS535-537,BS,535,537,The Bible as literature,BS410-680,false,false
+BS546-558,BS,546,558,Bible stories. Paraphrases of Bible stories. The Bible story,BS410-680,false,false
+BS569-580,BS,569,580,Men and women and children of the Bible,BS410-680,false,false
+BS580,BS,580,580,Individual Old Testament characters,BS569-580,false,false
+BS585-613,BS,585,613,Study and teaching,BS410-680,false,false
+BS647-649,BS,647,649,Prophecy,BS410-680,false,false
+BS650-667,BS,650,667,Bible and science,BS410-680,false,false
+BS670-672,BS,670,672,Bible and social sciences,BS410-680,false,false
+BS701-1830,BS,701,1830,Old Testament,BS1-2970,false,false
+BS705-815,BS,705,815,Early versions,BS701-1830,false,false
+BS825-1013,BS,825,1013,Modern texts and versions,BS701-1830,false,false
+BS1091-1099,BS,1091,1099,Selections. Quotations,BS701-1830,false,false
+BS1110-1199,BS,1110,1199,Works about the Old Testament,BS701-1830,false,false
+BS1160-1191.5,BS,1160,1191.5,Criticism and interpretation,BS1110-1199,false,false
+BS1200-1830,BS,1200,1830,Special parts of the Old Testament,BS701-1830,false,false
+BS1901-2970,BS,1901,2970,New Testament,BS1-2970,false,false
+BS1937-2020,BS,1937,2020,Early texts and versions,BS1901-2970,false,false
+BS2025-2213,BS,2025,2213,Modern texts and versions,BS1901-2970,false,false
+BS2260-2269,BS,2260,2269,Selections. Quotations,BS1901-2970,false,false
+BS2280-2545,BS,2280,2545,Works about the New Testament,BS1901-2970,false,false
+BS2350-2393,BS,2350,2393,Criticism and interpretation,BS2280-2545,false,false
+BS2415-2417,BS,2415,2417,The teachings of Jesus,BS2280-2545,false,false
+BS2430-2520,BS,2430,2520,Men and women and children of the New Testament,BS2280-2545,false,false
+BS2525-2544,BS,2525,2544,Study and teaching,BS2280-2545,false,false
+BS2547-2970,BS,2547,2970,Special parts of the New Testament,BS1901-2970,false,false
+BS2640-2765.6,BS,2640,2765.6,Epistles of Paul,BS2547-2970,false,false
+BT10-1480,BT,10,1480,Doctrinal theology,B,false,false
+BT19-37,BT,19,37,Doctrine and dogma,BT10-1480,false,false
+BT93-93.6,BT,93,93.6,Judaism,BT10-1480,false,false
+BT95-97.2,BT,95,97.2,Divine law. Moral government,BT10-1480,false,false
+BT98-180,BT,98,180,God,BT10-1480,false,false
+BT109-115,BT,109,115,Doctrine of the Trinity,BT98-180,false,false
+BT117-123,BT,117,123,Holy Spirit. The Paraclete,BT98-180,false,false
+BT126-127.5,BT,126,127.5,Revelation,BT98-180,false,false
+BT130-153,BT,130,153,Divine attributes,BT98-180,false,false
+BT198-590,BT,198,590,Christology,BT10-1480,false,false
+BT296-500,BT,296,500,Life of Christ,BT198-590,false,false
+BT580,BT,580,580,Miracles. Apparitions. Shrines. Sanctuaries. Images. Processions,BT198-590,false,false
+BT587,BT,587,587,Relics,BT198-590,false,false
+BT595-680,BT,595,680,Mary (Mother of Jesus Christ). Mariology,BT10-1480,false,false
+BT650-660,BT,650,660,Miracles. Apparitions. Shrines. Sanctuaries. Images. Processions,BT595-680,false,false
+BT695-749,BT,695,749,Creation,BT10-1480,false,false
+BT750-811,BT,750,811,Salvation. Soteriology,BT10-1480,false,false
+BT819-891,BT,819,891,Eschatology. Last things,BT10-1480,false,false
+BT899-940,BT,899,940,Future state. Future life,BT10-1480,false,false
+BT960-985,BT,960,985,Invisible world (saints and demons),BT10-1480,false,false
+BT990-1010,BT,990,1010,Creeds. Confessions. Covenants,BT10-1480,false,false
+BT1029-1040,BT,1029,1040,Catechisms,BT10-1480,false,false
+BT1095-1255,BT,1095,1255,Apologetics. Evidences of Christianity,BT10-1480,false,false
+BT1313-1480,BT,1313,1480,History of specific doctrines and movements. Heresies and schisms,BT10-1480,false,false
+BV1-5099,BV,1,5099,Practical theology,B,false,false
+BV5-530,BV,5,530,Worship (Public and private),BV1-5099,false,false
+BV30-135,BV,30,135,Times and seasons. The Church year,BV5-530,false,false
+BV43-64,BV,43,64,Feast days,BV30-135,false,false
+BV65-70,BV,65,70,Saints' days,BV30-135,false,false
+BV80-105,BV,80,105,Fasts,BV30-135,false,false
+BV107-133,BV,107,133,Lord's Day. Sunday. Sabbath,BV30-135,false,false
+BV150-168,BV,150,168,Christian symbols and symbolism,BV5-530,false,false
+BV169-199,BV,169,199,Liturgy and ritual,BV5-530,false,false
+BV200,BV,200,200,Family worship,BV5-530,false,false
+BV205-287,BV,205,287,Prayer,BV5-530,false,false
+BV301-530,BV,301,530,Hymnology,BV5-530,false,false
+BV360-465,BV,360,465,Denominational and special types of hymnbooks in English,BV301-530,false,false
+BV467-510,BV,467,510,Hymns in languages other than English,BV301-530,false,false
+BV590-1652,BV,590,1652,Ecclesiastical theology,BV1-5099,false,false
+BV598-603,BV,598,603,The Church,BV590-1652,false,false
+BV629-631,BV,629,631,Church and state,BV590-1652,false,false
+BV637-637.5,BV,637,637.5,City churches,BV590-1652,false,false
+BV638-638.8,BV,638,638.8,The rural church. The church and country life,BV590-1652,false,false
+BV646-651,BV,646,651,Church polity,BV590-1652,false,false
+BV652-652.9,BV,652,652.9,Church management. Efficiency,BV590-1652,false,false
+BV652.95-657,BV,652.95,657,Mass media and telecommunication in religion,BV590-1652,false,false
+BV659-683,BV,659,683,Ministry. Clergy. Religious vocations,BV590-1652,false,false
+BV700-707,BV,700,707,Parish. Congregation. The local church,BV590-1652,false,false
+BV770-777,BV,770,777,Church finance. Church property,BV590-1652,false,false
+BV800-873,BV,800,873,Sacraments. Ordinances,BV590-1652,false,false
+BV803-814,BV,803,814,Baptism,BV800-873,false,false
+BV823-828,BV,823,828,Holy Communion. Lord's Supper. Eucharist,BV800-873,false,false
+BV835-838,BV,835,838,Marriage,BV800-873,false,false
+BV840-850,BV,840,850,Penance,BV800-873,false,false
+BV895-896,BV,895,896,Shrines. Holy places,BV590-1652,false,false
+BV900-1450,BV,900,1450,Religious societies. Associations,BV590-1652,false,false
+BV950-1280,BV,950,1280,Religious societies of men. Brotherhoods,BV900-1450,false,false
+BV1000-1220,BV,1000,1220,Young Men's Christian Associations,BV950-1280,false,false
+BV1300-1395,BV,1300,1395,Religious societies of women,BV900-1450,false,false
+BV1300-1393,BV,1300,1393,Young Women's Christian Associations,BV1300-1395,false,false
+BV1460-1615,BV,1460,1615,Religious education (General),BV590-1652,false,false
+BV1620-1652,BV,1620,1652,Social life and recreation in the church,BV590-1652,false,false
+BV2000-3705,BV,2000,3705,Missions,BV1-5099,false,false
+BV2123-2595,BV,2123,2595,Special churches,BV2000-3705,false,false
+BV2130-2300,BV,2130,2300,Roman Catholic Church,BV2123-2595,false,false
+BV2350-2595,BV,2350,2595,Protestant churches,BV2123-2595,false,false
+BV2610-2695,BV,2610,2695,Special types of missions,BV2000-3705,false,false
+BV2750-3695,BV,2750,3695,Missions in individual countries,BV2000-3705,false,false
+BV3750-3799,BV,3750,3799,Evangelism. Revivals,BV1-5099,false,false
+BV4000-4470,BV,4000,4470,Pastoral theology,BV1-5099,false,false
+BV4019-4180,BV,4019,4180,Education,BV4000-4470,false,false
+BV4019-4167,BV,4019,4167,Training for the ordained ministry,BV4019-4180,false,false
+BV4168-4180,BV,4168,4180,Training for lay workers,BV4019-4180,false,false
+BV4200-4317,BV,4200,4317,Preaching. Homiletics,BV4000-4470,false,false
+BV4239-4317,BV,4239,4317,Sermons,BV4200-4317,false,false
+BV4390-4399,BV,4390,4399,Personal life of the clergy,BV4000-4470,false,false
+BV4400-4470,BV,4400,4470,Practical church work. Social work. Work of the layman,BV4000-4470,false,false
+BV4485-5099,BV,4485,5099,Practical religion. The Christian life,BV1-5099,false,false
+BV4520-4526.2,BV,4520,4526.2,Religious duties,BV4485-5099,false,false
+BV4625-4780,BV,4625,4780,Moral theology,BV4485-5099,false,false
+BV4625-4627,BV,4625,4627,Sins and vices,BV4625-4780,false,false
+BV4630-4647,BV,4630,4647,Virtues,BV4625-4780,false,false
+BV4650-4715,BV,4650,4715,Precepts from the Bible,BV4625-4780,false,false
+BV4720-4780,BV,4720,4780,Precepts of the Church. Commandments of the Church,BV4625-4780,false,false
+BV4800-4897,BV,4800,4897,Works of meditation and devotion,BV4485-5099,false,false
+BV4900-4911,BV,4900,4911,Works of consolation and cheer,BV4485-5099,false,false
+BV4912-4950,BV,4912,4950,Conversion literature,BV4485-5099,false,false
+BV5015-5068,BV,5015,5068,Asceticism,BV4485-5099,false,false
+BV5070-5095,BV,5070,5095,Mysticism,BV4485-5099,false,false
+BV5099,BV,5099,5099,Quietism,BV4485-5099,false,false
+BX1-9999,BX,1,9999,Christian denominations,B,false,false
+BX1-9.5,BX,1,9.5,Church unity. Ecumenical movement. Interdenominational cooperation,BX1-9999,false,false
+BX100-189,BX,100,189,Eastern churches. Oriental churches,BX1-9999,false,false
+BX100-107,BX,100,107,General,BX100-189,false,false
+BX120-129,BX,120,129,Armenian Church,BX100-189,false,false
+BX130-139,BX,130,139,Coptic Church,BX100-189,false,false
+BX140-149,BX,140,149,Ethiopic or Abyssinian Church,BX100-189,false,false
+BX150-159,BX,150,159,Nestorian. Chaldean or East Syrian Church,BX100-189,false,false
+BX160-169,BX,160,169,St. Thomas Christians. Malabar Christians. Mar Thoma Syrian Church,BX100-189,false,false
+BX170-179,BX,170,179,Syrian or Jacobite Church,BX100-189,false,false
+BX180-189,BX,180,189,Maronite Church,BX100-189,false,false
+BX200-756,BX,200,756,Orthodox Eastern Church,BX1-9999,false,false
+BX200-395,BX,200,395,General,BX200-756,false,false
+BX400-756,BX,400,756,Divisions of the church,BX200-756,false,false
+BX400-440,BX,400,440,Patriarchates of the East. Melchites,BX400-756,false,false
+BX450-450.93,BX,450,450.93,Church of Cyprus,BX400-756,false,false
+BX460-605,BX,460,605,Russian Church,BX400-756,false,false
+BX610-620,BX,610,620,Church of Greece,BX400-756,false,false
+BX630-639,BX,630,639,Orthodox Church in Austria and Hungary,BX400-756,false,false
+BX650-659,BX,650,659,Bulgarian Church,BX400-756,false,false
+BX660-669,BX,660,669,Georgian Church,BX400-756,false,false
+BX670-679,BX,670,679,Montenegrin Church,BX400-756,false,false
+BX690-699,BX,690,699,Romanian Church,BX400-756,false,false
+BX710-719,BX,710,719,Serbian Church. Yugoslav Church,BX400-756,false,false
+BX720-729,BX,720,729,Orthodox Eastern Church. Macedonian,BX400-756,false,false
+BX729.5,BX,729.5,729.5,Orthodox Eastern Church. Ukrainian,BX400-756,false,false
+BX729.9-755,BX,729.9,755,Orthodox Church in other regions or countries,BX400-756,false,false
+BX800-4795,BX,800,4795,Catholic Church,BX1-9999,false,false
+BX800-839,BX,800,839,Periodicals. Societies. Councils. Congresses,BX800-4795,false,false
+BX840,BX,840,840,Museums. Exhibitions,BX800-4795,false,false
+BX841,BX,841,841,Dictionaries. Encyclopedias,BX800-4795,false,false
+BX845,BX,845,845,Directories. Yearbooks,BX800-4795,false,false
+BX847,BX,847,847,Atlases,BX800-4795,false,false
+BX850-875,BX,850,875,Documents,BX800-4795,false,false
+BX880-891,BX,880,891,General collected works,BX800-4795,false,false
+BX895-939,BX,895,939,Study and teaching,BX800-4795,false,false
+BX940-1745,BX,940,1745,History,BX800-4795,false,false
+BX1746-1755,BX,1746,1755,Theology. Doctrine. Dogmatics,BX800-4795,false,false
+BX1756,BX,1756,1756,Sermons,BX800-4795,false,false
+BX1760-1779.5,BX,1760,1779.5,Controversial works,BX800-4795,false,false
+BX1781-1788,BX,1781,1788,Catholic Church and other churches,BX800-4795,false,false
+BX1790-1793,BX,1790,1793,Catholic Church and the state,BX800-4795,false,false
+BX1800-1920,BX,1800,1920,Government and organization,BX800-4795,false,false
+BX1958-1968,BX,1958,1968,Creeds and catechisms,BX800-4795,false,false
+BX1969,BX,1969,1969,Forms of worship. Catholic practice,BX800-4795,false,false
+BX1970-2175,BX,1970,2175,Liturgy and ritual,BX800-4795,false,false
+BX2050-2175,BX,2050,2175,Prayers and devotions,BX1970-2175,false,false
+BX2177-2198,BX,2177,2198,Meditations. Devotional readings. Spiritual exercises,BX800-4795,false,false
+BX2200-2292,BX,2200,2292,Sacraments,BX800-4795,false,false
+BX2295-2310,BX,2295,2310,Sacramentals,BX800-4795,false,false
+BX2312,BX,2312,2312,Images,BX800-4795,false,false
+BX2315-2324,BX,2315,2324,Relics. Shrines. Pilgrimages. Processions,BX800-4795,false,false
+BX2325-2333,BX,2325,2333,Saints. Hagiology,BX800-4795,false,false
+BX2347-2377,BX,2347,2377,Practical religion. Christian life,BX800-4795,false,false
+BX2380-2386,BX,2380,2386,Religious life. Religious state,BX800-4795,false,false
+BX2400-4563,BX,2400,4563,Monasticism. Religious orders,BX800-4795,false,false
+BX2890-4192,BX,2890,4192,Religious orders of men,BX2400-4563,false,false
+BX4200-4563,BX,4200,4563,Religious orders of women,BX2400-4563,false,false
+BX4600-4644,BX,4600,4644,Churches. Cathedrals. Abbeys (as parish churches),BX800-4795,false,false
+BX4650-4705,BX,4650,4705,Biography and portraits,BX800-4795,false,false
+BX4650-4698,BX,4650,4698,Collective,BX4650-4705,false,false
+BX4654-4662,BX,4654,4662,Saints and martyrs,BX4650-4698,false,false
+BX4700-4705,BX,4700,4705,Individual,BX4650-4705,false,false
+BX4700,BX,4700,4700,Saints,BX4700-4705,false,false
+BX4710.1-4715.95,BX,4710.1,4715.95,Eastern churches in communion with Rome. Catholics of the Oriental rites. Uniats,BX800-4795,false,false
+BX4716.4-4795,BX,4716.4,4795,Dissenting sects other than Protestant,BX800-4795,false,false
+BX4718.5-4735,BX,4718.5,4735,Jansenists,BX4716.4-4795,false,false
+BX4737,BX,4737,4737,French schisms of the 19th century,BX4716.4-4795,false,false
+BX4740,BX,4740,4740,German Catholics,BX4716.4-4795,false,false
+BX4751-4793,BX,4751,4793,Old Catholics,BX4716.4-4795,false,false
+BX4793.5-4794.25,BX,4793.5,4794.25,Independent Catholic Churches,BX4716.4-4795,false,false
+BX4795,BX,4795,4795,Other,BX4716.4-4795,false,false
+BX4800-9999,BX,4800,9999,Protestantism,BX1-9999,false,false
+BX4800-4861,BX,4800,4861,General,BX4800-9999,false,false
+BX4872-4924,BX,4872,4924,Pre-Reformation,BX4800-9999,false,false
+BX4872-4893,BX,4872,4893,Waldenses and Albigenses,BX4872-4924,false,false
+BX4900-4906,BX,4900,4906,Lollards. Wycliffites,BX4872-4924,false,false
+BX4913-4924,BX,4913,4924,Hussites,BX4872-4924,false,false
+BX4920-4924,BX,4920,4924,Bohemian Brethren,BX4913-4924,false,false
+BX4929-4951,BX,4929,4951,Post-Reformation,BX4800-9999,false,false
+BX4929-4946,BX,4929,4946,Anabaptists,BX4929-4951,false,false
+BX4950-4951,BX,4950,4951,Plain People,BX4929-4951,false,false
+BX5001-5009,BX,5001,5009,Anglican Communion (General),BX4800-9999,false,false
+BX5011-5207,BX,5011,5207,Church of England,BX4800-9999,false,false
+BX5011-5050,BX,5011,5050,General,BX5011-5207,false,false
+BX5051-5110,BX,5051,5110,History. Local divisions,BX5011-5207,false,false
+BX5115-5126,BX,5115,5126,Special parties and movements,BX5011-5207,false,false
+BX5127-5129.8,BX,5127,5129.8,Church of England and other churches,BX5011-5207,false,false
+BX5130-5132,BX,5130,5132,General,BX5011-5207,false,false
+BX5133,BX,5133,5133,Sermons. Tracts. Addresses. Essays,BX5011-5207,false,false
+BX5135-5136,BX,5135,5136,Controversial works,BX5011-5207,false,false
+BX5137-5139,BX,5137,5139,Creeds and catechisms,BX5011-5207,false,false
+BX5140.5-5147,BX,5140.5,5147,Liturgy and ritual,BX5011-5207,false,false
+BX5148-5149,BX,5148,5149,Sacraments,BX5011-5207,false,false
+BX5150-5182.5,BX,5150,5182.5,Government. Organization. Discipline,BX5011-5207,false,false
+BX5183-5187,BX,5183,5187,Religious communities. Conventual life. Religious societies,BX5011-5207,false,false
+BX5194-5195,BX,5194,5195,Cathedrals and churches in England and Wales,BX5011-5207,false,false
+BX5197-5199,BX,5197,5199,Biography,BX5011-5207,false,false
+BX5200-5207,BX,5200,5207,Dissent and nonconformity,BX5011-5207,false,false
+BX5210-5395,BX,5210,5395,Episcopal Church in Scotland,BX4800-9999,false,false
+BX5410-5595,BX,5410,5595,Church of Ireland,BX4800-9999,false,false
+BX5596-5598,BX,5596,5598,Church in Wales,BX4800-9999,false,false
+BX5600-5740,BX,5600,5740,Church of England outside of Great Britain,BX4800-9999,false,false
+BX5601-5620,BX,5601,5620,Anglican Church of Canada,BX5600-5740,false,false
+BX5800-5995,BX,5800,5995,Protestant Episcopal Church in the United States of America,BX4800-9999,false,false
+BX5996-6030,BX,5996,6030,Protestant Episcopal Church outside the United States,BX4800-9999,false,false
+BX6051-6093,BX,6051,6093,Reformed Episcopal Church,BX4800-9999,false,false
+BX6101-9999,BX,6101,9999,Other Protestant denominations,BX4800-9999,false,false
+BX6101-6193,BX,6101,6193,Adventists. Millerites,BX6101-9999,false,false
+BX6195-6197,BX,6195,6197,Arminians. Remonstrants,BX6101-9999,false,false
+BX6201-6495,BX,6201,6495,Baptists,BX6101-9999,false,false
+BX6201-6227,BX,6201,6227,General,BX6201-6495,false,false
+BX6231-6328,BX,6231,6328,History. Local divisions,BX6201-6495,false,false
+BX6329,BX,6329,6329,Baptists and other churches,BX6201-6495,false,false
+BX6330-6331.2,BX,6330,6331.2,Doctrine,BX6201-6495,false,false
+BX6333,BX,6333,6333,Sermons. Tracts,BX6201-6495,false,false
+BX6334,BX,6334,6334,Controversial works,BX6201-6495,false,false
+BX6335-6336,BX,6335,6336,Creeds. Catechisms,BX6201-6495,false,false
+BX6337,BX,6337,6337,Service. Ritual. Liturgy,BX6201-6495,false,false
+BX6338-6339,BX,6338,6339,Sacraments,BX6201-6495,false,false
+BX6340-6346.3,BX,6340,6346.3,Government. Discipline,BX6201-6495,false,false
+BX6349-6470,BX,6349,6470,Individual branches,BX6201-6495,false,false
+BX6480-6490,BX,6480,6490,Individual Baptist churches,BX6201-6495,false,false
+BX6493-6495,BX,6493,6495,Biography,BX6201-6495,false,false
+BX6551-6593,BX,6551,6593,Catholic Apostolic Church. Irvingites,BX6101-9999,false,false
+BX6651-6693,BX,6651,6693,Christadelphians. Brothers of Christ,BX6101-9999,false,false
+BX6751-6793,BX,6751,6793,Christian Church,BX6101-9999,false,false
+BX6801-6843,BX,6801,6843,Christian Reformed Church,BX6101-9999,false,false
+BX6901-6997,BX,6901,6997,Christian Science,BX6101-9999,false,false
+BX7003,BX,7003,7003,Christian Union,BX6101-9999,false,false
+BX7020-7060,BX,7020,7060,Church of God,BX6101-9999,false,false
+BX7079-7097,BX,7079,7097,Churches of God,BX6101-9999,false,false
+BX7101-7260,BX,7101,7260,Congregationalism,BX6101-9999,false,false
+BX7301-7343,BX,7301,7343,Disciples of Christ. Campbellites,BX6101-9999,false,false
+BX7401-7430,BX,7401,7430,Dowieism. Christian Catholic Church,BX6101-9999,false,false
+BX7451-7493,BX,7451,7493,Evangelical and Reformed Church,BX6101-9999,false,false
+BX7556,BX,7556,7556,Evangelical United Brethren Church,BX6101-9999,false,false
+BX7580-7583,BX,7580,7583,Free Congregations (Germany). Freie Gemeinden,BX6101-9999,false,false
+BX7601-7795,BX,7601,7795,Friends. Society of Friends. Quakers,BX6101-9999,false,false
+BX7801-7843,BX,7801,7843,German Baptist Brethren. Church of the Brethren. Dunkards,BX6101-9999,false,false
+BX7850-7865,BX,7850,7865,German Evangelical Protestant Church of North America. Evangelical Protestant Church of North America,BX6101-9999,false,false
+BX7901-7943,BX,7901,7943,German Evangelical Synod of North America,BX6101-9999,false,false
+BX8001-8080,BX,8001,8080,Lutheran churches,BX6101-9999,false,false
+BX8101-8144,BX,8101,8144,Mennonites,BX6101-9999,false,false
+BX8201-8495,BX,8201,8495,Methodism,BX6101-9999,false,false
+BX8525-8528,BX,8525,8528,Millennial Dawnists. Jehovah's Witnesses,BX6101-9999,false,false
+BX8551-8593,BX,8551,8593,Moravian Church. United Brethren. Unitas Fratrum. Herrnhuters,BX6101-9999,false,false
+BX8601-8695,BX,8601,8695,Mormons. Church of Jesus Christ of Latter-Day Saints,BX6101-9999,false,false
+BX8701-8749,BX,8701,8749,New Jerusalem Church. New Church. Swedenborgianism,BX6101-9999,false,false
+BX8762-8785,BX,8762,8785,Pentecostal churches,BX6101-9999,false,false
+BX8799-8809,BX,8799,8809,Plymouth Brethren. Darbyites,BX6101-9999,false,false
+BX8901-9225,BX,8901,9225,Presbyterianism. Calvinistic Methodism,BX6101-9999,false,false
+BX9301-9359,BX,9301,9359,Puritanism,BX6101-9999,false,false
+BX9401-9640,BX,9401,9640,Reformed or Calvinistic Churches,BX6101-9999,false,false
+BX9675,BX,9675,9675,River Brethren. Brethren in Christ,BX6101-9999,false,false
+BX9701-9743,BX,9701,9743,Salvation Army,BX6101-9999,false,false
+BX9751-9793,BX,9751,9793,Shakers. United Society of Believers. Millennial Church,BX6101-9999,false,false
+BX9801-9869,BX,9801,9869,Unitarianism,BX6101-9999,false,false
+BX9875-9877.1,BX,9875,9877.1,United Brethren in Christ. Church of the United Brethren in Christ,BX6101-9999,false,false
+BX9881-9882.95,BX,9881,9882.95,United Church of Canada,BX6101-9999,false,false
+BX9884-9886,BX,9884,9886,United Church of Christ,BX6101-9999,false,false
+BX9887,BX,9887,9887,United Evangelical Church,BX6101-9999,false,false
+BX9889,BX,9889,9889,United Missionary Church,BX6101-9999,false,false
+BX9901-9969,BX,9901,9969,Universalism. Universalists,BX6101-9999,false,false
+BX9975,BX,9975,9975,Volunteers of America,BX6101-9999,false,false
+BX9980,BX,9980,9980,Walloon Church,BX6101-9999,false,false
+BX9998,BX,9998,9998,Other beliefs and movements akin to Christianity,BX6101-9999,false,false
+BX9999,BX,9999,9999,Independent churches. Parishes. Societies,BX6101-9999,false,false
+C,C,,,Auxiliary sciences of history,,false,false
+C1-51,C,1,51,Auxiliary sciences of history (General),C,false,false
+CB3-482,CB,3,482,History of civilization,C,false,false
+CB156,CB,156,156,Terrestrial evidence of interplanetary voyages,CB3-482,false,false
+CB158-161,CB,158,161,Forecasts of future progress,CB3-482,false,false
+CB195-281,CB,195,281,Civilization and race,CB3-482,false,false
+CB305-430,CB,305,430,By period,CB3-482,false,false
+CB440-482,CB,440,482,Relation to special topics,CB3-482,false,false
+CB450,CB,450,450,Geography and civilization,CB440-482,false,false
+CB478,CB,478,478,Technology,CB440-482,false,false
+CB481,CB,481,481,War and civilization,CB440-482,false,false
+CB482,CB,482,482,Water and civilization,CB440-482,false,false
+CC1-960,CC,1,960,Archaeology,C,false,false
+CC72-81,CC,72,81,Philosophy. Theory,CC1-960,false,false
+CC73-81,CC,73,81,Methodology,CC72-81,false,false
+CC83-97,CC,83,97,Study and teaching. Research,CC1-960,false,false
+CC135-137,CC,135,137,Preservation. Restoration. Conservation of antiquities. Antiquities and state,CC1-960,false,false
+CC140,CC,140,140,Forgeries of antiquities,CC1-960,false,false
+CC200-260,CC,200,260,Bells. Campanology. Cowbells,CC1-960,false,false
+CC300-350,CC,300,350,Crosses,CC1-960,false,false
+CC600-605,CC,600,605,Boundary stones,CC1-960,false,false
+CC700-705,CC,700,705,Stone heaps and cairns of unknown purpose,CC1-960,false,false
+CC710,CC,710,710,Hill figures,CC1-960,false,false
+CC960,CC,960,960,Lanterns of the dead,CC1-960,false,false
+CD1-6471,CD,1,6471,Diplomatics. Archives. Seals,C,false,false
+CD1-511,CD,1,511,Diplomatics,CD1-6471,false,false
+CD70-79,CD,70,79,Practice of special chancelleries,CD1-511,false,false
+CD80-81,CD,80,81,Formularies,CD1-511,false,false
+CD87,CD,87,87,Forgeries of documents,CD1-511,false,false
+CD91-392,CD,91,392,Collection of documents and facsimiles for study,CD1-511,false,false
+CD501-511,CD,501,511,Study and teaching,CD1-511,false,false
+CD921-4280,CD,921,4280,Archives,CD1-6471,false,false
+CD995-4280,CD,995,4280,History and statistics,CD921-4280,false,false
+CD997,CD,997,997,Biography of archivists,CD995-4280,false,false
+CD1000-4280,CD,1000,4280,By region or country,CD995-4280,false,false
+CD5001-6471,CD,5001,6471,Seals,CD1-6471,false,false
+CD5191,CD,5191,5191,Iconography,CD5001-6471,false,false
+CD5201-5391,CD,5201,5391,Ancient,CD5001-6471,false,false
+CD5501-5557,CD,5501,5557,Medieval,CD5001-6471,false,false
+CD5561,CD,5561,5561,Renaissance,CD5001-6471,false,false
+CD5575-6471,CD,5575,6471,Modern,CD5001-6471,false,false
+CE1-97,CE,1,97,Technical chronology. Calendar,C,false,false
+CE21-46,CE,21,46,Ancient,CE1-97,false,false
+CE51-85,CE,51,85,Medieval and modern,CE1-97,false,false
+CE91-92,CE,91,92,Perpetual calendars. Century calendars,CE1-97,false,false
+CJ1-6661,CJ,1,6661,Numismatics,C,false,false
+CJ1-4625,CJ,1,4625,Coins,CJ1-6661,false,false
+CJ153,CJ,153,153,Finds of coins,CJ1-4625,false,false
+CJ161,CJ,161,161,Symbols. Devices,CJ1-4625,false,false
+CJ201-1397,CJ,201,1397,Ancient,CJ1-4625,false,false
+CJ1509-4625,CJ,1509,4625,Medieval and modern,CJ1-4625,false,false
+CJ4801-5450,CJ,4801,5450,Tokens,CJ1-6661,false,false
+CJ4861-4889,CJ,4861,4889,By period,CJ4801-5450,false,false
+CJ4901-5336,CJ,4901,5336,By region or country,CJ4801-5450,false,false
+CJ5350-5450,CJ,5350,5450,Special uses of tokens,CJ4801-5450,false,false
+CJ5501-6661,CJ,5501,6661,Medals and medallions,CJ1-6661,false,false
+CJ5581-5690,CJ,5581,5690,Ancient,CJ5501-6661,false,false
+CJ5723-5793,CJ,5723,5793,Medieval and modern,CJ5501-6661,false,false
+CJ5795-6661,CJ,5795,6661,By region or country,CJ5501-6661,false,false
+CN1-1355,CN,1,1355,Inscriptions. Epigraphy,C,false,false
+CN120-740,CN,120,740,Ancient inscriptions,CN1-1355,false,false
+CN750-753,CN,750,753,Early Christian inscriptions,CN1-1355,false,false
+CN755,CN,755,755,Medieval inscriptions (General),CN1-1355,false,false
+CN760,CN,760,760,Modern inscriptions (General),CN1-1355,false,false
+CN805-865,CN,805,865,By language,CN1-1355,false,false
+CN870-1355,CN,870,1355,By region or country,CN1-1355,false,false
+CR1-6305,CR,1,6305,Heraldry,C,false,false
+CR51-79,CR,51,79,Crests. Monograms. Devices. Badges. Mottoes,CR1-6305,false,false
+CR91-93,CR,91,93,Shields and supporters,CR1-6305,false,false
+CR101-115,CR,101,115,Flags. Banners and standards,CR1-6305,false,false
+CR191-1020,CR,191,1020,Public and official heraldry,CR1-6305,false,false
+CR1101-1131,CR,1101,1131,Ecclesiastical and sacred heraldry,CR1-6305,false,false
+CR1179-3395,CR,1179,3395,Family heraldry,CR1-6305,false,false
+CR3499-4420,CR,3499,4420,Titles of honor. Rank. Precedence,CR1-6305,false,false
+CR4480-4485,CR,4480,4485,Royalty. Insignia. Regalia. Crown and coronets,CR1-6305,false,false
+CR4501-6305,CR,4501,6305,Chivalry and knighthood (orders and decorations),CR1-6305,false,false
+CR4547-4553,CR,4547,4553,Ceremonials. Pageants. Tournaments,CR4501-6305,false,false
+CR4571-4595,CR,4571,4595,Duels and dueling,CR4501-6305,false,false
+CR4651-6305,CR,4651,6305,Orders,CR4501-6305,false,false
+CS1-3090,CS,1,3090,Genealogy,C,false,false
+CS23-35,CS,23,35,Genealogical lists covering more than one country or continent,CS1-3090,false,false
+CS38-39,CS,38,39,Family history covering more than one country,CS1-3090,false,false
+CS42-2209,CS,42,2209,By region or country,CS1-3090,false,false
+CS2300-3090,CS,2300,3090,Personal and family names,CS1-3090,false,false
+CT21-9999,CT,21,9999,Biography,C,false,false
+CT21-22,CT,21,22,Biography as an art or literary form,CT21-9999,false,false
+CT31-83,CT,31,83,History of biographical literature. Lives of biographers,CT21-9999,false,false
+CT93-206,CT,93,206,General collective biography,CT21-9999,false,false
+CT206,CT,206,206,Portraits,CT93-206,false,false
+CT210-3150,CT,210,3150,National biography,CT21-9999,false,false
+CT3200-9999,CT,3200,9999,Biography. By subject,CT21-9999,false,false
+CT3200-3830,CT,3200,3830,Biography of women (Collective),CT3200-9999,false,false
+CT3990,CT,3990,3990,Academicians. Scholars. Savants,CT3200-9999,false,false
+CT9960-9998,CT,9960,9998,Other miscellaneous groups,CT3200-9999,false,false
+CT9999,CT,9999,9999,Blank books for personal records. Diaries,CT3200-9999,false,false
+D,D,,,World history and history of Europe. Asia. Africa. Australia. New Zealand,,false,false
+D1-2027,D,1,2027,History (General),D,false,false
+D1-24.5,D,1,24.5,General,D1-2027,false,false
+D25-27,D,25,27,Military and naval history,D1-2027,false,false
+D31-34,D,31,34,Political and diplomatic history,D1-2027,false,false
+D51-90,D,51,90,Ancient history,D1-2027,false,false
+D101-110.5,D,101,110.5,Medieval and modern history. 476-,D1-2027,false,false
+D111-203,D,111,203,Medieval history,D1-2027,false,false
+D135-149,D,135,149,Migrations,D111-203,false,false
+D151-173,D,151,173,Crusades,D111-203,false,false
+D175-195,D,175,195,Latin Kingdom of Jerusalem. Latin Orient. 1099-1291,D111-203,false,false
+D200-203,D,200,203,Later medieval. 11th-15th centuries,D111-203,false,false
+D(204)-(475),D,204,475,Modern history. 1453-,D1-2027,true,true
+D219-234,D,219,234,1453-1648,D(204)-(475),false,false
+D242-283.5,D,242,283.5,1601-1715. 17th century,D(204)-(475),false,false
+D251-271,D,251,271,Thirty Years' War. 1618-1648,D242-283.5,false,false
+D274.5-6,D,274.5,274.6,Anglo-French War. 1666-1667,D242-283.5,false,false
+D275-276,D,275,276,War of Devolution. 1667-1668,D242-283.5,false,false
+D277-278.5,D,277,278.5,Dutch War. 1672-1678,D242-283.5,false,false
+D279-280.5,D,279,280.5,War of the Grand Alliance. 1688-1697,D242-283.5,false,false
+D281-283.5,D,281,283.5,War of Spanish Succession. 1701-1714,D242-283.5,false,false
+D284-297,D,284,297,1715-1789. 18th century,D(204)-(475),false,false
+D291-294,D,291,294,War of Austrian Succession. 1740-1748,D284-297,false,false
+D297,D,297,297,Seven Years' War. 1756-1763,D284-297,false,false
+D299-(475),D,299,475,1789-,D(204)-(475),false,true
+D301-309,D,301,309,Period of the French Revolution,D299-(475),false,false
+D351-400,D,351,400,19th century. 1801-1914/1920,D299-(475),false,false
+D371-(379),D,371,379,Eastern question,D351-400,false,true
+D383,D,383,383,1815-1830. Congress of Vienna,D351-400,false,false
+D385-393,D,385,393,1830-1870,D351-400,false,false
+D394-400,D,394,400,1871- Later 19th century,D351-400,false,false
+D410-(475),D,410,475,20th century,D299-(475),false,true
+D461-(475),D,461,475,Eastern question,D410-(475),false,true
+D501-680,D,501,680,World War I (1914-1918),D1-2027,false,false
+D720-728,D,720,728,Period between World Wars (1919-1939),D1-2027,false,false
+D731-838,D,731,838,World War II (1939-1945),D1-2027,false,false
+D839-860,D,839,860,Post-war history (1945- ),D1-2027,false,false
+D880-888,D,880,888,Developing countries,D1-2027,false,false
+D890-893,D,890,893,Eastern Hemisphere,D1-2027,false,false
+D900-2009,D,900,2009,Europe (General),D1-2027,false,false
+D901-980,D,901,980,Description and travel,D900-2009,false,false
+D1050-2027,D,1050,2027,History,D1-2027,false,false
+DA1-995,DA,1,995,History of Great Britain,D,false,false
+DAW1001-1051,DAW,1001,1051,History of Central Europe,D,false,false
+DB1-3150,DB,1,3150,History of Austria. Liechtenstein. Hungary. Czechoslovakia,D,false,false
+DC1-947,DC,1,947,History of France. Andorra. Monaco,D,false,false
+DD1-(905),DD,1,905,History of Germany,D,false,true
+DE1-100,DE,1,100,History of the Greco-Roman world,D,false,false
+DF10-951,DF,10,951,History of Greece,D,false,false
+DG11-999,DG,11,999,History of Italy. Malta,D,false,false
+DH1-925,DH,1,925,History of Low Countries. Benelux Countries,D,false,false
+DJ1-(500),DJ,1,500,History of Netherlands (Holland),D,false,true
+DJK1-77,DJK,1,77,History of Eastern Europe (General),D,false,false
+DK1-4800,DK,1,4800,History of Russia. Soviet Union. Former Soviet Republics. Poland,D,false,false
+DL1-1180,DL,1,1180,History of Northern Europe. Scandinavia,D,false,false
+DP1-(900.22),DP,1,900.22,History of Spain. Portugal,D,false,true
+DQ1-851,DQ,1,851,History of Switzerland,D,false,false
+DR1-2285,DR,1,2285,History of Balkan Peninsula,D,false,false
+DS1-937,DS,1,937,History of Asia,D,false,false
+DT1-3415,DT,1,3415,History of Africa,D,false,false
+DU1-950,DU,1,950,History of Oceania (South Seas),D,false,false
+DX101-301,DX,101,301,History of Romanies,D,false,false
+E,E,,,History of America,,false,false
+E11-143,E,11,143,America,E,false,false
+E151-904,E,151,904,United States,E,false,false
+F,F,,,Local history of the United States and British. Dutch. French and Latin America,,false,false
+F1-975,F,1,975,United States local history,F,false,false
+F1001-1145.2,F,1001,1145.2,British America,F,false,false
+F1170,F,1170,1170,French America,F,false,false
+F1201-3799,F,1201,3799,Latin America. Spanish America,F,false,false
+FC1-4350,FC,1,4350,History of Canada,F,false,false
+G,G,,,Geography. Anthropology. Recreation,,false,false
+G1-9980,G,1,9980,Geography (General). Atlases. Maps,G,false,false
+GA1-1776,GA,1,1776,Mathematical geography. Cartography,G,false,false
+GB3-5030,GB,3,5030,Physical geography,G,false,false
+GC1-1581,GC,1,1581,Oceanography,G,false,false
+GE1-350,GE,1,350,Environmental sciences,G,false,false
+GF1-900,GF,1,900,Human ecology. Anthropogeography,G,false,false
+GN1-890,GN,1,890,Anthropology,G,false,false
+GR1-950,GR,1,950,Folklore,G,false,false
+GT1-7070,GT,1,7070,Manners and customs (General),G,false,false
+GV1-1860,GV,1,1860,Recreation. Leisure,G,false,false
+H,H,,,Social sciences,,false,false
+H1-99,H,1,99,Social sciences (General),H,false,false
+HA1-4737,HA,1,4737,Statistics,H,false,false
+HB1-3840,HB,1,3840,Economic theory. Demography,H,false,false
+HC10-1085,HC,10,1085,Economic history and conditions,H,false,false
+HD28-9999,HD,28,9999,Industries. Land use. Labor,H,false,false
+HE1-9990,HE,1,9990,Transportation and communications,H,false,false
+HF1-6182,HF,1,6182,Commerce,H,false,false
+HG1-9999,HG,1,9999,Finance,H,false,false
+HJ9-9940,HJ,9,9940,Public finance,H,false,false
+HM(1)-1281,HM,1,1281,Sociology,H,true,false
+HN1-995,HN,1,995,Social history and conditions. Social problems. Social reform,H,false,false
+HQ1-2044,HQ,1,2044,The family. Marriage. Women,H,false,false
+HS1-3371,HS,1,3371,Societies: secret and benevolent,H,false,false
+HT51-1595,HT,51,1595,Communities. Classes. Races,H,false,false
+HV1-9960,HV,1,9960,Social pathology. Social and public welfare. Criminology,H,false,false
+HX1-970.9,HX,1,970.9,Socialism. Communism. Anarchism,H,false,false
+J,J,,,Political science,,false,false
+J(1)-981,J,1,981,General legislative and executive papers,J,true,false
+JA1-92,JA,1,92,Political science (General),J,false,false
+JC11-605,JC,11,605,Political theory. The state. Theories of the state,J,false,false
+JF20-2112,JF,20,2112,Political institutions and public administration,J,false,false
+JJ1000-1019,JJ,1000,1019,Political institutions and public administration (North America),J,false,false
+JK1-9993,JK,1,9993,Political institutions and public administration (United States),J,false,false
+JL1-3899,JL,1,3899,Political institutions and public administration (Canada and Latin America),J,false,false
+JN1-9689,JN,1,9689,Political institutions and public administration (Europe),J,false,false
+JQ21-6651,JQ,21,6651,Political institutions and public administration (Asia. Africa. Australia. Pacific Area),J,false,false
+JS39-8500,JS,39,8500,Local government. Municipal government,J,false,false
+JV1-9480,JV,1,9480,Colonies and colonization. Emigration and immigration. International migration,J,false,false
+JX(1)-(6650),JX,1,6650,International law (see JZ and KZ),J,true,true
+JZ5-6530,JZ,5,6530,International relations,J,false,false
+K,K,,,Law,,false,false
+K1-7720,K,1,7720,Law in general. Comparative and uniform law. Jurisprudence,K,false,false
+KB1-4855,KB,1,4855,Religious law in general. Comparative religious law. Jurisprudence,K,false,false
+KBM1-4855,KBM,1,4855,Jewish law,K,false,false
+KBP1-4860,KBP,1,4860,Islamic law,K,false,false
+KBR2-4090,KBR,2,4090,History of canon law,K,false,false
+KBU2-4820,KBU,2,4820,Law of the Roman Catholic Church. The Holy See,K,false,false
+KD51-9500,KD,51,9500,Law of England and Wales,K,false,false
+KDZ1-4999,KDZ,1,4999,Law of America. North America,K,false,false
+KE1-9450,KE,1,9450,Law of Canada (federal and common provincial law),K,false,false
+KF1-9827,KF,1,9827,Law of the United States (federal and common state law),K,false,false
+KG1-999,KG,1,999,Law of Latin America (General),K,false,false
+KH1-999,KH,1,999,Law of South America (General),K,false,false
+KZ2-6795,KZ,2,6795,Law of nations,K,false,false
+L,L,,,Education,,false,false
+L7-991,L,7,991,Education (General),L,false,false
+LA5-2396,LA,5,2396,History of education,L,false,false
+LB5-3640,LB,5,3640,Theory and practice of education,L,false,false
+LC8-6691,LC,8,6691,Special aspects of education,L,false,false
+LD13-7501,LD,13,7501,Individual institutions - United States,L,false,false
+LE3-78,LE,3,78,Individual institutions - America (except United States),L,false,false
+LF14-5627,LF,14,5627,Individual institutions - Europe,L,false,false
+LG21-961,LG,21,961,Individual institutions - Asia. Africa. Indian Ocean islands. Australia. New Zealand. Pacific islands,L,false,false
+LH1-9,LH,1,9,College and school magazines and papers,L,false,false
+LJ3-165,LJ,3,165,Student fraternities and societies - United States,L,false,false
+LT6-501,LT,6,501,Textbooks,L,false,false
+M,M,,,Music and books on music,,false,false
+M1-5000,M,1,5000,Music,M,false,false
+ML1-3930,ML,1,3930,Literature on music,M,false,false
+MT1-960,MT,1,960,Instruction and study,M,false,false
+N,N,,,Fine arts,,false,false
+N1-(9211),N,1,9211,Visual arts,N,false,true
+NA1-9428,NA,1,9428,Architecture,N,false,false
+NB1-1952,NB,1,1952,Sculpture,N,false,false
+NC1-1940,NC,1,1940,Drawing. Design. Illustration,N,false,false
+ND25-3416,ND,25,3416,Painting,N,false,false
+NE1-3002,NE,1,3002,Print media,N,false,false
+NK1-(9990),NK,1,9990,Decorative arts,N,false,true
+NX1-820,NX,1,820,Arts in general,N,false,false
+P,P,,,Language and literature,,false,false
+P1-1091,P,1,1091,Philology. Linguistics,P,false,false
+PA1-8595,PA,1,8595,Greek language and literature. Latin language and literature,P,false,false
+PB1-3029,PB,1,3029,Modern languages. Celtic languages,P,false,false
+PC1-5498,PC,1,5498,Romance languages,P,false,false
+PD1-(7159),PD,1,7159,Germanic languages. Scandinavian languages,P,false,true
+PE1-3729,PE,1,3729,English language,P,false,false
+PF1-5999,PF,1,5999,West Germanic languages,P,false,false
+PG1-9665,PG,1,9665,Slavic languages. Baltic languages. Albanian language,P,false,false
+PH1-5490,PH,1,5490,Uralic languages. Basque language,P,false,false
+PJ1-(9500),PJ,1,9500,Oriental languages and literatures,P,false,true
+PK1-(9601),PK,1,9601,Indo-Iranian languages and literatures,P,false,true
+PL1-8844,PL,1,8844,Languages and literatures of Eastern Asia. Africa. Oceania,P,false,false
+PM1-9021,PM,1,9021,Hyperborean. Indian and artificial languages,P,false,false
+PN1-6790,PN,1,6790,Literature (General),P,false,false
+PQ1-9999,PQ,1,9999,French literature. Italian literature. Spanish literature. Portuguese literature,P,false,false
+PR1-9680,PR,1,9680,English literature,P,false,false
+PS1-3626,PS,1,3626,American literature,P,false,false
+PS8001-8599,PS,8001,8599,Canadian literature,P,false,false
+PT1-9999,PT,1,9999,German literature. Dutch literature. Flemish literature. Afrikaans literature. Scandinavian literature,P,false,false
+PZ(1)-90,PZ,1,90,Fiction and juvenile belles lettres,P,true,false
 Q,Q,,,Science,,false,false
 QA1-939,QA,1,939,Mathematics,Q,false,false
 QA1-43,QA,1,43,General,QA1-939,false,false
@@ -13,4 +960,80 @@ QA273-280,QA,273,280,Probabilities. Mathematical statistics,QA1-939,false,false
 QA299.6-433,QA,299.6,433,Analysis,QA1-939,false,false
 QA440-699,QA,440,699,Geometry. Trigonometry. Topology,QA1-939,false,false
 QA801-939,QA,801,939,Analytic mechanics,QA1-939,false,false
-
+QB1-991,QB,1,991,Astronomy,Q,false,false
+QC1-999,QC,1,999,Physics,Q,false,false
+QD1-999,QD,1,999,Chemistry,Q,false,false
+QE1-996.5,QE,1,996.5,Geology,Q,false,false
+QH1-705.5,QH,1,705.5,Natural history. Biology,Q,false,false
+QK1-989,QK,1,989,Botany,Q,false,false
+QL1-991,QL,1,991,Zoology,Q,false,false
+QM1-695,QM,1,695,Human anatomy,Q,false,false
+QP1-(981),QP,1,981,Physiology,Q,false,true
+QR1-502,QR,1,502,Microbiology,Q,false,false
+R,R,,,Medicine,,false,false
+R5-920,R,5,920,Medicine (General),R,false,false
+RA1-1270,RA,1,1270,Public aspects of medicine,R,false,false
+RB1-214,RB,1,214,Pathology,R,false,false
+RC31-1245,RC,31,1245,Internal medicine,R,false,false
+RD1-811,RD,1,811,Surgery,R,false,false
+RE1-994,RE,1,994,Ophthalmology,R,false,false
+RF1-547,RF,1,547,Otorhinolaryngology,R,false,false
+RG1-991,RG,1,991,Gynecology and obstetrics,R,false,false
+RJ1-570,RJ,1,570,Pediatrics,R,false,false
+RK1-715,RK,1,715,Dentistry,R,false,false
+RL1-803,RL,1,803,Dermatology,R,false,false
+RM1-950,RM,1,950,Therapeutics. Pharmacology,R,false,false
+RS1-441,RS,1,441,Pharmacy and materia medica,R,false,false
+RT1-120,RT,1,120,Nursing,R,false,false
+RV1-431,RV,1,431,Botanic. Thomsonian and eclectic medicine,R,false,false
+RX1-681,RX,1,681,Homeopathy,R,false,false
+RZ201-999,RZ,201,999,Other systems of medicine,R,false,false
+S,S,,,Agriculture,,false,false
+S1-(972),S,1,972,Agriculture (General),S,false,true
+SB1-1110,SB,1,1110,Plant culture,S,false,false
+SD1-669.5,SD,1,669.5,Forestry,S,false,false
+SF1-1100,SF,1,1100,Animal culture,S,false,false
+SH1-691,SH,1,691,Aquaculture. Fisheries. Angling,S,false,false
+SK1-664,SK,1,664,Hunting sports,S,false,false
+T,T,,,Technology,,false,false
+T1-995,T,1,995,Technology (General),T,false,false
+TA1-2040,TA,1,2040,Engineering (General). Civil engineering,T,false,false
+TC1-1800,TC,1,1800,Hydraulic engineering. Ocean engineering,T,false,false
+TD1-1066,TD,1,1066,Environmental technology. Sanitary engineering,T,false,false
+TE1-450,TE,1,450,Highway engineering. Roads and pavements,T,false,false
+TF1-1620,TF,1,1620,Railroad engineering and operation,T,false,false
+TG1-470,TG,1,470,Bridge engineering,T,false,false
+TH1-9745,TH,1,9745,Building construction,T,false,false
+TJ1-1570,TJ,1,1570,Mechanical engineering and machinery,T,false,false
+TK1-9971,TK,1,9971,Electrical engineering. Electronics. Nuclear engineering,T,false,false
+TL1-4050,TL,1,4050,Motor vehicles. Aeronautics. Astronautics,T,false,false
+TN1-997,TN,1,997,Mining engineering. Metallurgy,T,false,false
+TP1-1185,TP,1,1185,Chemical technology,T,false,false
+TR1-1050,TR,1,1050,Photography,T,false,false
+TS1-2301,TS,1,2301,Manufactures,T,false,false
+TT1-999,TT,1,999,Handicrafts. Arts and crafts,T,false,false
+TX1-1110,TX,1,1110,Home economics,T,false,false
+U,U,,,Military science,,false,false
+U1-900,U,1,900,Military science (General),U,false,false
+UA10-997,UA,10,997,Armies: Organization. Distribution. Military situation,U,false,false
+UB1-900,UB,1,900,Military administration,U,false,false
+UC10-780,UC,10,780,Maintenance and transportation,U,false,false
+UD1-495,UD,1,495,Infantry,U,false,false
+UE1-500,UE,1,500,Cavalry. Armor,U,false,false
+UF1-910,UF,1,910,Artillery,U,false,false
+UG1-1530,UG,1,1530,Military engineering. Air forces,U,false,false
+UH20-910,UH,20,910,Other services,U,false,false
+V,V,,,Naval science,,false,false
+V1-995,V,1,995,Naval science (General),V,false,false
+VA10-750,VA,10,750,Navies: Organization. Distribution. Naval situation,V,false,false
+VB15-(955),VB,15,955,Naval administration,V,false,true
+VC10-580,VC,10,580,Naval maintenance,V,false,false
+VD7-430,VD,7,430,Naval seamen,V,false,false
+VE7-500,VE,7,500,Marines,V,false,false
+VF1-580,VF,1,580,Naval ordnance,V,false,false
+VG20-2029,VG,20,2029,Minor services of navies,V,false,false
+VK1-1661,VK,1,1661,Navigation. Merchant marine,V,false,false
+VM1-989,VM,1,989,Naval architecture. Shipbuilding. Marine engineering,V,false,false
+Z,Z,,,Bibliography. Library science. Information resources (General),,false,false
+Z4-8999,Z,4,8999,Books (General). Writing. Paleography. Book industries and trade. Libraries. Bibliography,Z,false,false
+ZA3038-5190,ZA,3038,5190,Information resources (General),Z,false,fal
