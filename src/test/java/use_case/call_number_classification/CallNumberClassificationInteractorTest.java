@@ -1,11 +1,15 @@
 package use_case.call_number_classification;
 
 import entity.Classification;
+import entity.CallNumber;
+import data_access.ClassificationCsvReader;
 
 import java.util.List;
+import java.io.IOException;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
+
 
 public class CallNumberClassificationInteractorTest {
 
@@ -283,4 +287,13 @@ public class CallNumberClassificationInteractorTest {
         assertNotNull(findById(result, "DA1-995"));
     }
 
+    private Classification findById(List<Classification> classifications,
+                                    String id) {
+        for (Classification classification : classifications) {
+            if (classification.getId().equals(id)) {
+                return classification;
+            }
+        }
+        return null;
+    }
 }
