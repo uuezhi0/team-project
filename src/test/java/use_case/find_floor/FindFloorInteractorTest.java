@@ -1,0 +1,119 @@
+package use_case.find_floor;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import entity.CallNumber;
+import entity.FloorSection;
+import java.util.List;
+import org.junit.jupiter.api.Test;
+
+public class FindFloorInteractorTest {
+    /** Floor 11 from robarts_floors.csv, kept in memory so the test needs no file. */
+    private static final FindFloorDataAccessInterface FLOOR_11 = () -> List.of(
+            section(11, "Blue", "G", "HD 1445 B"),
+            section(11, "Red", "HD 1445 B", "HT 151 C"),
+            section(11, "Yellow", "HT 151 E", "KZD 4326"));
+
+    private static FloorSection section(int floor, String colour, String start, String end) {
+        return new FloorSection(floor, colour, new CallNumber(start), new CallNumber(end));
+    }
+
+    /** Records what the interactor sends, so each test can check it. */
+    private static class RecordingPresenter implements FindFloorOutputBoundary {
+        private FindFloorOutputData success;
+        private String error;
+
+        @Override
+        public void prepareSuccessView(FindFloorOutputData outputData) {
+            success = outputData;
+        }
+
+        @Override
+        public void prepareFailView(String errorMessage) {
+            error = errorMessage;
+        }
+    }
+
+    private static RecordingPresenter run(String callNumber) {
+        final RecordingPresenter presenter = new RecordingPresenter();
+        new FindFloorInteractor(FLOOR_11, presenter).execute(new FindFloorInputData(callNumber));
+        return presenter;
+    }
+
+    @Test
+    void findsFloorAndRangeForCallNumber() {
+        final RecordingPresenter presenter = run("HF5415 .K67 2019");
+        assertNull(presenter.error);
+        assertEquals("HF5415 .K67 2019", presenter.success.getCallNumber());
+        assertEquals(11, presenter.success.getFloor());
+        assertEquals("Red", presenter.success.getColour());
+        assertEquals("HD 1445 B", presenter.success.getRangeStart());
+        assertEquals("HT 151 C", presenter.success.getRangeEnd());
+    }
+
+    @Test
+    void acceptsLowercaseAndExtraSpaces() {
+        final RecordingPresenter presenter = run("  hf5415   .k67 ");
+        assertEquals("HF5415 .K67", presenter.success.getCallNumber());
+        assertEquals("Red", presenter.success.getColour());
+    }
+
+    @Test
+    void callNumberJustBeforeSectionBoundaryStaysInEarlierSection() {
+        assertEquals("Blue", run("HD1445 .A3").success.getColour());
+    }
+
+    @Test
+    void callNumberCoveredByShortenedEndIsFound() {
+        // The Blue section ends at "HD 1445 B", which covers HD1445 .B5
+        assertEquals("Blue", run("HD1445 .B5").success.getColour());
+    }
+
+    @Test
+    void classOnlyStartCoversWholeClass() {
+        assertEquals("Blue", run("G70 .A1").success.getColour());
+    }
+
+    @Test
+    void blankInputAsksForCallNumber() {
+        final RecordingPresenter presenter = run("   ");
+        assertNull(presenter.success);
+        assertTrue(presenter.error.startsWith("Enter a call number"));
+    }
+
+    @Test
+    void nullInputAsksForCallNumber() {
+        assertTrue(run(null).error.startsWith("Enter a call number"));
+    }
+
+    @Test
+    void invalidCallNumberExplainsFormat() {
+        final RecordingPresenter presenter = run("123 abc");
+        assertNull(presenter.success);
+        assertTrue(presenter.error.contains("not a valid Library of Congress call number"));
+        assertTrue(presenter.error.contains(FindFloorInteractor.EXAMPLE));
+    }
+
+    @Test
+    void wordWithoutClassNumberIsInvalid() {
+        // "HELLO" parses as letters "HEL" with no number, which no book has
+        assertTrue(run("hello").error.contains("not a valid"));
+    }
+
+    @Test
+    void callNumberInGapBetweenSectionsIsUnknown() {
+        // Between the Red end (HT 151 C) and the Yellow start (HT 151 E)
+        final RecordingPresenter presenter = run("HT151 .D4");
+        assertNull(presenter.success);
+        assertTrue(presenter.error.contains("ask at a library service desk"));
+    }
+
+    @Test
+    void callNumberOutsideAllSectionsIsUnknown() {
+        final RecordingPresenter presenter = run("QA76.73 .J38");
+        assertNull(presenter.success);
+        assertTrue(presenter.error.contains("QA76.73 .J38"));
+    }
+}
