@@ -108,6 +108,71 @@ public class FileReadingListDataAccessObjectTest {
     }
 
     @Test
+    void testSaveBookNoAuthor() throws IOException {
+        Book book = new Book(
+                "991106172039906196",
+                "3rd International Workshop on MOS-IRS and Ocean Colour",
+                null,
+                "GC177.6 .I58 1999"
+        );
+
+        ReadingList readingList = new ReadingList();
+        readingList.addBook(book);
+        dataAccessObject.save(readingList);
+
+        ReadingList loadedReadingList = dataAccessObject.load();
+
+        assertEquals(1, loadedReadingList.getBooks().size());
+
+        Book loadedBook = loadedReadingList.getBooks().get(0);
+
+        assertEquals(book.getId(), loadedBook.getId());
+        assertEquals(book.getTitle(), loadedBook.getTitle());
+        assertNull(loadedBook.getAuthor());
+        assertEquals(book.getCallNumber(), loadedBook.getCallNumber());
+    }
+
+    // verifies compatibility with reading list files creased before missing authors
+    // were explicitly stored as JSON null
+    @Test
+    void testSaveBookNoAuthorKey () throws IOException {
+        Files.writeString(filePath,
+                "[{\"id\":\"991106172039906196\","
+                        + "\"title\":\"3rd International Workshop on MOS-IRS and Ocean Colour\","
+                        + "\"callNumber\":\"GC177.6 .I58 1999\"}]");
+
+        ReadingList loadedReadingList = dataAccessObject.load();
+
+        assertEquals(1, loadedReadingList.getBooks().size());
+        assertNull(loadedReadingList.getBooks().get(0).getAuthor());
+    }
+
+    @Test
+    void testSaveBookMissingAttributes() throws IOException {
+        Book book = new Book(
+                "test-id",
+                null,
+                null,
+                null
+        );
+
+        ReadingList readingList = new ReadingList();
+        readingList.addBook(book);
+        dataAccessObject.save(readingList);
+
+        ReadingList loadedReadingList = dataAccessObject.load();
+
+        assertEquals(1, loadedReadingList.getBooks().size());
+
+        Book loadedBook = loadedReadingList.getBooks().get(0);
+
+        assertEquals(book.getId(), loadedBook.getId());
+        assertNull(loadedBook.getTitle());
+        assertNull(loadedBook.getAuthor());
+        assertNull(loadedBook.getCallNumber());
+    }
+
+    @Test
     void testSaveFailure() {
         // here we pass a directory path instead of a file path to simulate file writing failure
         FileReadingListDataAccessObject failDataAccessObject = new FileReadingListDataAccessObject(tempDir.toString());

@@ -36,11 +36,16 @@ public class FileReadingListDataAccessObject
             for (int i = 0; i < booksJson.length(); i++) {
                 JSONObject bookJson = booksJson.getJSONObject(i);
 
+                String id = bookJson.getString("id");
+                if (id.isBlank()) {
+                    throw new IOException("Invalid Book ID in reading list.");
+                }
+
                 Book book = new Book(
                         bookJson.getString("id"),
-                        bookJson.getString("title"),
-                        bookJson.getString("author"),
-                        bookJson.getString("callNumber")
+                        bookJson.optString("title", null),
+                        bookJson.optString("author", null),
+                        bookJson.optString("callNumber", null)
                 );
                 readingList.addBook(book);
             }
@@ -57,10 +62,15 @@ public class FileReadingListDataAccessObject
         for (Book book : readingList.getBooks()) {
             JSONObject bookJson = new JSONObject();
 
+            // requires valid ID to identify saved book
+            if (book.getId() == null || book.getId().isBlank()) {
+                throw new IOException("Cannot save book without ID.");
+            }
+
             bookJson.put("id", book.getId());
-            bookJson.put("title", book.getTitle());
-            bookJson.put("author", book.getAuthor());
-            bookJson.put("callNumber", book.getCallNumber());
+            bookJson.put("title", book.getTitle() == null ? JSONObject.NULL : book.getTitle());
+            bookJson.put("author", book.getAuthor() == null ? JSONObject.NULL : book.getAuthor());
+            bookJson.put("callNumber", book.getCallNumber() == null ? JSONObject.NULL : book.getCallNumber());
 
             booksJson.put(bookJson);
         }
