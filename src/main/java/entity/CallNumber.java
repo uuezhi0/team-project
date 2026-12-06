@@ -77,6 +77,13 @@ public class CallNumber implements Comparable<CallNumber> {
       this.classNumber = 0;
     }
 
+    // A class-only value like "DA" must be just the letters. Anything after them
+    // means it isn't a call number, e.g. "HELLO" would be "HEL" followed by "LO"
+    if (!hasClassNumber && !classMatch.group(4).trim().isEmpty()) {
+      throw new IllegalArgumentException(
+              "Not a valid call number: " + text + " (example: PN6728 .P4 S245515 2013)");
+    }
+
     // Step 6: take the cutters off the front of the rest, one at a time, until there are none left
     // ( or we reach the maximum )
     this.cutters = new ArrayList<>();
