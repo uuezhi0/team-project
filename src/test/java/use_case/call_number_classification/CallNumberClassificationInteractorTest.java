@@ -38,7 +38,7 @@ public class CallNumberClassificationInteractorTest {
         );
 
         CallNumberClassificationInteractor interactor =
-                new CallNumberClassificationInteractor(List.of(computers, algebra));
+                new CallNumberClassificationInteractor(() -> List.of(computers, algebra));
 
         List<Classification> result = interactor.findMatches("QA", 76.73);
 
@@ -71,7 +71,7 @@ public class CallNumberClassificationInteractorTest {
         );
 
         CallNumberClassificationInteractor interactor =
-                new CallNumberClassificationInteractor(List.of(computers, algebra));
+                new CallNumberClassificationInteractor(() -> List.of(computers, algebra));
 
         List<Classification> result = interactor.findMatches("QA", 106.73);
 
@@ -105,9 +105,7 @@ public class CallNumberClassificationInteractorTest {
         );
 
         CallNumberClassificationInteractor interactor =
-                new CallNumberClassificationInteractor(
-                        List.of(broad, specific)
-                );
+                new CallNumberClassificationInteractor(() -> List.of(broad, specific));
 
         Classification result = interactor.findMostSpecificMatch("QA", 76.73);
 
@@ -176,7 +174,7 @@ public class CallNumberClassificationInteractorTest {
         // Interactor with all five classifications
         CallNumberClassificationInteractor interactor =
                 new CallNumberClassificationInteractor(
-                        List.of(
+                        () -> List.of(
                                 science,
                                 mathematics,
                                 machines,
@@ -232,9 +230,7 @@ public class CallNumberClassificationInteractorTest {
         );
 
         CallNumberClassificationInteractor interactor =
-                new CallNumberClassificationInteractor(
-                        List.of(classificationA, classificationB)
-                );
+                new CallNumberClassificationInteractor(() -> List.of(classificationA, classificationB));
 
         // Check that a cycle causes an exception
         IllegalStateException exception = assertThrows(
@@ -248,9 +244,8 @@ public class CallNumberClassificationInteractorTest {
 
     @Test
     void testFullCallNumber() throws IOException {
-        List<Classification> classifications = ClassificationCsvReader.load();
         CallNumberClassificationInteractor interactor =
-                new CallNumberClassificationInteractor(classifications);
+                new CallNumberClassificationInteractor(new ClassificationCsvReader());
 
         CallNumber callNumber = new CallNumber("QA76.73.J38 2018");
 
@@ -265,7 +260,7 @@ public class CallNumberClassificationInteractorTest {
     void testNoSpecificMatch() throws IOException {
         List<Classification> classifications = ClassificationCsvReader.load();
         CallNumberClassificationInteractor interactor =
-                new CallNumberClassificationInteractor(classifications);
+                new CallNumberClassificationInteractor(() -> classifications);
 
         List<Classification> result =
                 interactor.findAllClassifications(new CallNumber("QA9999"));
@@ -278,7 +273,7 @@ public class CallNumberClassificationInteractorTest {
     void testClassOnlyCallNumber() throws IOException {
         List<Classification> classifications = ClassificationCsvReader.load();
         CallNumberClassificationInteractor interactor =
-                new CallNumberClassificationInteractor(classifications);
+                new CallNumberClassificationInteractor(() -> classifications);
 
         List<Classification> result =
                 interactor.findAllClassifications(new CallNumber("DA"));

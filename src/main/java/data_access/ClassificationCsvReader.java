@@ -1,6 +1,8 @@
 package data_access;
 
 import entity.Classification;
+import use_case.call_number_classification.ClassificationDataAccessInterface;
+
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
@@ -11,7 +13,28 @@ import java.util.Scanner;
 /**
  * Reads the classification CSV file and creates Classification objects.
  */
-public class ClassificationCsvReader {
+public class ClassificationCsvReader implements ClassificationDataAccessInterface{
+
+    private final List<Classification> classifications;
+
+    /**
+     * Creates a reader and loads classifications from the CSV.
+     *
+     * @throws IOException if the CSV cannot be read
+     */
+    public ClassificationCsvReader() throws IOException {
+        this.classifications = load();
+    }
+
+    /**
+     * Gets the classifications loaded from the CSV.
+     *
+     * @return a list of classifications
+     */
+    @Override
+    public List<Classification> getAllClassifications() {
+        return classifications;
+    }
 
     /**
      * Reads all classifications from the CSV file.

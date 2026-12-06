@@ -48,10 +48,8 @@ class ClassificationCsvReaderTest {
 
     @Test
     void testCsvWorksWithInteractor() throws IOException {
-        List<Classification> classifications = ClassificationCsvReader.load();
-
         CallNumberClassificationInteractor interactor =
-                new CallNumberClassificationInteractor(classifications);
+                new CallNumberClassificationInteractor(new ClassificationCsvReader());
 
         List<Classification> result =
                 interactor.findAllClassifications("QA", 76.73);

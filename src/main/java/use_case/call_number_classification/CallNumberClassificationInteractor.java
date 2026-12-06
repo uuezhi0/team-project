@@ -2,6 +2,7 @@ package use_case.call_number_classification;
 
 import entity.Classification;
 import entity.CallNumber;
+import use_case.call_number_classification.ClassificationDataAccessInterface;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -15,8 +16,13 @@ import java.util.HashSet;
 public class CallNumberClassificationInteractor {
     private final List<Classification> classifications;
 
-    public CallNumberClassificationInteractor(List<Classification> classifications) {
-        this.classifications = classifications;
+    /**
+     * Creates an interactor using classification data.
+     *
+     * @param dataAccess provides the classifications
+     */
+    public CallNumberClassificationInteractor(ClassificationDataAccessInterface dataAccess) {
+        this.classifications = dataAccess.getAllClassifications();
     }
 
     /**
