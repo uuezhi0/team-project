@@ -275,15 +275,13 @@ public class CallNumberClassificationInteractorTest {
         CallNumberClassificationInteractor interactor =
                 new CallNumberClassificationInteractor(() -> classifications);
 
-        List<Classification> result =
-                interactor.findAllClassifications(new CallNumber("DA"));
+        List<Classification> result = interactor.findAllClassifications(new CallNumber("DA"));
 
         assertNotNull(findById(result, "D"));
         assertNotNull(findById(result, "DA1-995"));
     }
 
-    private Classification findById(List<Classification> classifications,
-                                    String id) {
+    private Classification findById(List<Classification> classifications, String id) {
         for (Classification classification : classifications) {
             if (classification.getId().equals(id)) {
                 return classification;
@@ -291,4 +289,41 @@ public class CallNumberClassificationInteractorTest {
         }
         return null;
     }
+
+
+    @Test
+    void testExactClassificationMatch() throws IOException {
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(new ClassificationCsvReader());
+
+        ClassificationLookupResult result =
+                interactor.lookup(new CallNumber("QA76.73"));
+
+        assertTrue(result.isExactMatch());
+        assertNotNull(findById(result.getClassifications(), "QA75.5-76.95"));
+    }
+
+    @Test
+    void testFallbackClassificationMatch() throws IOException {
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(new ClassificationCsvReader());
+
+        ClassificationLookupResult result =
+                interactor.lookup(new CallNumber("QA9999"));
+
+        assertFalse(result.isExactMatch());
+        assertNotNull(findById(result.getClassifications(), "QA1-939"));
+    }
+
+    @Test
+    void testClassOnlyLookupResult() throws IOException {
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(new ClassificationCsvReader());
+
+        ClassificationLookupResult result = interactor.lookup(new CallNumber("DA"));
+
+        assertFalse(result.isExactMatch());
+        assertNotNull(findById(result.getClassifications(), "DA1-995"));
+    }
+
 }

@@ -87,6 +87,29 @@ public class CallNumberClassificationInteractor {
     }
 
     /**
+     * Finds classifications and checks whether a numerical range matched.
+     *
+     * @param callNumber the call number to look up
+     * @return the classifications and whether the match was exact
+     */
+    public ClassificationLookupResult lookup(CallNumber callNumber) {
+        String prefix = callNumber.getClassLetters();
+
+        if (!callNumber.hasClassNumber()) {
+            List<Classification> result = findBroadClassifications(prefix);
+            return new ClassificationLookupResult(result, false);
+        }
+
+        double number = callNumber.getClassNumber();
+
+        boolean exactMatch = !findMatches(prefix, number).isEmpty();
+
+        List<Classification> result = findAllClassifications(prefix, number);
+
+        return new ClassificationLookupResult(result, exactMatch);
+    }
+
+    /**
      * Finds all the classifications that match a call number
      *
      * @param prefix the class letters of the call number
