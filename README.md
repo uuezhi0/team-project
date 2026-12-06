@@ -19,7 +19,6 @@ at the end of the term.
 - Ayesha Abdul-Cader
 - Maria Eduarda Melo Queiroz
 - David Shen
-- Yutong Rao
 ---
 ## Project Description
 ### Information/Utility
