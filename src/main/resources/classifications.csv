@@ -4024,50 +4024,1500 @@ KZD5620-5622.2,KZD,5620,5622.2,Treaties and other international agreements,KZD56
 KZD5648-5680.2,KZD,5648,5680.2,Disarmament and demilitarization regimes in outer space,KZD5614-6715,false,false
 L,L,,,Education,,false,false
 L7-991,L,7,991,Education (General),L,false,false
+L7-97,L,7,97,Periodicals. Societies,L7-991,false,false
+L101,L,101,101,Yearbooks,L7-991,false,false
+L107,L,107,107,Congresses,L7-991,false,false
+L111-791,L,111,791,Official documents. reports. etc.,L7-991,false,false
+L797-898,L,797,898,Educational exhibitions and museums,L7-991,false,false
+L899,L,899,899,School fairs,L7-991,false,false
+L900-991,L,900,991,Directories of educational institutions,L7-991,false,false
 LA5-2396,LA,5,2396,History of education,L,false,false
+LA5-25,LA,5,25,General,LA5-2396,false,false
+LA31-135,LA,31,135,By period,LA5-2396,false,false
+LA173-186,LA,173,186,Higher education,LA5-2396,false,false
+LA201-398,LA,201,398,United States,LA5-2396,false,false
+LA410-2284,LA,410,2284,Other regions or countries,LA5-2396,false,false
+LA2301-2396,LA,2301,2396,Biography,LA5-2396,false,false
 LB5-3640,LB,5,3640,Theory and practice of education,L,false,false
+LB5-45,LB,5,45,General,LB5-3640,false,false
+LB51-885,LB,51,885,Systems of individual educators and writers,LB5-3640,false,false
+LB1025-1050.75,LB,1025,1050.75,Teaching (Principles and practice),LB5-3640,false,false
+LB1049.9-1050.75,LB,1049.9,1050.75,Reading (General),LB1025-1050.75,false,false
+LB1050.9-1091,LB,1050.9,1091,Educational psychology,LB5-3640,false,false
+LB1101-1139,LB,1101,1139,Child study,LB5-3640,false,false
+LB1139.2-1139.5,LB,1139.2,1139.5,Early childhood education,LB5-3640,false,false
+LB1140-1140.5,LB,1140,1140.5,Preschool education. Nursery schools,LB5-3640,false,false
+LB1141-1489,LB,1141,1489,Kindergarten,LB5-3640,false,false
+LB1501-1547,LB,1501,1547,Primary education,LB5-3640,false,false
+LB1555-1602,LB,1555,1602,Elementary or public school education,LB5-3640,false,false
+LB1603-1696.6,LB,1603,1696.6,Secondary education. High schools,LB5-3640,false,false
+LB1705-2286,LB,1705,2286,Education and training of teachers and administrators,LB5-3640,false,false
+LB1771-1773,LB,1771,1773,Certification of teachers,LB1705-2286,false,false
+LB1775-1785,LB,1775,1785,Professional aspects of teaching and school administrators. Vocational guidance,LB1705-2286,false,false
+LB1805-2151,LB,1805,2151,State teachers colleges,LB1705-2286,false,false
+LB1811-1987,LB,1811,1987,United States,LB1805-2151,false,false
+LB1991-2151,LB,1991,2151,Other regions or countries,LB1805-2151,false,false
+LB2165-2278,LB,2165,2278,Teacher training in universities and colleges,LB1705-2286,false,false
+LB2300-2430,LB,2300,2430,Higher education,LB5-3640,false,false
+LB2326.4-2330,LB,2326.4,2330,Institutions of higher education,LB2300-2430,false,false
+LB2331.7-2335.8,LB,2331.7,2335.8,Teaching personnel,LB2300-2430,false,false
+LB2335.86-2335.885,LB,2335.86,2335.885,Trade unions,LB2300-2430,false,false
+LB2335.95-2337,LB,2335.95,2337,Endowments. trusts. etc.,LB2300-2430,false,false
+LB2337.2-2340.8,LB,2337.2,2340.8,Student financial aid,LB2300-2430,false,false
+LB2341-2341.95,LB,2341,2341.95,Supervision and administration. Business management,LB2300-2430,false,false
+LB2351-2359,LB,2351,2359,Admissions and entrance requirements,LB2300-2430,false,false
+LB2361-2365,LB,2361,2365,Curriculum,LB2300-2430,false,false
+LB2366-2367.75,LB,2366,2367.75,College examinations,LB2300-2430,false,false
+LB2371-2372,LB,2371,2372,Graduate education,LB2300-2430,false,false
+LB2381-2391,LB,2381,2391,Academic degrees,LB2300-2430,false,false
+LB2799-2799.3,LB,2799,2799.3,Educational consultants and consulting,LB5-3640,false,false
+LB2801-3095,LB,2801,3095,School administration and organization,LB5-3640,false,false
+LB2831.6-2831.99,LB,2831.6,2831.99,Administrative personnel,LB2801-3095,false,false
+LB2832-2844.1,LB,2832,2844.1,Teaching personnel,LB2801-3095,false,false
+LB2844.52-2844.63,LB,2844.52,2844.63,Trade unions,LB2801-3095,false,false
+LB3011-3095,LB,3011,3095,School management and discipline,LB2801-3095,false,false
+LB3045-3048,LB,3045,3048,Textbooks,LB3011-3095,false,false
+LB3050-3060.87,LB,3050,3060.87,Educational tests. measurements. evaluations and examinations,LB3011-3095,false,false
+LB3201-3325,LB,3201,3325,School architecture and equipment. School physical facilities. Campus planning,LB5-3640,false,false
+LB3401-3495,LB,3401,3495,School hygiene. School health services,LB5-3640,false,false
+LB3497-3499,LB,3497,3499,Hygiene in universities and colleges,LB5-3640,false,false
+LB3525-3575,LB,3525,3575,Special days,LB5-3640,false,false
+LB3602-3640,LB,3602,3640,School life. Student manners and customs,LB5-3640,false,false
 LC8-6691,LC,8,6691,Special aspects of education,L,false,false
+LC8-59,LC,8,59,Forms of education,LC8-6691,false,false
+LC8,LC,8,8,General works,LC8-59,false,false
+LC15,LC,15,15,Conversation and culture,LC8-59,false,false
+LC25-33,LC,25,33,Self-education. Self-culture,LC8-59,false,false
+LC37-44.3,LC,37,44.3,Home education,LC8-59,false,false
+LC45-45.8,LC,45,45.8,Nonformal education,LC8-59,false,false
+LC47-58.7,LC,47,58.7,Private school education,LC8-59,false,false
+LC58-58.7,LC,58,58.7,Preparatory schools. Preparatory school education,LC47-58.7,false,false
+LC59,LC,59,59,Public school education,LC8-59,false,false
+LC65-245,LC,65,245,Social aspects of education,LC8-6691,false,false
+LC65-67.68,LC,65,67.68,Economic aspects of education,LC65-245,false,false
+LC68-70,LC,68,70,Demographic aspects of education,LC65-245,false,false
+LC71-120.4,LC,71,120.4,Education and the state,LC65-245,false,false
+LC72-72.5,LC,72,72.5,Academic freedom,LC71-120.4,false,false
+LC107-120.4,LC,107,120.4,Public school question. Secularization. Religious instruction in the public schools,LC71-120.4,false,false
+LC129-139,LC,129,139,Compulsory education,LC65-245,false,false
+LC142-148.5,LC,142,148.5,Attendance. Dropouts,LC65-245,false,false
+LC149-161,LC,149,161,Literacy. Illiteracy,LC65-245,false,false
+LC165-182,LC,165,182,Higher education and the state,LC65-245,false,false
+LC184-188,LC,184,188,Taxation of schools and colleges,LC65-245,false,false
+LC189-214.53,LC,189,214.53,Educational sociology,LC65-245,false,false
+LC212-212.863,LC,212,212.863,Discrimination in education,LC189-214.53,false,false
+LC212.9-212.93,LC,212.9,212.93,Sex differences in education,LC189-214.53,false,false
+LC213-214.53,LC,213,214.53,Educational equalization. Right to education,LC189-214.53,false,false
+LC215-238.4,LC,215,238.4,Community and the school,LC65-245,false,false
+LC223,LC,223,223,Schools as community centers,LC215-238.4,false,false
+LC225-226.7,LC,225,226.7,Home and school,LC215-238.4,false,false
+LC230-235,LC,230,235,Parent-teacher associations. Home and school associations,LC215-238.4,false,false
+LC237-238.4,LC,237,238.4,College-university and the community,LC215-238.4,false,false
+LC241-245,LC,241,245,Foundations. endowments. funds,LC65-245,false,false
+LC251-951,LC,251,951,Moral and religious education,LC8-6691,false,false
+LC251-318,LC,251,318,Moral education. Character building,LC251-951,false,false
+LC321-951,LC,321,951,Religion and education. Education under church control,LC251-951,false,false
+LC361-629,LC,361,629,Christian education. Church education,LC321-951,false,false
+LC446-454,LC,446,454,Orthodox Eastern Church,LC361-629,false,false
+LC461-510,LC,461,510,Roman Catholic,LC361-629,false,false
+LC531-629,LC,531,629,Protestant,LC361-629,false,false
+LC701-775,LC,701,775,Jewish education,LC321-951,false,false
+LC901-915,LC,901,915,Islamic education,LC321-951,false,false
+LC921-929.7,LC,921,929.7,Buddhist education,LC321-951,false,false
+LC951,LC,951,951,Other,LC321-951,false,false
+LC980-1099.5,LC,980,1099.5,Types of education,LC8-6691,false,false
+LC1001-1024,LC,1001,1024,Humanistic education. Liberal education,LC980-1099.5,false,false
+LC1022-1022.25,LC,1022,1022.25,Computer-assisted education,LC1001-1024,false,false
+LC1025-1027,LC,1025,1027,Collective education,LC980-1099.5,false,false
+LC1030,LC,1030,1030,Communist education,LC980-1099.5,false,false
+LC1031-1034.5,LC,1031,1034.5,Competency based education,LC980-1099.5,false,false
+LC1035-1035.8,LC,1035,1035.8,Basic education. Basic skills education,LC980-1099.5,false,false
+LC1036-1036.8,LC,1036,1036.8,Community education,LC980-1099.5,false,false
+LC1037-1037.8,LC,1037,1037.8,Career education,LC980-1099.5,false,false
+LC1041-1048,LC,1041,1048,Vocational education (General),LC980-1099.5,false,false
+LC1049-1049.8,LC,1049,1049.8,Cooperative education,LC980-1099.5,false,false
+LC1051-1072,LC,1051,1072,Professional education,LC980-1099.5,false,false
+LC1081-1087.4,LC,1081,1087.4,Industrial education (General),LC980-1099.5,false,false
+LC1090-1091,LC,1090,1091,Political education,LC980-1099.5,false,false
+LC1099-1099.5,LC,1099,1099.5,Multicultural education (General),LC980-1099.5,false,false
+LC1200-1203,LC,1200,1203,Inclusive education,LC8-6691,false,false
+LC1390-5160.3,LC,1390,5160.3,Education of special classes of persons,LC8-6691,false,false
+LC1390,LC,1390,1390,Men. Boys,LC1390-5160.3,false,false
+LC1401-2572,LC,1401,2572,Women. Girls,LC1390-5160.3,false,false
+LC2574-2576,LC,2574,2576,Gays. Lesbians. Bisexuals,LC1390-5160.3,false,false
+LC2580-2582,LC,2580,2582,Student-athletes,LC1390-5160.3,false,false
+LC2601-2611,LC,2601,2611,Education in developing countries,LC1390-5160.3,false,false
+LC2630-2638,LC,2630,2638,Asian Americans. Asians in the United States,LC1390-5160.3,false,false
+LC2667-2698,LC,2667,2698,Latin Americans. Hispanic Americans,LC1390-5160.3,false,false
+LC2680-2688,LC,2680,2688,Mexican Americans. Mexicans in the United States,LC2667-2698,false,false
+LC2690-2698,LC,2690,2698,Puerto Ricans. Puerto Ricans in the United States,LC2667-2698,false,false
+LC2699-2913,LC,2699,2913,Blacks. African Americans,LC1390-5160.3,false,false
+LC3001-3501,LC,3001,3501,Asians,LC1390-5160.3,false,false
+LC3503-3520,LC,3503,3520,Romanies. Gypsies,LC1390-5160.3,false,false
+LC3530-3540,LC,3530,3540,Lapps,LC1390-5160.3,false,false
+LC3551-3593,LC,3551,3593,Jews,LC1390-5160.3,false,false
+LC3701-3740,LC,3701,3740,Immigrants or ethnic and linguistic minorities. Bilingual schools and bilingual education,LC1390-5160.3,false,false
+LC3745-3747,LC,3745,3747,Children of immigrants (First generation),LC1390-5160.3,false,false
+LC3950-4806.5,LC,3950,4806.5,Exceptional children and youth. Special education,LC1390-5160.3,false,false
+LC3991-4000,LC,3991,4000,Gifted children and youth,LC3950-4806.5,false,false
+LC4001-4806.5,LC,4001,4806.5,Children and youth with disabilities. Learning disabled children and youth,LC3950-4806.5,false,false
+LC4812-5160.3,LC,4812,5160.3,Other special classes,LC1390-5160.3,false,false
+LC5161-5163,LC,5161,5163,Fundamental education,LC8-6691,false,false
+LC5201-6660.4,LC,5201,6660.4,Education extension. Adult education. Continuing education,LC8-6691,false,false
+LC5451-5493,LC,5451,5493,Aged education,LC5201-6660.4,false,false
+LC5501-5560,LC,5501,5560,Evening schools,LC5201-6660.4,false,false
+LC5701-5771,LC,5701,5771,Vacation schools. Summer schools,LC5201-6660.4,false,false
+LC5800-5808,LC,5800,5808,Distance education,LC5201-6660.4,false,false
+LC5900-6101,LC,5900,6101,Correspondence schools,LC5201-6660.4,false,false
+LC6201-6401,LC,6201,6401,University extension,LC5201-6660.4,false,false
+LC6501-6560.4,LC,6501,6560.4,Lyceums and lecture courses. Forums,LC5201-6660.4,false,false
+LC6571-6581,LC,6571,6581,Radio and television extension courses. Instruction by radio and television,LC5201-6660.4,false,false
+LC6601-6660.4,LC,6601,6660.4,Reading circles and correspondence clubs,LC5201-6660.4,false,false
+LC6681,LC,6681,6681,Education and travel,LC8-6691,false,false
+LC6691,LC,6691,6691,Traveling educational exhibits,LC8-6691,false,false
 LD13-7501,LD,13,7501,Individual institutions - United States,L,false,false
+LD13-7251,LD,13,7251,Universities. Colleges,LD13-7501,false,false
+LD6501,LD,6501,6501,Community colleges. Junior colleges,LD13-7251,false,false
+LD7020-7251,LD,7020,7251,Women's colleges,LD13-7251,false,false
+LD7501,LD,7501,7501,Secondary and elementary schools,LD13-7501,false,false
 LE3-78,LE,3,78,Individual institutions - America (except United States),L,false,false
+LE3-5,LE,3,5,Canada,LE3-78,false,false
+LE7-9,LE,7,9,Mexico,LE3-78,false,false
+LE11-13,LE,11,13,Central America,LE3-78,false,false
+LE15-17,LE,15,17,West Indies,LE3-78,false,false
+LE21-78,LE,21,78,South America,LE3-78,false,false
+LE21-23,LE,21,23,Argentina,LE21-78,false,false
+LE27-29,LE,27,29,Bolivia,LE21-78,false,false
+LE31-33,LE,31,33,Brazil,LE21-78,false,false
+LE36-38,LE,36,38,Chile,LE21-78,false,false
+LE41-43,LE,41,43,Colombia,LE21-78,false,false
+LE46-48,LE,46,48,Ecuador,LE21-78,false,false
+LE51-59,LE,51,59,Guianas,LE21-78,false,false
+LE61-63,LE,61,63,Paraguay,LE21-78,false,false
+LE66-68,LE,66,68,Peru,LE21-78,false,false
+LE71-73,LE,71,73,Uruguay,LE21-78,false,false
+LE76-78,LE,76,78,Venezuela,LE21-78,false,false
 LF14-5627,LF,14,5627,Individual institutions - Europe,L,false,false
+LF14-1257,LF,14,1257,Great Britain,LF14-5627,false,false
+LF14-797,LF,14,797,England,LF14-1257,false,false
+LF800-957,LF,800,957,Ireland,LF14-1257,false,false
+LF960-1137,LF,960,1137,Scotland,LF14-1257,false,false
+LF1140-1257,LF,1140,1257,Wales,LF14-1257,false,false
+LF(1311)-1537,LF,1311,1537,Austria,LF14-5627,true,false
+LF1541-1549,LF,1541,1549,Czech Republic,LF14-5627,false,false
+LF1550-1550.8,LF,1550,1550.8,Slovakia,LF14-5627,false,false
+LF1561-1697,LF,1561,1697,Hungary,LF14-5627,false,false
+LF1705-1709,LF,1705,1709,Finland,LF14-5627,false,false
+LF1711-2397,LF,1711,2397,France,LF14-5627,false,false
+LF2402-3197,LF,2402,3197,Germany,LF14-5627,false,false
+LF3211-3247,LF,3211,3247,Greece,LF14-5627,false,false
+LF3248-3897,LF,3248,3897,Italy,LF14-5627,false,false
+LF3899,LF,3899,3899,Malta,LF14-5627,false,false
+LF3911-4067,LF,3911,4067,Belgium,LF14-5627,false,false
+LF4069,LF,4069,4069,Luxembourg,LF14-5627,false,false
+LF4071-4197,LF,4071,4197,Netherlands,LF14-5627,false,false
+LF4203-4209,LF,4203,4209,Poland,LF14-5627,false,false
+LF(4211)-4437,LF,4211,4437,Russia (Federation),LF14-5627,true,false
+LF4440-4441,LF,4440,4441,Estonia,LF14-5627,false,false
+LF4443-4444,LF,4443,4444,Latvia,LF14-5627,false,false
+LF4445-4446,LF,4445,4446,Lithuania,LF14-5627,false,false
+LF4447.2-4447.5,LF,4447.2,4447.5,Belarus,LF14-5627,false,false
+LF4448-4448.5,LF,4448,4448.5,Moldova,LF14-5627,false,false
+LF4449.2-4449.5,LF,4449.2,4449.5,Ukraine,LF14-5627,false,false
+LF4451-4487,LF,4451,4487,Denmark,LF14-5627,false,false
+LF4488-4488.2,LF,4488,4488.2,Faroe Islands,LF14-5627,false,false
+LF4489-4491,LF,4489,4491,Iceland,LF14-5627,false,false
+LF4493-4537,LF,4493,4537,Norway,LF14-5627,false,false
+LF4539-4607,LF,4539,4607,Sweden,LF14-5627,false,false
+LF4610-4827,LF,4610,4827,Spain,LF14-5627,false,false
+LF4831-4887,LF,4831,4887,Portugal,LF14-5627,false,false
+LF4901-5047,LF,4901,5047,Switzerland,LF14-5627,false,false
+LF5051-5627,LF,5051,5627,Turkey and the Baltic states,LF14-5627,false,false
 LG21-961,LG,21,961,Individual institutions - Asia. Africa. Indian Ocean islands. Australia. New Zealand. Pacific islands,L,false,false
+LG21-395,LG,21,395,Asia,LG21-961,false,false
+LG21,LG,21,21,Afghanistan,LG21-395,false,false
+LG51-53,LG,51,53,China,LG21-395,false,false
+LG55-57,LG,55,57,Taiwan,LG21-395,false,false
+LG60-170.2,LG,60,170.2,India. Pakistan. Bangladesh. Burma. Sri Lanka. Nepal,LG21-395,false,false
+LG171-172,LG,171,172,Indochina,LG21-395,false,false
+LG173,LG,173,173,Malaysia,LG21-395,false,false
+LG181-184,LG,181,184,Indonesia,LG21-395,false,false
+LG185-187,LG,185,187,Papua-New Guinea (Ter.),LG21-395,false,false
+LG200-227,LG,200,227,Philippines,LG21-395,false,false
+LG240-277,LG,240,277,Japan,LG21-395,false,false
+LG281-285,LG,281,285,Korea,LG21-395,false,false
+LG291,LG,291,291,Iran,LG21-395,false,false
+LG302.2-320,LG,302.2,320,Former Soviet republics in Asia,LG21-395,false,false
+LG321,LG,321,321,Asia Minor,LG21-395,false,false
+LG331-331.5,LG,331,331.5,Armenia (Republic),LG21-395,false,false
+LG332.2-332.5,LG,332.2,332.5,Azerbaijan,LG21-395,false,false
+LG332.7-332.9,LG,332.7,332.9,Georgia (Republic),LG21-395,false,false
+LG333,LG,333,333,Bahrain,LG21-395,false,false
+LG338,LG,338,338,Iraq,LG21-395,false,false
+LG341-345,LG,341,345,Israel. Palestine,LG21-395,false,false
+LG346,LG,346,346,Jordan,LG21-395,false,false
+LG347,LG,347,347,Kuwait,LG21-395,false,false
+LG351-357,LG,351,357,Lebanon,LG21-395,false,false
+LG358,LG,358,358,Qatar,LG21-395,false,false
+LG359,LG,359,359,Saudi Arabia,LG21-395,false,false
+LG361-367,LG,361,367,Syria,LG21-395,false,false
+LG370,LG,370,370,Yeman (Yemen Arab Republic),LG21-395,false,false
+LG395,LG,395,395,Other,LG21-395,false,false
+LG401-681,LG,401,681,Africa,LG21-961,false,false
+LG401,LG,401,401,Ethiopia,LG401-681,false,false
+LG405-411,LG,405,411,South Africa,LG401-681,false,false
+LG416,LG,416,416,Botswana,LG401-681,false,false
+LG418,LG,418,418,Kenya,LG401-681,false,false
+LG419,LG,419,419,Lesotho,LG401-681,false,false
+LG421-423,LG,421,423,Uganda,LG401-681,false,false
+LG431-438,LG,431,438,Natal,LG401-681,false,false
+LG441-443,LG,441,443,Malawi,LG401-681,false,false
+LG451,LG,451,451,Orange Free State,LG401-681,false,false
+LG454,LG,454,454,Swaziland,LG401-681,false,false
+LG457,LG,457,457,Transkei,LG401-681,false,false
+LG459,LG,459,459,Venda,LG401-681,false,false
+LG461-462,LG,461,462,Zimbabwe,LG401-681,false,false
+LG468,LG,468,468,Tanzania,LG401-681,false,false
+LG469,LG,469,469,Zambia,LG401-681,false,false
+LG471-475,LG,471,475,Transvaal,LG401-681,false,false
+LG478,LG,478,478,Zululand,LG401-681,false,false
+LG481-505,LG,481,505,West Africa,LG401-681,false,false
+LG481-483,LG,481,483,Nigeria,LG481-505,false,false
+LG497-499,LG,497,499,Ghana,LG481-505,false,false
+LG511,LG,511,511,Egypt,LG401-681,false,false
+LG513-514,LG,513,514,Sudan,LG401-681,false,false
+LG521,LG,521,521,Algeria and Tunisia,LG401-681,false,false
+LG525,LG,525,525,Burundi,LG401-681,false,false
+LG531-536,LG,531,536,French Equatorial Africa. French Congo,LG401-681,false,false
+LG541-543,LG,541,543,Madagascar,LG401-681,false,false
+LG545-547,LG,545,547,Rwanda,LG401-681,false,false
+LG551-552,LG,551,552,Senegal,LG401-681,false,false
+LG553-554,LG,553,554,Benin,LG401-681,false,false
+LG559-560,LG,559,560,Ivory Coast,LG401-681,false,false
+LG561,LG,561,561,Mali,LG401-681,false,false
+LG581-593,LG,581,593,German Africa (Former),LG401-681,false,false
+LG601-611,LG,601,611,Italian Africa (Former),LG401-681,false,false
+LG615,LG,615,615,Zaire,LG401-681,false,false
+LG621,LG,621,621,Liberia,LG401-681,false,false
+LG631-632,LG,631,632,Morocco,LG401-681,false,false
+LG641-651,LG,641,651,Portuguese Africa (Former),LG401-681,false,false
+LG671,LG,671,671,Spanish Africa,LG401-681,false,false
+LG681,LG,681,681,Libya,LG401-681,false,false
+LG690,LG,690,690,Indian Ocean islands,LG21-961,false,false
+LG715-720,LG,715,720,Australia,LG21-961,false,false
+LG741-745,LG,741,745,New Zealand,LG21-961,false,false
+LG961,LG,961,961,Pacific islands,LG21-961,false,false
 LH1-9,LH,1,9,College and school magazines and papers,L,false,false
 LJ3-165,LJ,3,165,Student fraternities and societies - United States,L,false,false
 LT6-501,LT,6,501,Textbooks,L,false,false
 M,M,,,Music and books on music,,false,false
 M1-5000,M,1,5000,Music,M,false,false
+M1-1.A15,M,1,1,Music printed or copied in manuscript in the United States or the colonies before 1860,M1-5000,false,false
+M1.A5-3.3,M,1,3.3,Collections,M1-5000,false,false
+M1.A5-Z,M,1,,Miscellaneous,M1.A5-3.3,false,false
+M2-2.3,M,2,2.3,Musical sources,M1.A5-3.3,false,false
+M3-3.3,M,3,3.3,Collected works of individual composers,M1.A5-3.3,false,false
+M5-1480,M,5,1480,Instrumental music,M1-5000,false,false
+M5,M,5,5,Collections,M5-1480,false,false
+M6-175.5,M,6,175.5,One solo instrument,M5-1480,false,false
+M176,M,176,176,Motion picture music,M5-1480,false,false
+M176.5,M,176.5,176.5,Radio and television music,M5-1480,false,false
+M177-990,M,177,990,Two or more solo instruments,M5-1480,false,false
+M1000-1075,M,1000,1075,Orchestra,M5-1480,false,false
+M1100-1160,M,1100,1160,String orchestra,M5-1480,false,false
+M1200-1270,M,1200,1270,Band,M5-1480,false,false
+M1350-1366,M,1350,1366,Other ensembles,M5-1480,false,false
+M1375-1420,M,1375,1420,Instrumental music for children,M5-1480,false,false
+M1470-1480,M,1470,1480,Aleatory music. Electronic music. Mixed media,M5-1480,false,false
+M1490,M,1490,1490,Music printed or copied in manuscript before 1700,M1-5000,false,false
+M1495-2199,M,1495,2199,Vocal music,M1-5000,false,false
+M1495,M,1495,1495,Collections,M1495-2199,false,false
+M1497-1998,M,1497,1998,Secular vocal music,M1495-2199,false,false
+M1497,M,1497,1497,Collections,M1497-1998,false,false
+M1500-1527.8,M,1500,1527.8,Dramatic music,M1497-1998,false,false
+M1528-1529.5,M,1528,1529.5,Two or more solo voices,M1497-1998,false,false
+M1530-1609,M,1530,1609,Choruses,M1497-1998,false,false
+M1611-1624.8,M,1611,1624.8,One solo voice,M1497-1998,false,false
+M1625-1626,M,1625,1626,Recitations with music,M1497-1998,false,false
+M1627-1853,M,1627,1853,Folk. national and ethnic music,M1497-1998,false,false
+M1900-1985,M,1900,1985,Songs of specific groups or on specific topics,M1497-1998,false,false
+M1990-1998,M,1990,1998,Secular vocal music for children,M1497-1998,false,false
+M1999-2199,M,1999,2199,Sacred vocal music,M1495-2199,false,false
+M1999,M,1999,1999,Collections,M1999-2199,false,false
+M2000-2007,M,2000,2007,Dramatic music,M1999-2199,false,false
+M2010-2017.6,M,2010,2017.6,Choral services. etc.,M1999-2199,false,false
+M2018-2019.5,M,2018,2019.5,Two or more solo voices,M1999-2199,false,false
+M2020-2101.5,M,2020,2101.5,Choruses,M1999-2199,false,false
+M2102-2114.8,M,2102,2114.8,One solo voice,M1999-2199,false,false
+M2115-2146,M,2115,2146,Hymnals. Hymn collections,M1999-2199,false,false
+M2147-2188,M,2147,2188,Liturgy and ritual,M1999-2199,false,false
+M2190-2196,M,2190,2196,Sacred vocal music for children,M1999-2199,false,false
+M2198-2199,M,2198,2199,Popular religious and devotional music,M1999-2199,false,false
+M5000,M,5000,5000,Unidentified compositions,M1-5000,false,false
 ML1-3930,ML,1,3930,Literature on music,M,false,false
+ML1-5,ML,1,5,Periodicals. Serials,ML1-3930,false,false
+ML12-21,ML,12,21,Directories. Almanacs,ML1-3930,false,false
+ML25-28,ML,25,28,Societies and other organizations,ML1-3930,false,false
+ML29-31,ML,29,31,Special collections,ML1-3930,false,false
+ML32-33,ML,32,33,Institutions,ML1-3930,false,false
+ML35-38,ML,35,38,Festivals. Congresses,ML1-3930,false,false
+ML40-44,ML,40,44,Programs,ML1-3930,false,false
+ML45,ML,45,45,Circulars and advertisements,ML1-3930,false,false
+ML46,ML,46,46,Scrapbooks,ML1-3930,false,false
+ML47-54.8,ML,47,54.8,Librettos. Texts. Scenarios,ML1-3930,false,false
+ML55-89,ML,55,89,Aspects of the field of music as a whole,ML1-3930,false,false
+ML93-96.5,ML,93,96.5,Manuscript studies and manuscripts,ML1-3930,false,false
+ML100-109,ML,100,109,Dictionaries. Encyclopedias,ML1-3930,false,false
+ML110-111.5,ML,110,111.5,Music librarianship,ML1-3930,false,false
+ML112-112.5,ML,112,112.5,Music printing and publishing,ML1-3930,false,false
+ML112.8-158.8,ML,112.8,158.8,Bibliography,ML1-3930,false,false
+ML159-3785,ML,159,3785,History and criticism,ML1-3930,false,false
+ML159-161,ML,159,161,General works,ML159-3785,false,false
+ML162-197,ML,162,197,By period,ML159-3785,false,false
+ML198-360.6,ML,198,360.6,By region or country,ML159-3785,false,false
+ML385-429,ML,385,429,Biography,ML159-3785,false,false
+ML430-458,ML,430,458,Composition and performance,ML159-3785,false,false
+ML459-1380,ML,459,1380,Instruments and instrumental music,ML159-3785,false,false
+ML1400-3275,ML,1400,3275,Vocal music,ML159-3785,false,false
+ML3300-3351,ML,3300,3351,Program music,ML159-3785,false,false
+ML3400-3465,ML,3400,3465,Dance music,ML159-3785,false,false
+ML3469-3541,ML,3469,3541,Popular music,ML159-3785,false,false
+ML3544-3776,ML,3544,3776,Folk. national. and ethnic music,ML159-3785,false,false
+ML3780,ML,3780,3780,Music on particular topics,ML159-3785,false,false
+ML3785,ML,3785,3785,Musical journalism,ML159-3785,false,false
+ML3790-3792,ML,3790,3792,Music trade,ML1-3930,false,false
+ML3795,ML,3795,3795,Music as a profession. Vocational guidance,ML1-3930,false,false
+ML3797-3799.5,ML,3797,3799.5,Musical research,ML1-3930,false,false
+ML3800-3923,ML,3800,3923,Philosophical and societal aspects of music. Physics and acoustics of music. Physiological aspects of music,ML1-3930,false,false
+ML3800,ML,3800,3800,General works,ML3800-3923,false,false
+ML3805-3817,ML,3805,3817,Physics and acoustics,ML3800-3923,false,false
+ML3820,ML,3820,3820,Physiological aspects of music,ML3800-3923,false,false
+ML3830-3840,ML,3830,3840,Psychology,ML3800-3923,false,false
+ML3845-3877,ML,3845,3877,Aesthetics,ML3800-3923,false,false
+ML3880-3915,ML,3880,3915,Criticism,ML3800-3923,false,false
+ML3916-3918,ML,3916,3918,Social and political aspects of music,ML3800-3923,false,false
+ML3919-3920,ML,3919,3920,Moral influence of music. Therapeutic use of music,ML3800-3923,false,false
+ML3921-3921.8,ML,3921,3921.8,Religious aspects of music,ML3800-3923,false,false
+ML3922,ML,3922,3922,Music in the workplace,ML3800-3923,false,false
+ML3928-3930,ML,3928,3930,Literature for children,ML1-3930,false,false
 MT1-960,MT,1,960,Instruction and study,M,false,false
+MT1,MT,1,1,General works,MT1-960,false,false
+MT2.5,MT,2.5,2.5,Music study abroad,MT1-960,false,false
+MT3-5,MT,3,5,History,MT1-960,false,false
+MT5.5-7,MT,5.5,7,Music theory,MT1-960,false,false
+MT9-15,MT,9,15,Printed pedagogical aids,MT1-960,false,false
+MT9,MT,9,9,Examinations. exercises. etc.,MT9-15,false,false
+MT10,MT,10,10,Teachers' and supervisors' manuals. etc.,MT9-15,false,false
+MT15,MT,15,15,Charts. diagrams. etc.,MT9-15,false,false
+MT17,MT,17,17,Music in special education,MT1-960,false,false
+MT18,MT,18,18,Music in colleges and universities,MT1-960,false,false
+MT20-34,MT,20,34,Systems and methods,MT1-960,false,false
+MT35-39,MT,35,39,Notation,MT1-960,false,false
+MT40-67,MT,40,67,Composition. Elements and techniques of music,MT1-960,false,false
+MT68,MT,68,68,Improvisation. Accompaniment. Transposition,MT1-960,false,false
+MT70-74,MT,70,74,Instrumentation and orchestration,MT1-960,false,false
+MT75,MT,75,75,Interpretation,MT1-960,false,false
+MT80,MT,80,80,Embellishment,MT1-960,false,false
+MT82,MT,82,82,Memorizing,MT1-960,false,false
+MT85,MT,85,85,Conducting. Score reading and playing,MT1-960,false,false
+MT87,MT,87,87,Community music,MT1-960,false,false
+MT88,MT,88,88,Administration and instruction of vocal groups,MT1-960,false,false
+MT90-146,MT,90,146,Analysis and appreciation of musical works,MT1-960,false,false
+MT150,MT,150,150,Audio-visual aids,MT1-960,false,false
+MT155,MT,155,155,Music theory for children,MT1-960,false,false
+MT165,MT,165,165,Tuning,MT1-960,false,false
+MT170-810,MT,170,810,Instrumental techniques,MT1-960,false,false
+MT179-258,MT,179,258,Keyboard instruments,MT170-810,false,false
+MT259-338,MT,259,338,Stringed instruments. Bowed stringed instruments,MT170-810,false,false
+MT339-533,MT,339,533,Wind instruments,MT170-810,false,false
+MT539-654,MT,539,654,Plucked instruments,MT170-810,false,false
+MT655-725,MT,655,725,Percussion and other instruments,MT170-810,false,false
+MT728-735,MT,728,735,Ensembles,MT170-810,false,false
+MT737,MT,737,737,Motion picture accompanying,MT170-810,false,false
+MT740-810,MT,740,810,Instrumental techniques for children,MT170-810,false,false
+MT820-915,MT,820,915,Singing and vocal technique,MT1-960,false,false
+MT898-915,MT,898,915,Vocal techniques for children,MT820-915,false,false
+MT918-948,MT,918,948,School music,MT1-960,false,false
+MT920-925,MT,920,925,Kindergarten,MT918-948,false,false
+MT930-948,MT,930,948,Elementary schools. Junior high schools. High schools,MT918-948,false,false
+MT949.5,MT,949.5,949.5,Whistling,MT1-960,false,false
+MT950,MT,950,950,Music to accompany instruction in ballet. folk dancing. gymnastics. etc.,MT1-960,false,false
+MT955-956,MT,955,956,Musical theater,MT1-960,false,false
+MT960,MT,960,960,Music in the theater,MT1-960,false,false
 N,N,,,Fine arts,,false,false
 N1-(9211),N,1,9211,Visual arts,N,false,true
+N1-58,N,1,58,General,N1-(9211),false,false
+N61-72,N,61,72,Theory. Philosophy. Aesthetics of the visual arts,N1-(9211),false,false
+N81-390,N,81,390,Study and teaching. Research,N1-(9211),false,false
+N400-3990,N,400,3990,Art museums. galleries. etc.,N1-(9211),false,false
+N4390-5098,N,4390,5098,Exhibitions,N1-(9211),false,false
+N5198-5299,N,5198,5299,Private collections and collectors,N1-(9211),false,false
+N5300-7418,N,5300,7418,History,N1-(9211),false,false
+N7420-7525.8,N,7420,7525.8,General works,N1-(9211),false,false
+N7560-8266,N,7560,8266,Special subjects of art,N1-(9211),false,false
+N8350-8356,N,8350,8356,Art as a profession. Artists,N1-(9211),false,false
+N8510-8553,N,8510,8553,Art studios. materials. etc.,N1-(9211),false,false
+N8554-8585,N,8554,8585,Examination and conservation of works of art,N1-(9211),false,false
+N8600-8675,N,8600,8675,Economics of art,N1-(9211),false,false
+N8700-9165,N,8700,9165,Art and the state. Public art,N1-(9211),false,false
 NA1-9428,NA,1,9428,Architecture,N,false,false
+NA1-60,NA,1,60,General,NA1-9428,false,false
+NA100-130,NA,100,130,Architecture and the state,NA1-9428,false,false
+NA190-1555.5,NA,190,1555.5,History,NA1-9428,false,false
+NA1995,NA,1995,1995,Architecture as a profession,NA1-9428,false,false
+NA2000-2320,NA,2000,2320,Study and teaching. Research,NA1-9428,false,false
+NA2335-2360,NA,2335,2360,Competitions,NA1-9428,false,false
+NA2400-2460,NA,2400,2460,Museums. Exhibitions,NA1-9428,false,false
+NA2500-2599,NA,2500,2599,General works,NA1-9428,false,false
+NA2599.5-2599.9,NA,2599.5,2599.9,Architectural criticism,NA1-9428,false,false
+NA2695-2793,NA,2695,2793,Architectural drawing and design,NA1-9428,false,false
+NA2835-4050,NA,2835,4050,Details and decoration,NA1-9428,false,false
+NA4100-8480,NA,4100,8480,Special classes of buildings,NA1-9428,false,false
+NA4100-4145,NA,4100,4145,Classed by material,NA4100-8480,false,false
+NA4150-4160,NA,4150,4160,Classed by form,NA4100-8480,false,false
+NA4170-8480,NA,4170,8480,Classed by use,NA4100-8480,false,false
+NA4170-(7020),NA,4170,7020,Public buildings,NA4170-8480,false,true
+NA4590-5621,NA,4590,5621,Religious architecture,NA4170-(7020),false,false
+NA7100-7884,NA,7100,7884,Domestic architecture. Houses. Dwellings,NA4170-8480,false,false
+NA7910-8125,NA,7910,8125,Clubhouses. guild houses. etc.,NA4170-8480,false,false
+NA8200-8260,NA,8200,8260,Farm architecture,NA4170-8480,false,false
+NA8300-8480,NA,8300,8480,Outbuildings. gates. fences. etc.,NA4170-8480,false,false
+NA9000-9428,NA,9000,9428,Aesthetics of cities. City planning and beautifying,NA1-9428,false,false
 NB1-1952,NB,1,1952,Sculpture,N,false,false
+NB1-50,NB,1,50,General,NB1-1952,false,false
+NB60-1115,NB,60,1115,History Including collective biography,NB1-1952,false,false
+NB1120-1133,NB,1120,1133,Study and teaching,NB1-1952,false,false
+NB1134-1134.4,NB,1134,1134.4,Competitions,NB1-1952,false,false
+NB1135-1150,NB,1135,1150,General works,NB1-1952,false,false
+NB1160-1195,NB,1160,1195,Designs and technique,NB1-1952,false,false
+NB1199-1200,NB,1199,1200,Restoration of sculptures,NB1-1952,false,false
+NB1203-1270,NB,1203,1270,Special materials,NB1-1952,false,false
+NB1272-1291,NB,1272,1291,Mobiles. color. sculpture gardens. etc.,NB1-1952,false,false
+NB1293-1895,NB,1293,1895,Special forms,NB1-1952,false,false
+NB1293-1310,NB,1293,1310,Portrait sculpture,NB1293-1895,false,false
+NB1312-1313,NB,1312,1313,Equestrian statues,NB1293-1895,false,false
+NB1330-1685,NB,1330,1685,Sculptural monuments,NB1293-1895,false,false
+NB1750-1793,NB,1750,1793,Religious monuments and shrines,NB1293-1895,false,false
+NB1800-1880,NB,1800,1880,Sepulchral monuments,NB1293-1895,false,false
+NB1910-1952,NB,1910,1952,Special subjects,NB1-1952,false,false
 NC1-1940,NC,1,1940,Drawing. Design. Illustration,N,false,false
+NC1-45,NC,1,45,General Including collective biography,NC1-1940,false,false
+NC50-266,NC,50,266,History of drawing,NC1-1940,false,false
+NC390-670,NC,390,670,Study and teaching,NC1-1940,false,false
+NC673-677,NC,673,677,Competitions,NC1-1940,false,false
+NC703-725,NC,703,725,General works,NC1-1940,false,false
+NC730-758,NC,730,758,Technique,NC1-1940,false,false
+NC760-825,NC,760,825,Special subjects,NC1-1940,false,false
+NC845-915,NC,845,915,Graphic art materials,NC1-1940,false,false
+NC930,NC,930,930,Conservation and restoration of drawings,NC1-1940,false,false
+NC950-(996),NC,950,996,Illustration,NC1-1940,false,true
+NC997-1003,NC,997,1003,Commercial art. Advertising art,NC1-1940,false,false
+NC1280-1284,NC,1280,1284,Printed ephemera. Imagerie populaire,NC1-1940,false,false
+NC1300-1766,NC,1300,1766,Pictorial humor. caricature. etc.,NC1-1940,false,false
+NC1800-1850,NC,1800,1850,Posters,NC1-1940,false,false
+NC1860-1896,NC,1860,1896,Greeting cards. postcards. invitations. book jackets. etc.,NC1-1940,false,false
+NC1920-1940,NC,1920,1940,Copying. enlarging. and reduction of drawings,NC1-1940,false,false
 ND25-3416,ND,25,3416,Painting,N,false,false
+ND25-(48),ND,25,48,General,ND25-3416,false,true
+ND49-813,ND,49,813,History,ND25-3416,false,false
+ND1115-1120,ND,1115,1120,Study and teaching,ND25-3416,false,false
+ND1130-1156,ND,1130,1156,General works,ND25-3416,false,false
+ND1288-1460,ND,1288,1460,Special subjects,ND25-3416,false,false
+ND1290-1293,ND,1290,1293,Human figure,ND1288-1460,false,false
+ND1300-1337,ND,1300,1337,Portraits,ND1288-1460,false,false
+ND1340-1367,ND,1340,1367,Landscape painting,ND1288-1460,false,false
+ND1370-1375,ND,1370,1375,Marine painting,ND1288-1460,false,false
+ND1380-1383,ND,1380,1383,Animals. Birds,ND1288-1460,false,false
+ND1385-1388,ND,1385,1388,Sports. Hunting. fishing. etc.,ND1288-1460,false,false
+ND1390-1393,ND,1390,1393,Still life,ND1288-1460,false,false
+ND1400-1403,ND,1400,1403,Flowers. Fruit. Trees,ND1288-1460,false,false
+ND1410-1460,ND,1410,1460,Other subjects,ND1288-1460,false,false
+ND1470-1625,ND,1470,1625,Technique and materials,ND25-3416,false,false
+ND1630-1662,ND,1630,1662,Examination and conservation of paintings,ND25-3416,false,false
+ND1700-2495,ND,1700,2495,Watercolor painting,ND25-3416,false,false
+ND2550-2733,ND,2550,2733,Mural painting,ND25-3416,false,false
+ND2889-3416,ND,2889,3416,Illuminating of manuscripts and books,ND25-3416,false,false
 NE1-3002,NE,1,3002,Print media,N,false,false
+NE1-978,NE,1,978,Printmaking and engraving,NE1-3002,false,false
+NE1-90,NE,1,90,General,NE1-978,false,false
+NE218-(330),NE,218,330,Engraved portraits. Self-portraits,NE1-978,false,true
+NE380,NE,380,380,Conservation and restoration of prints,NE1-978,false,false
+NE390-395,NE,390,395,Collected works,NE1-978,false,false
+NE400-773,NE,400,773,History of printmaking,NE1-978,false,false
+NE830-898,NE,830,898,General works,NE1-978,false,false
+NE951-962,NE,951,962,Special subjects,NE1-978,false,false
+NE965-965.3,NE,965,965.3,Tradesmen's cards,NE1-978,false,false
+NE970-973,NE,970,973,Study and teaching,NE1-978,false,false
+NE975-975.4,NE,975,975.4,Competitions,NE1-978,false,false
+NE977-978,NE,977,978,Equipment,NE1-978,false,false
+NE1000-1352,NE,1000,1352,Wood engraving,NE1-3002,false,false
+NE1000-1027,NE,1000,1027,General,NE1000-1352,false,false
+NE1030-1196.3,NE,1030,1196.3,History,NE1000-1352,false,false
+NE1220-1233,NE,1220,1233,General works,NE1000-1352,false,false
+NE1310-1326.5,NE,1310,1326.5,Japanese prints,NE1000-1352,false,false
+NE1330-1336,NE,1330,1336,Linoleum block prints,NE1000-1352,false,false
+NE1340,NE,1340,1340,Fish prints,NE1000-1352,false,false
+NE1344-1345,NE,1344,1345,Potato prints,NE1000-1352,false,false
+NE1350-1352,NE,1350,1352,Other materials used in relief printing,NE1000-1352,false,false
+NE1400-1879,NE,1400,1879,Metal engraving,NE1-3002,false,false
+NE1400-1422,NE,1400,1422,General,NE1400-1879,false,false
+NE1620-1630,NE,1620,1630,General works,NE1400-1879,false,false
+NE1634-1749,NE,1634,1749,History,NE1400-1879,false,false
+NE1750-1775,NE,1750,1775,Copper engraving,NE1400-1879,false,false
+NE1850-1879,NE,1850,1879,Color prints,NE1400-1879,false,false
+NE1940-2232.5,NE,1940,2232.5,Etching and aquatint,NE1-3002,false,false
+NE1940-1975,NE,1940,1975,General,NE1940-2232.5,false,false
+NE1980-2055.5,NE,1980,2055.5,History,NE1940-2232.5,false,false
+NE2120-2140,NE,2120,2140,General works,NE1940-2232.5,false,false
+NE2141-2149,NE,2141,2149,Special subjects,NE1940-2232.5,false,false
+NE2220-2225,NE,2220,2225,Dry point,NE1940-2232.5,false,false
+NE2236-2240.6,NE,2236,2240.6,Serigraphy,NE1-3002,false,false
+NE2242-2246,NE,2242,2246,Monotype (Printmaking),NE1-3002,false,false
+NE2250-2570,NE,2250,2570,Lithography,NE1-3002,false,false
+NE2685-2685.8,NE,2685,2685.8,Lumiprints,NE1-3002,false,false
+NE2690,NE,2690,2690,Engraving on glass,NE1-3002,false,false
+NE2800-2880,NE,2800,2880,Printing of engravings,NE1-3002,false,false
+NE3000-3002,NE,3000,3002,Copying art. Copying machine art,NE1-3002,false,false
 NK1-(9990),NK,1,9990,Decorative arts,N,false,true
+NK1-570,NK,1,570,General,NK1-(9990),false,false
+NK600-806,NK,600,806,History,NK1-(9990),false,false
+NK1135-1149.5,NK,1135,1149.5,Arts and crafts movement,NK1-(9990),false,false
+NK1160-1590,NK,1160,1590,Decoration and ornament. Design,NK1-(9990),false,false
+NK1160-1174,NK,1160,1174,General,NK1160-1590,false,false
+NK1175-(1498),NK,1175,1498,History,NK1160-1590,false,true
+NK1505-1535,NK,1505,1535,General works,NK1160-1590,false,false
+NK1548-1590,NK,1548,1590,Special subjects for design,NK1160-1590,false,false
+NK1648-1678,NK,1648,1678,Religious art,NK1-(9990),false,false
+NK1700-2195,NK,1700,2195,Interior decoration. House decoration,NK1-(9990),false,false
+NK1700-2138,NK,1700,2138,General. History. etc. Including special rooms,NK1700-2195,false,false
+NK2140-2180,NK,2140,2180,Decorative painting,NK1700-2195,false,false
+NK2190-2192,NK,2190,2192,Church decoration,NK1700-2195,false,false
+NK2200-2750,NK,2200,2750,Furniture,NK1-(9990),false,false
+NK2775-2898,NK,2775,2898,Rugs and carpets,NK1-(9990),false,false
+NK2975-3049,NK,2975,3049,Tapestries,NK1-(9990),false,false
+NK3175-3296.3,NK,3175,3296.3,Upholstery. Drapery,NK1-(9990),false,false
+NK3375-3496.3,NK,3375,3496.3,Wallpapers,NK1-(9990),false,false
+NK3600-(9990),NK,3600,9990,Other arts and art industries,NK1-(9990),false,true
+NK3700-4695,NK,3700,4695,Ceramics,NK3600-(9990),false,false
+NK4700-4890,NK,4700,4890,Costume,NK3600-(9990),false,false
+NK5100-5440,NK,5100,5440,Glass,NK3600-(9990),false,false
+NK5500-6060,NK,5500,6060,Glyptic arts,NK3600-(9990),false,false
+NK6400-8459,NK,6400,8459,Metalwork,NK3600-(9990),false,false
+NK8800-9505.5,NK,8800,9505.5,Textiles,NK3600-(9990),false,false
+NK9600-9955,NK,9600,9955,Woodwork,NK3600-(9990),false,false
 NX1-820,NX,1,820,Arts in general,N,false,false
+NX1-260,NX,1,260,General,NX1-820,false,false
+NX280-410,NX,280,410,Study and teaching. Research,NX1-820,false,false
+NX411-415,NX,411,415,Competitions,NX1-820,false,false
+NX420-430,NX,420,430,Exhibitions,NX1-820,false,false
+NX440-632,NX,440,632,History of the arts,NX1-820,false,false
+NX650-694,NX,650,694,Special subjects. characters. persons. religious arts. etc.,NX1-820,false,false
+NX700-750,NX,700,750,Patronage of the arts,NX1-820,false,false
+NX760-770,NX,760,770,Administration of the arts,NX1-820,false,false
+NX775-777,NX,775,777,Voluntarism in the arts,NX1-820,false,false
+NX798-820,NX,798,820,Arts centers and facilities,NX1-820,false,false
 P,P,,,Language and literature,,false,false
 P1-1091,P,1,1091,Philology. Linguistics,P,false,false
+P1-85,P,1,85,General,P1-1091,false,false
+P87-96,P,87,96,Communication. Mass media,P1-1091,false,false
+P94.7,P,94.7,94.7,Interpersonal communication,P87-96,false,false
+P95-95.6,P,95,95.6,Oral communication. Speech,P87-96,false,false
+P98-98.5,P,98,98.5,Computational linguistics. Natural language processing,P1-1091,false,false
+P99-99.4,P,99,99.4,Semiotics. Signs and symbols,P1-1091,false,false
+P99.5-99.6,P,99.5,99.6,Nonverbal communication,P1-1091,false,false
+P101-410,P,101,410,Language. Linguistic theory. Comparative grammar,P1-1091,false,false
+P118-118.75,P,118,118.75,Language acquisition,P101-410,false,false
+P121-149,P,121,149,Science of language (Linguistics),P101-410,false,false
+P201-299,P,201,299,Comparative grammar,P101-410,false,false
+P301-301.5,P,301,301.5,Style. Composition. Rhetoric,P101-410,false,false
+P302-302.87,P,302,302.87,Discourse analysis,P101-410,false,false
+P306-310,P,306,310,Translating and interpreting,P101-410,false,false
+P321-324.5,P,321,324.5,Etymology,P101-410,false,false
+P325-325.5,P,325,325.5,Semantics,P101-410,false,false
+P326-326.5,P,326,326.5,Lexicology,P101-410,false,false
+P327-327.5,P,327,327.5,Lexicography,P101-410,false,false
+P375-381,P,375,381,Linguistic geography,P101-410,false,false
+P501-769,P,501,769,Indo-European (Indo-Germanic) philology,P1-1091,false,false
+P901-1091,P,901,1091,Extinct ancient or medieval languages,P1-1091,false,false
 PA1-8595,PA,1,8595,Greek language and literature. Latin language and literature,P,false,false
+PA1-199,PA,1,199,Classical philology,PA1-8595,false,false
+PA201-899,PA,201,899,Greek philology and language,PA1-8595,false,false
+PA1000-1179,PA,1000,1179,Medieval and modern Greek language,PA1-8595,false,false
+PA2001-2915,PA,2001,2915,Latin philology and language,PA1-8595,false,false
+PA3000-3049,PA,3000,3049,Classical literature,PA1-8595,false,false
+PA3050-4505,PA,3050,4505,Greek literature,PA1-8595,false,false
+PA3051-3285,PA,3051,3285,Literary history,PA3050-4505,false,false
+PA3300-3516,PA,3300,3516,Collections,PA3050-4505,false,false
+PA3520-3564,PA,3520,3564,Criticism. interpretation. etc.,PA3050-4505,false,false
+PA3601-3681,PA,3601,3681,Translations,PA3050-4505,false,false
+PA3818-4505,PA,3818,4505,Individual authors Including:,PA3050-4505,false,false
+PA3825-3849,PA,3825,3849,Aeschylus,PA3818-4505,false,false
+PA3851-3858,PA,3851,3858,Aesop,PA3818-4505,false,false
+PA3890-3926,PA,3890,3926,Aristotle,PA3818-4505,false,false
+PA3949-3964,PA,3949,3964,Demosthenes,PA3818-4505,false,false
+PA3973-3992,PA,3973,3992,Euripedes,PA3818-4505,false,false
+PA4018-4209,PA,4018,4209,Homer,PA3818-4505,false,false
+PA4279-4333,PA,4279,4333,Plato,PA3818-4505,false,false
+PA4367-4389,PA,4367,4389,Plutarch,PA3818-4505,false,false
+PA4413-4434,PA,4413,4434,Sophocles,PA3818-4505,false,false
+PA4452-4486,PA,4452,4486,Thucydides,PA3818-4505,false,false
+PA4494-4499,PA,4494,4499,Xenophon,PA3818-4505,false,false
+PA5000-5660,PA,5000,5660,Byzantine and modern Greek literature,PA1-8595,false,false
+PA5301-5638.36,PA,5301,5638.36,Individual authors,PA5000-5660,false,false
+PA6000-6971,PA,6000,6971,Roman literature,PA1-8595,false,false
+PA6001-6097,PA,6001,6097,Literary history,PA6000-6971,false,false
+PA6100-6140,PA,6100,6140,Collections,PA6000-6971,false,false
+PA6141-6144,PA,6141,6144,Criticism. interpretation. etc.,PA6000-6971,false,false
+PA6155-6191,PA,6155,6191,Translations,PA6000-6971,false,false
+PA6202-6971,PA,6202,6971,Individual authors Including:,PA6000-6971,false,false
+PA6235-6269,PA,6235,6269,Caesar. Julius,PA6202-6971,false,false
+PA6278-6370,PA,6278,6370,Cicero. Marcus Tullius,PA6202-6971,false,false
+PA6393-6444,PA,6393,6444,Horace,PA6202-6971,false,false
+PA6482-6496,PA,6482,6496,Lucretius Carus. Titus,PA6202-6971,false,false
+PA6501-6510,PA,6501,6510,Martial,PA6202-6971,false,false
+PA6519-6553,PA,6519,6553,Ovid,PA6202-6971,false,false
+PA6568-6609,PA,6568,6609,Plautus. Titus Maccius,PA6202-6971,false,false
+PA6611-6637,PA,6611,6637,Pliny. the Elder,PA6202-6971,false,false
+PA6661-6693,PA,6661,6693,Seneca. Lucius Annaeus,PA6202-6971,false,false
+PA6705-6753,PA,6705,6753,Tacitus. Cornelius,PA6202-6971,false,false
+PA6755-6785,PA,6755,6785,Terentius Apher. Publius (Terence),PA6202-6971,false,false
+PA6801-6961,PA,6801,6961,Vergilius Maro. Publius (Virgil),PA6202-6971,false,false
+PA8001-8595,PA,8001,8595,Medieval and modern Latin literature,PA1-8595,false,false
+PA8200-8595,PA,8200,8595,Individual authors,PA8001-8595,false,false
 PB1-3029,PB,1,3029,Modern languages. Celtic languages,P,false,false
+PB1-431,PB,1,431,Modern languages,PB1-3029,false,false
+PB1001-3029,PB,1001,3029,Celtic languages and literature,PB1-3029,false,false
+PB1101-1200,PB,1101,1200,Goidelic. Gaelic,PB1001-3029,false,false
+PB1201-1449,PB,1201,1449,Irish,PB1101-1200,false,false
+PB1501-1709,PB,1501,1709,Gaelic (Scottish Gaelic. Erse),PB1101-1200,false,false
+PB1801-1867,PB,1801,1867,Manx,PB1101-1200,false,false
+PB1950,PB,1950,1950,Pict,PB1001-3029,false,false
+PB2001-3029,PB,2001,3029,Brittanic group,PB1001-3029,false,false
+PB2101-2499,PB,2101,2499,Welsh. Cymric,PB2001-3029,false,false
+PB2501-2621,PB,2501,2621,Cornish,PB2001-3029,false,false
+PB2801-2932,PB,2801,2932,Breton. Armorican,PB2001-3029,false,false
+PB3001-3029,PB,3001,3029,Gaulish,PB1001-3029,false,false
 PC1-5498,PC,1,5498,Romance languages,P,false,false
+PC1-400,PC,1,400,General,PC1-5498,false,false
+PC601-872,PC,601,872,Romanian,PC1-5498,false,false
+PC901-986,PC,901,986,Raeto-Romance Including Romansh,PC1-5498,false,false
+PC1001-1977,PC,1001,1977,Italian,PC1-5498,false,false
+PC1981-1984,PC,1981,1984,Sardinian,PC1-5498,false,false
+PC2001-3761,PC,2001,3761,French,PC1-5498,false,false
+PC2700-(3708),PC,2700,3708,Dialects. Provincialisms,PC2001-3761,false,true
+PC2813-(2898),PC,2813,2898,Old French,PC2700-(3708),false,true
+PC3201-3366,PC,3201,3366,Provencal (Old),PC2700-(3708),false,false
+PC3371-3420.5,PC,3371,3420.5,Modern patois of South France,PC2700-(3708),false,false
+PC3420.8-3495,PC,3420.8,3495,Langue d'oc dialects,PC2700-(3708),false,false
+PC3721-3761,PC,3721,3761,Slang. Argot,PC2001-3761,false,false
+PC3801-3976,PC,3801,3976,Catalan,PC1-5498,false,false
+PC4001-4977,PC,4001,4977,Spanish,PC1-5498,false,false
+PC5001-5498,PC,5001,5498,Portuguese,PC1-5498,false,false
 PD1-(7159),PD,1,7159,Germanic languages. Scandinavian languages,P,false,true
+PD1-780,PD,1,780,General,PD1-(7159),false,false
+PD1001-1350,PD,1001,1350,Old Germanic dialects,PD1-(7159),false,false
+PD1101-1211,PD,1101,1211,Gothic,PD1001-1350,false,false
+PD1501-(7159),PD,1501,7159,North Germanic. Scandinavian,PD1-(7159),false,true
+PD2201-2393,PD,2201,2393,Old Norse. Old Icelandic and Old Norwegian,PD1501-(7159),false,false
+PD2401-2446,PD,2401,2446,Modern Icelandic,PD1501-(7159),false,false
+PD(2501)-2999,PD,2501,2999,Norwegian,PD1501-(7159),true,false
+PD3001-3929,PD,3001,3929,Danish,PD1501-(7159),false,false
+PD5001-5929,PD,5001,5929,Swedish,PD1501-(7159),false,false
+PD(6000)-(7159),PD,6000,7159,Scandinavian dialects. Modern,PD1501-(7159),true,true
 PE1-3729,PE,1,3729,English language,P,false,false
+PE101-(458),PE,101,458,Anglo-Saxon. Old English,PE1-3729,false,true
+PE501-(693),PE,501,693,Middle English,PE1-3729,false,true
+PE(814)-896,PE,814,896,Early Modern English,PE1-3729,true,false
+PE1001-1693,PE,1001,1693,Modern English,PE1-3729,false,false
+PE1700-3602,PE,1700,3602,Dialects. Provincialisms. etc.,PE1-3729,false,false
+PE3701-3729,PE,3701,3729,Slang. Argot. etc.,PE1-3729,false,false
 PF1-5999,PF,1,5999,West Germanic languages,P,false,false
+PF1-979,PF,1,979,Dutch,PF1-5999,false,false
+PF1001-1184,PF,1001,1184,Flemish,PF1-5999,false,false
+PF1401-1541,PF,1401,1541,Friesian,PF1-5999,false,false
+PF3001-5999,PF,3001,5999,German,PF1-5999,false,false
+PF3801-3991,PF,3801,3991,Old High German,PF3001-5999,false,false
+PF3992-4010,PF,3992,4010,Old Saxon,PF3001-5999,false,false
+PF4043-(4350),PF,4043,4350,Middle High German,PF3001-5999,false,true
+PF(4501)-(4596),PF,4501,4596,Early Modern German,PF3001-5999,true,true
+PF5000-5951,PF,5000,5951,Dialects. Provincialism. etc.,PF3001-5999,false,false
+PF5971-5999,PF,5971,5999,Slang. Argot. etc.,PF3001-5999,false,false
 PG1-9665,PG,1,9665,Slavic languages. Baltic languages. Albanian language,P,false,false
+PG1-7925,PG,1,7925,Slavic,PG1-9665,false,false
+PG1-499,PG,1,499,Slavic philology and languages (General),PG1-7925,false,false
+PG500-585,PG,500,585,Slavic literature (General),PG1-7925,false,false
+PG601-716,PG,601,716,Church Slavic,PG1-7925,false,false
+PG(771)-(799),PG,771,799,Bulgarian Church Slavic,PG1-7925,true,true
+PG801-1146,PG,801,1146,Bulgarian,PG1-7925,false,false
+PG1151-1199,PG,1151,1199,Macedonian,PG1-7925,false,false
+PG1201-1749,PG,1201,1749,Serbo-Croatian,PG1-7925,false,false
+PG1801-1962,PG,1801,1962,Slovenian,PG1-7925,false,false
+PG2001-2826,PG,2001,2826,Russian language,PG1-7925,false,false
+PG2830-2847,PG,2830,2847,Belarusian,PG1-7925,false,false
+PG2900-(3698),PG,2900,3698,Russian literature,PG1-7925,false,true
+PG2900-3190,PG,2900,3190,History and criticism,PG2900-(3698),false,false
+PG2900-2998,PG,2900,2998,General,PG2900-3190,false,false
+PG3001-3026,PG,3001,3026,Special periods,PG2900-3190,false,false
+PG3041-3065,PG,3041,3065,Poetry,PG2900-3190,false,false
+PG3071-3089,PG,3071,3089,Drama,PG2900-3190,false,false
+PG3091-3099,PG,3091,3099,Prose,PG2900-3190,false,false
+PG(3100)-(3155),PG,3100,3155,Folk literature Including texts,PG2900-3190,true,true
+PG3199-3299,PG,3199,3299,Collections,PG2900-(3698),false,false
+PG3199-3205,PG,3199,3205,General,PG3199-3299,false,false
+PG(3211)-3219,PG,3211,3219,Translations,PG3199-3299,true,false
+PG3223-3229.2,PG,3223,3229.2,Special periods,PG3199-3299,false,false
+PG3230-3238,PG,3230,3238,Poetry,PG3199-3299,false,false
+PG3240-3255,PG,3240,3255,Drama,PG3199-3299,false,false
+PG3260-3299,PG,3260,3299,Prose,PG3199-3299,false,false
+PG3300-3493.96,PG,3300,3493.96,Individual authors and works,PG2900-(3698),false,false
+PG3300-3308,PG,3300,3308,Early to 1700,PG3300-3493.96,false,false
+PG3310-3319,PG,3310,3319,18th century,PG3300-3493.96,false,false
+PG3312,PG,3312,3312,Derzhavin,PG3310-3319,false,false
+PG3314,PG,3314,3314,Karamzin,PG3310-3319,false,false
+PG3316,PG,3316,3316,Lomonosov,PG3310-3319,false,false
+PG3318,PG,3318,3318,Sumarokov,PG3310-3319,false,false
+PG3320-3447,PG,3320,3447,1800-1870,PG3300-3493.96,false,false
+PG3325-3328,PG,3325,3328,Dostoyevsky,PG3320-3447,false,false
+PG3332-3335,PG,3332,3335,Gogol',PG3320-3447,false,false
+PG3340-3359,PG,3340,3359,Pushkin,PG3320-3447,false,false
+PG3365-3417,PG,3365,3417,Tolstoi,PG3320-3447,false,false
+PG3420-3445,PG,3420,3445,Turgenev,PG3320-3447,false,false
+PG3450-3470,PG,3450,3470,1870-1917,PG3300-3493.96,false,false
+PG3452,PG,3452,3452,Andreev,PG3450-3470,false,false
+PG3455-3458,PG,3455,3458,Chekhov,PG3450-3470,false,false
+PG3462-3465,PG,3462,3465,Gorky,PG3450-3470,false,false
+PG3475-3476,PG,3475,3476,1917-1960,PG3300-3493.96,false,false
+PG3477-3490,PG,3477,3490,1961-2000,PG3300-3493.96,false,false
+PG3491.2-3493.96,PG,3491.2,3493.96,2001,PG3300-3493.96,false,false
+PG3500-3505,PG,3500,3505,Provincial. local. etc.,PG2900-(3698),false,false
+PG3515-3550,PG,3515,3550,Outside the Russian Federation,PG2900-(3698),false,false
+PG(3651)-(3698),PG,3651,3698,Special subjects,PG2900-(3698),true,true
+PG3801-3987,PG,3801,3987,Ukrainian,PG1-7925,false,false
+PG3990,PG,3990,3990,Carpatho-Rusyn,PG1-7925,false,false
+PG4001-5146,PG,4001,5146,Czech,PG1-7925,false,false
+PG5201-5546,PG,5201,5546,Slovak,PG1-7925,false,false
+PG5631-5689,PG,5631,5689,Sorbian (Wendic),PG1-7925,false,false
+PG6001-7446,PG,6001,7446,Polish,PG1-7925,false,false
+PG7900-7925,PG,7900,7925,Lechitic dialects,PG1-7925,false,false
+PG8001-9146,PG,8001,9146,Baltic,PG1-9665,false,false
+PG8201-8208,PG,8201,8208,Old Prussian,PG8001-9146,false,false
+PG8501-8772,PG,8501,8772,Lithuanian,PG8001-9146,false,false
+PG8801-9146,PG,8801,9146,Latvian,PG8001-9146,false,false
+PG9501-9665,PG,9501,9665,Albanian,PG1-9665,false,false
 PH1-5490,PH,1,5490,Uralic languages. Basque language,P,false,false
+PH1-87,PH,1,87,General,PH1-5490,false,false
+PH91-98.5,PH,91,98.5,Finnic. Baltic-Finnic,PH1-5490,false,false
+PH101-405,PH,101,405,Finnish,PH1-5490,false,false
+PH501-1109,PH,501,1109,Other Finnic languages and dialects,PH1-5490,false,false
+PH501-509,PH,501,509,Karelian,PH501-1109,false,false
+PH521-529,PH,521,529,Olonets,PH501-1109,false,false
+PH531-539,PH,531,539,Ludic,PH501-1109,false,false
+PH541-549,PH,541,549,Veps,PH501-1109,false,false
+PH551-559,PH,551,559,Ingrian,PH501-1109,false,false
+PH561-569,PH,561,569,Votic,PH501-1109,false,false
+PH581-589,PH,581,589,Livonian,PH501-1109,false,false
+PH601-671,PH,601,671,Estonian,PH501-1109,false,false
+PH701-735,PH,701,735,Sami,PH501-1109,false,false
+PH751-785,PH,751,785,Mordvin,PH501-1109,false,false
+PH801-836,PH,801,836,Mari,PH501-1109,false,false
+PH1001-1079,PH,1001,1079,Permic,PH501-1109,false,false
+PH1101-1109,PH,1101,1109,Udmurt,PH501-1109,false,false
+PH1201-1409,PH,1201,1409,Ugric languages,PH1-5490,false,false
+PH2001-3445,PH,2001,3445,Hungarian,PH1-5490,false,false
+PH3801-3820,PH,3801,3820,Samoyedic languages,PH1-5490,false,false
+PH5001-5490,PH,5001,5490,Basque,PH1-5490,false,false
 PJ1-(9500),PJ,1,9500,Oriental languages and literatures,P,false,true
+PJ1-489,PJ,1,489,General,PJ1-(9500),false,false
+PJ1-(195),PJ,1,195,Languages,PJ1-489,false,true
+PJ306-489,PJ,306,489,Literature,PJ1-489,false,false
+PJ601-989,PJ,601,989,Special groups,PJ1-(9500),false,false
+PJ601-621,PJ,601,621,Christian Oriental,PJ601-989,false,false
+PJ701-989,PJ,701,989,Islamic,PJ601-989,false,false
+PJ991-995,PJ,991,995,Afroasiatic languages,PJ1-(9500),false,false
+PJ1001-1989,PJ,1001,1989,Egyptology,PJ1-(9500),false,false
+PJ1091-1109,PJ,1091,1109,Egyptian writing and its decipherment,PJ1001-1989,false,false
+PJ1111-1446,PJ,1111,1446,Language,PJ1001-1989,false,false
+PJ1481-1989,PJ,1481,1989,Literature. Inscriptions,PJ1001-1989,false,false
+PJ2001-2199,PJ,2001,2199,Coptic,PJ1-(9500),false,false
+PJ2340-2399,PJ,2340,2399,Libyco-Berber languages. Berber languages,PJ1-(9500),false,false
+PJ2353-2367,PJ,2353,2367,Libyan group,PJ2340-2399,false,false
+PJ2369-2399,PJ,2369,2399,Berber languages,PJ2340-2399,false,false
+PJ2401-2594,PJ,2401,2594,Cushitic languages,PJ1-(9500),false,false
+PJ3001-3097,PJ,3001,3097,Semitic philology and literature,PJ1-(9500),false,false
+PJ3101-(3971),PJ,3101,3971,Assyriology. Akkadian,PJ1-(9500),false,true
+PJ3231-3595,PJ,3231,3595,Language,PJ3101-(3971),false,false
+PJ3601-(3971),PJ,3601,3971,Literature. Inscriptions,PJ3101-(3971),false,true
+PJ4001-(4091),PJ,4001,4091,Sumerian,PJ1-(9500),false,true
+PJ4101-4197,PJ,4101,4197,West and North Semitic languages,PJ1-(9500),false,false
+PJ4171-4197,PJ,4171,4197,Phoenician-Punic,PJ4101-4197,false,false
+PJ4501-5192,PJ,4501,5192,Hebrew,PJ1-(9500),false,false
+PJ4543-4937,PJ,4543,4937,Language (Biblical and modern),PJ4501-5192,false,false
+PJ4951-4996,PJ,4951,4996,Medieval Hebrew,PJ4501-5192,false,false
+PJ5001-5060,PJ,5001,5060,Literature,PJ4501-5192,false,false
+PJ5050-5055.51,PJ,5050,5055.51,Individual authors and works,PJ5001-5060,false,false
+PJ5061-5192,PJ,5061,5192,Other languages used by Jews,PJ4501-5192,false,false
+PJ5111-5192,PJ,5111,5192,Yiddish,PJ5061-5192,false,false
+PJ5201-5329.5,PJ,5201,5329.5,Aramaic,PJ1-(9500),false,false
+PJ5211-5289,PJ,5211,5289,West Aramaic,PJ5201-5329.5,false,false
+PJ5211-5219.5,PJ,5211,5219.5,Biblical (Chaldaic),PJ5211-5289,false,false
+PJ5229,PJ,5229,5229,Palmyrene inscriptions,PJ5211-5289,false,false
+PJ5239,PJ,5239,5239,Nabataean inscriptions,PJ5211-5289,false,false
+PJ5241-5249,PJ,5241,5249,Christian Palestinian,PJ5211-5289,false,false
+PJ5251-5259,PJ,5251,5259,Jewish Palestinian,PJ5211-5289,false,false
+PJ5271-5279,PJ,5271,5279,Samaritan,PJ5211-5289,false,false
+PJ5281-5289,PJ,5281,5289,Neo-Aramaic,PJ5211-5289,false,false
+PJ5301-5329.5,PJ,5301,5329.5,East Aramaic,PJ5201-5329.5,false,false
+PJ5321-5329.5,PJ,5321,5329.5,Mandaean,PJ5301-5329.5,false,false
+PJ5401-5809,PJ,5401,5809,Syriac,PJ1-(9500),false,false
+PJ5414-5495,PJ,5414,5495,Language,PJ5401-5809,false,false
+PJ5601-5695,PJ,5601,5695,Literature,PJ5401-5809,false,false
+PJ5701-5709,PJ,5701,5709,East Syriac (Nestorian),PJ5401-5809,false,false
+PJ5711-5719,PJ,5711,5719,West Syriac (Jacobite),PJ5401-5809,false,false
+PJ5801-5809,PJ,5801,5809,Neo-Syriac dialects (Modern Syriac),PJ5401-5809,false,false
+PJ5901-5909,PJ,5901,5909,South Semitic languages,PJ1-(9500),false,false
+PJ6001-8517,PJ,6001,8517,Arabic,PJ1-(9500),false,false
+PJ6073-7144,PJ,6073,7144,Language,PJ6001-8517,false,false
+PJ6690-6697,PJ,6690,6697,Ancient Arabic,PJ6073-7144,false,false
+PJ6701-6901,PJ,6701,6901,Modern Arabic dialects,PJ6073-7144,false,false
+PJ6950-7144,PJ,6950,7144,South Arabian,PJ6073-7144,false,false
+PJ6950-6981,PJ,6950,6981,Ancient,PJ6950-7144,false,false
+PJ7051-7144,PJ,7051,7144,Modern,PJ6950-7144,false,false
+PJ7501-8517,PJ,7501,8517,Arabic literature,PJ6001-8517,false,false
+PJ7695.8-7976,PJ,7695.8,7976,Individual authors or works,PJ7501-8517,false,false
+PJ8991-9348,PJ,8991,9348,Ethiopian languages,PJ1-(9500),false,false
+PJ9001-9101,PJ,9001,9101,Ethiopic (Geez),PJ8991-9348,false,false
+PJ9201-9269,PJ,9201,9269,Amharic,PJ8991-9348,false,false
 PK1-(9601),PK,1,9601,Indo-Iranian languages and literatures,P,false,true
+PK1-85,PK,1,85,General,PK1-(9601),false,false
+PK101-2899,PK,101,2899,Indo-Aryan languages,PK1-(9601),false,false
+PK101-185,PK,101,185,General,PK101-2899,false,false
+PK(201)-379,PK,201,379,Vedic,PK101-2899,true,false
+PK401-976,PK,401,976,Sanskrit,PK101-2899,false,false
+PK1001-1095,PK,1001,1095,Pali,PK101-2899,false,false
+PK1201-1409.5,PK,1201,1409.5,Prakrit,PK101-2899,false,false
+PK1421-1429.5,PK,1421,1429.5,Apabhram . s'a,PK101-2899,false,false
+PK1471-1490,PK,1471,1490,Middle Indo-Aryan dialects,PK101-2899,false,false
+PK1501-2899,PK,1501,2899,Modern Indo-Aryan languages,PK101-2899,false,false
+PK1550-2899,PK,1550,2899,Particular languages and dialects,PK1501-2899,false,false
+PK1550-1569,PK,1550,1569,Assamese,PK1550-2899,false,false
+PK1651-(1799),PK,1651,1799,Bengali,PK1550-2899,false,true
+PK1801-1831.95,PK,1801,1831.95,Bihari,PK1550-2899,false,false
+PK1841-1870.95,PK,1841,1870.95,Gujarati,PK1550-2899,false,false
+PK1931-2212,PK,1931,2212,Hindi. Urdu. Hindustani languages and literatures,PK1550-2899,false,false
+PK1931-1970,PK,1931,1970,Hindi language,PK1931-2212,false,false
+PK1971-1979.5,PK,1971,1979.5,Urdu language,PK1931-2212,false,false
+PK1981-2000,PK,1981,2000,Hindustani language,PK1931-2212,false,false
+PK2030-2142,PK,2030,2142,Hindi. Hindustani literatures,PK1931-2212,false,false
+PK2151-2212,PK,2151,2212,Urdu literature,PK1931-2212,false,false
+PK2261-2270.9,PK,2261,2270.9,Lahnda2,PK1550-2899,false,false
+PK2351-2418,PK,2351,2418,Marathi,PK1550-2899,false,false
+PK2461-2479,PK,2461,2479,Marwari,PK1550-2899,false,false
+PK2561-2579.5,PK,2561,2579.5,Oriya,PK1550-2899,false,false
+PK2591-2610,PK,2591,2610,Pahari,PK1550-2899,false,false
+PK2631-2659,PK,2631,2659,Panjabi,PK1550-2899,false,false
+PK2701-2708.9,PK,2701,2708.9,Rajasthani,PK1550-2899,false,false
+PK2781-2790,PK,2781,2790,Sindhi,PK1550-2899,false,false
+PK2801-2891,PK,2801,2891,Sinhalese (Singhalese),PK1550-2899,false,false
+PK2892-2892.95,PK,2892,2892.95,Siraiki,PK1550-2899,false,false
+PK2896-2899,PK,2896,2899,Romani,PK1550-2899,false,false
+PK(2901)-5471,PK,2901,5471,Indo-Aryan literature,PK1-(9601),true,false
+PK(2901)-2979,PK,2901,2979,General,PK(2901)-5471,true,false
+PK3591-4485,PK,3591,4485,Sanskrit,PK(2901)-5471,false,false
+PK3791-3799,PK,3791,3799,Individual authors and works,PK3591-4485,false,false
+PK(3801)-(4251),PK,3801,4251,Special subjects,PK3591-4485,true,true
+PK4471-4485,PK,4471,4485,Translations,PK3591-4485,false,false
+PK(4501)-4681,PK,4501,4681,Pali literature,PK(2901)-5471,true,false
+PK4990-5046,PK,4990,5046,Prakrit literature,PK(2901)-5471,false,false
+PK5401-5471,PK,5401,5471,Modern Indo-Aryan literature,PK(2901)-5471,false,false
+PK6001-6996,PK,6001,6996,Iranian philology and literature,PK1-(9601),false,false
+PK6001-6099,PK,6001,6099,General,PK6001-6996,false,false
+PK6101-(6119),PK,6101,6119,Avestan,PK6001-6996,false,true
+PK6121-6129,PK,6121,6129,Old Persian,PK6001-6996,false,false
+PK6135-6199.9,PK,6135,6199.9,Middle Iranian languages,PK6001-6996,false,false
+PK6141-6199.5,PK,6141,6199.5,Pahlavi,PK6135-6199.9,false,false
+PK6201-(6599.7),PK,6201,6599.7,New Persian,PK6001-6996,false,true
+PK6201-6399,PK,6201,6399,Language,PK6201-(6599.7),false,false
+PK6400-(6599.7),PK,6400,6599.7,Literature,PK6201-(6599.7),false,true
+PK6450.9-6562.35,PK,6450.9,6562.35,Individual authors or works,PK6400-(6599.7),false,false
+PK6455-6460,PK,6455,6460,Firdawsi2,PK6450.9-6562.35,false,false
+PK6465,PK,6465,6465,Ha2fiz,PK6450.9-6562.35,false,false
+PK6475,PK,6475,6475,Ibn Yami2n. Fakhr al-Di2n Mah. mu2d,PK6450.9-6562.35,false,false
+PK6478-6482,PK,6478,6482,Jala2l al-Di2n Ru2mi2 Maulana,PK6450.9-6562.35,false,false
+PK6490,PK,6490,6490,Ja2mi2,PK6450.9-6562.35,false,false
+PK6501,PK,6501,6501,Niza2mi2 Ganjavi2,PK6450.9-6562.35,false,false
+PK6510-6525,PK,6510,6525,Omar Khayyam,PK6450.9-6562.35,false,false
+PK6540-6546,PK,6540,6546,Sa#di2,PK6450.9-6562.35,false,false
+PK6701-6821,PK,6701,6821,Afghan (Pashto. Pushto. Pushtu. etc.),PK6001-6996,false,false
+PK7001-7075,PK,7001,7075,Dardic (Pisacha),PK1-(9601),false,false
+PK7021-7037,PK,7021,7037,Kashmiri,PK7001-7075,false,false
+PK7040-7045,PK,7040,7045,Kohistani,PK7001-7075,false,false
+PK7050-7065,PK,7050,7065,Nuristani (Kafiri) group,PK7001-7075,false,false
+PK8001-8832,PK,8001,8832,Armenian,PK1-(9601),false,false
+PK8001-8496,PK,8001,8496,Language,PK8001-8832,false,false
+PK8501-8832,PK,8501,8832,Literature,PK8001-8832,false,false
+PK9001-9201,PK,9001,9201,Caucasian languages,PK1-(9601),false,false
+PK9101-9169,PK,9101,9169,Georgian,PK9001-9201,false,false
 PL1-8844,PL,1,8844,Languages and literatures of Eastern Asia. Africa. Oceania,P,false,false
+PL1-481,PL,1,481,Ural-Altaic languages,PL1-8844,false,false
+PL21-396,PL,21,396,Turkic languages,PL1-481,false,false
+PL400-431,PL,400,431,Mongolian languages,PL1-481,false,false
+PL450-481,PL,450,481,Tungus Manchu languages,PL1-481,false,false
+PL(490)-495,PL,490,495,Far Eastern languages and literature,PL1-8844,true,false
+PL501-889,PL,501,889,Japanese language and literature,PL1-8844,false,false
+PL501-699,PL,501,699,Japanese language,PL501-889,false,false
+PL700-889,PL,700,889,Japanese literature,PL501-889,false,false
+PL700-751.5,PL,700,751.5,History and criticism,PL700-889,false,false
+PL752-783,PL,752,783,Collections,PL700-889,false,false
+PL784-866,PL,784,866,Individual authors and works,PL700-889,false,false
+PL885-889,PL,885,889,Local literature,PL700-889,false,false
+PL901-998,PL,901,998,Korean language and literature,PL1-8844,false,false
+PL901-949,PL,901,949,Korean language,PL901-998,false,false
+PL950-998,PL,950,998,Korean literature,PL901-998,false,false
+PL950.2-969.5,PL,950.2,969.5,History and criticism,PL950-998,false,false
+PL969.8-985,PL,969.8,985,Collections,PL950-998,false,false
+PL986-993,PL,986,993,Individual authors and works,PL950-998,false,false
+PL997-998,PL,997,998,Local literature,PL950-998,false,false
+PL1001-3208,PL,1001,3208,Chinese language and literature,PL1-8844,false,false
+PL1001-1960,PL,1001,1960,Chinese language,PL1001-3208,false,false
+PL2250-3208,PL,2250,3208,Chinese literature,PL1001-3208,false,false
+PL2250-2443,PL,2250,2443,History and criticism,PL2250-3208,false,false
+PL2450-2659,PL,2450,2659,Collections,PL2250-3208,false,false
+PL2661-2979,PL,2661,2979,Individual authors and works,PL2250-3208,false,false
+PL3030-3208,PL,3030,3208,Provincial. local. colonial. etc.,PL2250-3208,false,false
+PL3301-3311,PL,3301,3311,Non-Chinese languages of China,PL1-8844,false,false
+PL3501-3509,PL,3501,3509,Non-Aryan languages of India and Southeastern Asia in general,PL1-8844,false,false
+PL3512,PL,3512,3512,Malaysian literature,PL1-8844,false,false
+PL3515,PL,3515,3515,Singapore literature,PL1-8844,false,false
+PL3518,PL,3518,3518,Languages of the Montagnards,PL1-8844,false,false
+PL3521-4001,PL,3521,4001,Sino-Tibetan languages,PL1-8844,false,false
+PL3551-4001,PL,3551,4001,Tibeto-Burman languages,PL3521-4001,false,false
+PL3561-3801,PL,3561,3801,Tibeto-Himalayan languages,PL3551-4001,false,false
+PL3601-3775,PL,3601,3775,Tibetan,PL3561-3801,false,false
+PL3781-3801,PL,3781,3801,Himalayan languages,PL3561-3801,false,false
+PL3851-4001,PL,3851,4001,Assam and Burma,PL3551-4001,false,false
+PL4051-4054,PL,4051,4054,Karen languages,PL1-8844,false,false
+PL4070-4074,PL,4070,4074,Miao-Yao languages,PL1-8844,false,false
+PL4281-4587,PL,4281,4587,Austroasiatic languages,PL1-8844,false,false
+PL4301-4470,PL,4301,4470,Mon-Khmer (Mon-Anam) languages,PL4281-4587,false,false
+PL4371-4379,PL,4371,4379,Vietnamese. Annamese,PL4301-4470,false,false
+PL4423-4470,PL,4423,4470,Bru. Chrau. Khasi. Muong. etc.,PL4301-4470,false,false
+PL4471-4471.5,PL,4471,4471.5,Nicobarese,PL4281-4587,false,false
+PL4490-4498,PL,4490,4498,Chamic languages,PL4281-4587,false,false
+PL4501-4587,PL,4501,4587,Munda languages (Kolarian languages),PL4281-4587,false,false
+PL4601-(4890),PL,4601,4890,Dravidian languages,PL1-8844,false,true
+PL5001-7511,PL,5001,7511,Languages of Oceania,PL1-8844,false,false
+PL5001-7101,PL,5001,7101,Austronesian. Papuan. and Australian languages,PL5001-7511,false,false
+PL5051-5497,PL,5051,5497,Malayan (Indonesian) languages,PL5001-7101,false,false
+PL5501-6135,PL,5501,6135,Philippine languages,PL5001-7101,false,false
+PL6145-6167,PL,6145,6167,Taiwan languages,PL5001-7101,false,false
+PL6191-6341,PL,6191,6341,Micronesian and Melanesian languages,PL5001-7101,false,false
+PL6401-6551,PL,6401,6551,Polynesian languages,PL5001-7101,false,false
+PL6601-6621,PL,6601,6621,Papuan languages,PL5001-7101,false,false
+PL7001-7101,PL,7001,7101,Australian languages,PL5001-7101,false,false
+PL8000-8844,PL,8000,8844,African languages and literature,PL1-8844,false,false
+PL8000-8009,PL,8000,8009,Languages,PL8000-8844,false,false
+PL8009.5-8014,PL,8009.5,8014,Literature,PL8000-8844,false,false
+PL8015-8021,PL,8015,8021,Languages. By region or country,PL8000-8844,false,false
+PL8024-8027,PL,8024,8027,Special families of languages,PL8000-8844,false,false
+PL8035-8844,PL,8035,8844,Special languages (alphabetically),PL8000-8844,false,false
 PM1-9021,PM,1,9021,Hyperborean. Indian and artificial languages,P,false,false
+PM1-94,PM,1,94,Hperborean languages of Arctic Asia and America,PM1-9021,false,false
+PM101-2711,PM,101,2711,American languages (Aboriginal),PM1-9021,false,false
+PM231-355,PM,231,355,American languages of British North America,PM101-2711,false,false
+PM(401)-501,PM,401,501,American languages of the United States (and Mexico),PM101-2711,true,false
+PM549-2711,PM,549,2711,Special languages of the United States and Canada (alphabetically),PM101-2711,false,false
+PM3001-4566,PM,3001,4566,Languages of Mexico and Central America,PM1-9021,false,false
+PM5001-7356,PM,5001,7356,Languages of South America and the West Indies,PM1-9021,false,false
+PM7801-7895,PM,7801,7895,Mixed languages,PM1-9021,false,false
+PM7831-7875,PM,7831,7875,Creole languages,PM7801-7895,false,false
+PM8001-8995,PM,8001,8995,Artificial languages--Universal languages,PM1-9021,false,false
+PM8201-8298,PM,8201,8298,Esperanto,PM8001-8995,false,false
+PM8999,PM,8999,8999,Picture languages,PM1-9021,false,false
+PM9001-9021,PM,9001,9021,Secret languages,PM1-9021,false,false
 PN1-6790,PN,1,6790,Literature (General),P,false,false
+PN1-9,PN,1,9,Periodicals,PN1-6790,false,false
+PN20-30,PN,20,30,Societies,PN1-6790,false,false
+PN45-57,PN,45,57,Theory. Philosophy. Esthetics,PN1-6790,false,false
+PN59-72,PN,59,72,Study and teaching,PN1-6790,false,false
+PN80-99,PN,80,99,Criticism,PN1-6790,false,false
+PN101-245,PN,101,245,Authorship,PN1-6790,false,false
+PN172-239,PN,172,239,Technique. Literary composition. etc.,PN101-245,false,false
+PN241-241.5,PN,241,241.5,Translating as a literary pursuit,PN101-245,false,false
+PN441-1009.5,PN,441,1009.5,Literary history,PN1-6790,false,false
+PN451-497,PN,451,497,Biography,PN441-1009.5,false,false
+PN500-519,PN,500,519,Collections,PN441-1009.5,false,false
+PN597-605,PN,597,605,Special relations. movements. and currents of literature,PN441-1009.5,false,false
+PN610-779,PN,610,779,By period,PN441-1009.5,false,false
+PN611-649,PN,611,649,Ancient,PN610-779,false,false
+PN661-694,PN,661,694,Medieval (to 1500),PN610-779,false,false
+PN683-687,PN,683,687,Legends,PN661-694,false,false
+PN688-691,PN,688,691,Poetry,PN661-694,false,false
+PN692-693,PN,692,693,Prose. Prose fiction,PN661-694,false,false
+PN695-779,PN,695,779,Modern,PN610-779,false,false
+PN715-749,PN,715,749,Renaissance (1500-1700),PN695-779,false,false
+PN801-820,PN,801,820,Romance literature,PN441-1009.5,false,false
+PN821-840,PN,821,840,Germanic literature,PN441-1009.5,false,false
+PN841,PN,841,841,Black literature (General),PN441-1009.5,false,false
+PN842,PN,842,842,Jewish literature in various languages,PN441-1009.5,false,false
+PN851-(884),PN,851,884,Comparative literature,PN441-1009.5,false,true
+PN(905)-1008,PN,905,1008,Folk literature,PN441-1009.5,true,false
+PN980-995,PN,980,995,Fables,PN(905)-1008,false,false
+PN1008.2-1009.5,PN,1008.2,1009.5,Juvenile literature,PN441-1009.5,false,false
+PN1010-1525,PN,1010,1525,Poetry,PN1-6790,false,false
+PN1031-1049,PN,1031,1049,Theory. philosophy. relations. etc.,PN1010-1525,false,false
+PN1065-1085,PN,1065,1085,Relations to. and treatment of. special subjects,PN1010-1525,false,false
+PN1110-1279,PN,1110,1279,History and criticism,PN1010-1525,false,false
+PN1301-1333,PN,1301,1333,Epic poetry,PN1010-1525,false,false
+PN1341-1347,PN,1341,1347,Folk poetry,PN1010-1525,false,false
+PN1351-1389,PN,1351,1389,Lyric poetry,PN1010-1525,false,false
+PN1530,PN,1530,1530,The monologue,PN1-6790,false,false
+PN1551,PN,1551,1551,The dialogue,PN1-6790,false,false
+PN1560-1590,PN,1560,1590,The performing arts. Show business,PN1-6790,false,false
+PN1585-1589,PN,1585,1589,Centers for the performing arts,PN1560-1590,false,false
+PN1600-3307,PN,1600,3307,Drama,PN1-6790,false,false
+PN1635-1650,PN,1635,1650,Relation to. and treatment of. special subjects,PN1600-3307,false,false
+PN1660-1693,PN,1660,1693,Technique of dramatic composition,PN1600-3307,false,false
+PN1720-1861,PN,1720,1861,History,PN1600-3307,false,false
+PN1865-1988,PN,1865,1988,Special types,PN1600-3307,false,false
+PN1990-1992.92,PN,1990,1992.92,Broadcasting,PN1600-3307,false,false
+PN1991-1991.9,PN,1991,1991.9,Radio broadcasts,PN1990-1992.92,false,false
+PN1992-1992.92,PN,1992,1992.92,Television broadcasts,PN1990-1992.92,false,false
+PN1992.93-1992.95,PN,1992.93,1992.95,Nonbroadcast video recordings,PN1600-3307,false,false
+PN1993-1999,PN,1993,1999,Motion pictures,PN1600-3307,false,false
+PN1997-1997.85,PN,1997,1997.85,Plays. scenarios. etc.,PN1993-1999,false,false
+PN2000-3307,PN,2000,3307,Dramatic representation. The theater,PN1600-3307,false,false
+PN2061-2071,PN,2061,2071,Art of acting,PN2000-3307,false,false
+PN2085-2091,PN,2085,2091,The stage and accessories,PN2000-3307,false,false
+PN2131-2193,PN,2131,2193,By period,PN2000-3307,false,false
+PN2131-2145,PN,2131,2145,Ancient,PN2131-2193,false,false
+PN2152-2160,PN,2152,2160,Medieval,PN2131-2193,false,false
+PN2171-2179,PN,2171,2179,Renaissance,PN2131-2193,false,false
+PN2181-2193,PN,2181,2193,Modern,PN2131-2193,false,false
+PN2219.3-3030,PN,2219.3,3030,Special regions or countries,PN2000-3307,false,false
+PN3035,PN,3035,3035,The Jewish theater,PN2000-3307,false,false
+PN3151-3171,PN,3151,3171,Amateur theater,PN2000-3307,false,false
+PN3175-3191,PN,3175,3191,College and school theatricals,PN2000-3307,false,false
+PN3203-3299,PN,3203,3299,"Tableaux. pageants. ""Happenings."" etc.",PN2000-3307,false,false
+PN3311-3503,PN,3311,3503,Prose. Prose fiction,PN1-6790,false,false
+PN3329-3352,PN,3329,3352,Philosophy. theory. etc.,PN3311-3503,false,false
+PN3355-3383,PN,3355,3383,Technique. Authorship,PN3311-3503,false,false
+PN3427-3448,PN,3427,3448,Special kinds of fiction. Fiction genres,PN3311-3503,false,false
+PN3451-3503,PN,3451,3503,History,PN3311-3503,false,false
+PN4001-4355,PN,4001,4355,Oratory. Elocution. etc.,PN1-6790,false,false
+PN4071-4095,PN,4071,4095,Study and teaching,PN4001-4355,false,false
+PN4177-4191,PN,4177,4191,Debating,PN4001-4355,false,false
+PN4199-4321,PN,4199,4321,Recitations (in English),PN4001-4355,false,false
+PN4331-4355,PN,4331,4355,Recitations in foreign languages,PN4001-4355,false,false
+PN4390,PN,4390,4390,Diaries,PN1-6790,false,false
+PN4400,PN,4400,4400,Letters (Literary history),PN1-6790,false,false
+PN4500,PN,4500,4500,Essays (Literary history),PN1-6790,false,false
+PN4699-5650,PN,4699,5650,Journalism. The periodical press. etc.,PN1-6790,false,false
+PN4735-4748,PN,4735,4748,Relation to the state. Government and the press. Liberty of the press,PN4699-5650,false,false
+PN4775-4784,PN,4775,4784,Technique. Practical journalism,PN4699-5650,false,false
+PN4825-4830,PN,4825,4830,Amateur journalism,PN4699-5650,false,false
+PN4832-4836,PN,4832,4836,Magazines and other periodicals,PN4699-5650,false,false
+PN4840-5648,PN,4840,5648,By region or country,PN4699-5650,false,false
+PN5650,PN,5650,5650,The Jewish press,PN4699-5650,false,false
+PN6010-6790,PN,6010,6790,Collections of general literature,PN1-6790,false,false
+PN6066-6069,PN,6066,6069,Special classes of authors,PN6010-6790,false,false
+PN6080-6095,PN,6080,6095,Quotations,PN6010-6790,false,false
+PN6081-6084,PN,6081,6084,English,PN6080-6095,false,false
+PN6086-6089,PN,6086,6089,French,PN6080-6095,false,false
+PN6090-6110,PN,6090,6110,German,PN6080-6095,false,false
+PN6099-6110,PN,6099,6110,Poetry,PN6010-6790,false,false
+PN6110.5-6120,PN,6110.5,6120,Drama,PN6010-6790,false,false
+PN6120.15-6120.95,PN,6120.15,6120.95,Fiction,PN6010-6790,false,false
+PN6121-6129,PN,6121,6129,Orations,PN6010-6790,false,false
+PN6130-6140,PN,6130,6140,Letters,PN6010-6790,false,false
+PN6141-6145,PN,6141,6145,Essays,PN6010-6790,false,false
+PN6146.5-6231,PN,6146.5,6231,Wit and humor,PN6010-6790,false,false
+PN6157-6222,PN,6157,6222,By region or country,PN6146.5-6231,false,false
+PN6233-6238,PN,6233,6238,Anacreontic literature,PN6010-6790,false,false
+PN6244-6246,PN,6244,6246,Literary extracts. Commonplace books,PN6010-6790,false,false
+PN6249-6258,PN,6249,6258,Ana,PN6010-6790,false,false
+PN6259-6268,PN,6259,6268,Anecdotes. Table talk,PN6010-6790,false,false
+PN6269-6278,PN,6269,6278,Aphorisms. Apothegms,PN6010-6790,false,false
+PN6279-6288,PN,6279,6288,Epigrams,PN6010-6790,false,false
+PN6288.5-6298,PN,6288.5,6298,Epitaphs,PN6010-6790,false,false
+PN6299-6308,PN,6299,6308,Maxims,PN6010-6790,false,false
+PN6309-6318,PN,6309,6318,Mottoes,PN6010-6790,false,false
+PN6319-6328,PN,6319,6328,Sayings. bon mots. etc.,PN6010-6790,false,false
+PN6329-6338,PN,6329,6338,Thoughts,PN6010-6790,false,false
+PN6340-6348,PN,6340,6348,Toasts,PN6010-6790,false,false
+PN6348.5-6358,PN,6348.5,6358,Emblems. devices,PN6010-6790,false,false
+PN6361,PN,6361,6361,Paradoxes,PN6010-6790,false,false
+PN6366-6377,PN,6366,6377,Riddles. acrostics. charades. conundrums. etc.,PN6010-6790,false,false
+PN6400-6525,PN,6400,6525,Proverbs,PN6010-6790,false,false
+PN6700-6790,PN,6700,6790,Comic books. strips. etc.,PN6010-6790,false,false
 PQ1-9999,PQ,1,9999,French literature. Italian literature. Spanish literature. Portuguese literature,P,false,false
+PQ1-3999,PQ,1,3999,French literature,PQ1-9999,false,false
+PQ1-771,PQ,1,771,History and criticism,PQ1-3999,false,false
+PQ1-150,PQ,1,150,General,PQ1-771,false,false
+PQ151-221,PQ,151,221,Medieval. Old French,PQ1-771,false,false
+PQ226-310,PQ,226,310,Modern,PQ1-771,false,false
+PQ400-491,PQ,400,491,Poetry,PQ1-771,false,false
+PQ500-591,PQ,500,591,Drama,PQ1-771,false,false
+PQ601-771,PQ,601,771,Prose and prose fiction,PQ1-771,false,false
+PQ(781)-841),PQ,781,841,Folk literature,PQ1-3999,true,true
+PQ845,PQ,845,845,Juvenile literature,PQ1-3999,false,false
+PQ1100-1297,PQ,1100,1297,Collections,PQ1-3999,false,false
+PQ1100-1145,PQ,1100,1145,General,PQ1100-1297,false,false
+PQ1160-1193,PQ,1160,1193,Poetry,PQ1100-1297,false,false
+PQ1211-1241,PQ,1211,1241,Drama,PQ1100-1297,false,false
+PQ1243-1297,PQ,1243,1297,Prose,PQ1100-1297,false,false
+PQ1300-1595,PQ,1300,1595,Old French literature Class here Old French literature to ca. 1500/1550,PQ1-3999,false,false
+PQ1300-1391,PQ,1300,1391,Collections,PQ1300-1595,false,false
+PQ1411-1545,PQ,1411,1545,To 1350/1400,PQ1300-1391,false,false
+PQ1551-1595,PQ,1551,1595,(14th-) 15th century (to ca. 1525),PQ1300-1391,false,false
+PQ1600-2726,PQ,1600,2726,Modern literature Individual authors,PQ1-3999,false,false
+PQ1600-1709,PQ,1600,1709,16th century,PQ1600-2726,false,false
+PQ1710-1935,PQ,1710,1935,17th century,PQ1600-2726,false,false
+PQ1947-2147,PQ,1947,2147,18th century,PQ1600-2726,false,false
+PQ2149-2551,PQ,2149,2551,19th century,PQ1600-2726,false,false
+PQ2600-2651,PQ,2600,2651,1900-1960,PQ1600-2726,false,false
+PQ2660-2686,PQ,2660,2686,1961-2000,PQ1600-2726,false,false
+PQ2700-2726,PQ,2700,2726,2001,PQ1600-2726,false,false
+PQ3800-3999,PQ,3800,3999,Provincial. local. colonial. etc.,PQ1-3999,false,false
+PQ4001-5999,PQ,4001,5999,Italian literature,PQ1-9999,false,false
+PQ4001-4199.5,PQ,4001,4199.5,History and criticism,PQ4001-5999,false,false
+PQ4001-4063,PQ,4001,4063,General,PQ4001-4199.5,false,false
+PQ4064-4075,PQ,4064,4075,Early to 1500,PQ4001-4199.5,false,false
+PQ4077-4088,PQ,4077,4088,Modern,PQ4001-4199.5,false,false
+PQ4091-(4131),PQ,4091,4131,Poetry,PQ4001-4199.5,false,true
+PQ4133-4160,PQ,4133,4160,Drama,PQ4001-4199.5,false,false
+PQ4161-4185,PQ,4161,4185,Prose,PQ4001-4199.5,false,false
+PQ(4186)-(4199),PQ,4186,4199,Folk literature,PQ4001-4199.5,true,true
+PQ4199.5,PQ,4199.5,4199.5,Juvenile literature (General),PQ4001-4199.5,false,false
+PQ4201-4263,PQ,4201,4263,Collections,PQ4001-5999,false,false
+PQ4201-4204,PQ,4201,4204,General,PQ4201-4263,false,false
+PQ4205-4206,PQ,4205,4206,Translations,PQ4201-4263,false,false
+PQ4207-4225,PQ,4207,4225,Poetry,PQ4201-4263,false,false
+PQ4227-4245,PQ,4227,4245,Drama,PQ4201-4263,false,false
+PQ4247-4263,PQ,4247,4263,Prose,PQ4201-4263,false,false
+PQ4265-4556,PQ,4265,4556,Individual authors and works to 1400,PQ4001-5999,false,false
+PQ4561-4664,PQ,4561,4664,Individual authors. 1400-1700,PQ4001-5999,false,false
+PQ4675-4734,PQ,4675,4734,Individual authors. 1701-1900,PQ4001-5999,false,false
+PQ4800-4851,PQ,4800,4851,Individual authors. 1900-1960,PQ4001-5999,false,false
+PQ4860-4886,PQ,4860,4886,Individual authors. 1961-2000,PQ4001-5999,false,false
+PQ4900-4926,PQ,4900,4926,Individual authors. 2001,PQ4001-5999,false,false
+PQ5901-5999,PQ,5901,5999,Regional. provincial. local. etc.,PQ4001-5999,false,false
+PQ6001-8929,PQ,6001,8929,Spanish literature,PQ1-9999,false,false
+PQ6001-6168,PQ,6001,6168,History and criticism,PQ6001-8929,false,false
+PQ6001-6056,PQ,6001,6056,General,PQ6001-6168,false,false
+PQ6056,PQ,6056,6056,Moorish-Spanish literature,PQ6001-6056,false,false
+PQ6058-6060,PQ,6058,6060,Early to 1500,PQ6001-6168,false,false
+PQ(6061)-6073,PQ,6061,6073,Modern,PQ6001-6168,true,false
+PQ6075-6098,PQ,6075,6098,Poetry,PQ6001-6168,false,false
+PQ6098.7-6129,PQ,6098.7,6129,Drama,PQ6001-6168,false,false
+PQ6131-6153,PQ,6131,6153,Prose,PQ6001-6168,false,false
+PQ(6155)-(6167),PQ,6155,6167,Folk literature,PQ6001-6168,true,true
+PQ6168,PQ,6168,6168,Juvenile literature (General),PQ6001-6168,false,false
+PQ6170-6269,PQ,6170,6269,Collections,PQ6001-8929,false,false
+PQ6170-6174.9,PQ,6170,6174.9,General,PQ6170-6269,false,false
+PQ6174.95-6215,PQ,6174.95,6215,Poetry,PQ6170-6269,false,false
+PQ6217-(6241),PQ,6217,6241,Drama,PQ6170-6269,false,true
+PQ6247-6264,PQ,6247,6264,Prose,PQ6170-6269,false,false
+PQ(6265)-6269,PQ,6265,6269,Translations,PQ6170-6269,true,false
+PQ6271-6498,PQ,6271,6498,Individual authors and works to 1700,PQ6001-8929,false,false
+PQ6500-6576,PQ,6500,6576,Individual authors. 1700-ca. 1868,PQ6001-8929,false,false
+PQ6600-6647,PQ,6600,6647,Individual authors. 1868-1960,PQ6001-8929,false,false
+PQ6650-6676,PQ,6650,6676,Individual authors. 1961-2000,PQ6001-8929,false,false
+PQ6700-6726,PQ,6700,6726,Individual authors. 2001,PQ6001-8929,false,false
+PQ7000-8929,PQ,7000,8929,Provincial. local. colonial. etc.,PQ6001-8929,false,false
+PQ7081-8560,PQ,7081,8560,Spanish America,PQ7000-8929,false,false
+PQ9000-9999,PQ,9000,9999,Portuguese literature,PQ1-9999,false,false
+PQ9000-9129,PQ,9000,9129,History and criticism,PQ9000-9999,false,false
+PQ9000-9034,PQ,9000,9034,General,PQ9000-9129,false,false
+PQ9035-9055,PQ,9035,9055,Special periods,PQ9000-9129,false,false
+PQ9061-9081,PQ,9061,9081,Poetry,PQ9000-9129,false,false
+PQ9083-9095,PQ,9083,9095,Drama,PQ9000-9129,false,false
+PQ9097-9119,PQ,9097,9119,Prose,PQ9000-9129,false,false
+PQ(9121)-(9128),PQ,9121,9128,Folk literature,PQ9000-9129,true,true
+PQ9129,PQ,9129,9129,Juvenile literature (General),PQ9000-9129,false,false
+PQ9131-9188,PQ,9131,9188,Collections,PQ9000-9999,false,false
+PQ9131-9144,PQ,9131,9144,General,PQ9131-9188,false,false
+PQ9137,PQ,9137,9137,Translations,PQ9131-9144,false,false
+PQ9149-9163,PQ,9149,9163,Poetry,PQ9131-9188,false,false
+PQ9164-9170,PQ,9164,9170,Drama,PQ9131-9188,false,false
+PQ9172-9188,PQ,9172,9188,Prose,PQ9131-9188,false,false
+PQ9189,PQ,9189,9189,Individual authors and works to 1500,PQ9000-9999,false,false
+PQ9191-9255,PQ,9191,9255,Individual authors and works. 1500-1700,PQ9000-9999,false,false
+PQ9261,PQ,9261,9261,Individual authors. 1701-1960,PQ9000-9999,false,false
+PQ9262-9288,PQ,9262,9288,Individual authors. 1961-2000,PQ9000-9999,false,false
+PQ9300-9326,PQ,9300,9326,Individual authors. 2001,PQ9000-9999,false,false
+PQ9400-9999,PQ,9400,9999,Provincial. local. colonial. etc.,PQ9000-9999,false,false
+PQ9500-9698.436,PQ,9500,9698.436,Brazil,PQ9400-9999,false,false
 PR1-9680,PR,1,9680,English literature,P,false,false
+PR1-56,PR,1,56,Literary history and criticism,PR1-9680,false,false
+PR57-78,PR,57,78,Criticism,PR1-9680,false,false
+PR111-116,PR,111,116,Women authors,PR1-9680,false,false
+PR125-(138.5),PR,125,138.5,Relations to other literatures and countries,PR1-9680,false,true
+PR161-488,PR,161,488,By period,PR1-9680,false,false
+PR171-236,PR,171,236,Anglo-Saxon (Beginnings through 1066),PR161-488,false,false
+PR251-369,PR,251,369,Medieval. Middle English (1066-1500),PR161-488,false,false
+PR401-488,PR,401,488,Modern,PR161-488,false,false
+PR421-(429),PR,421,429,Elizabethan era (1550-1640),PR401-488,false,true
+PR431-(439),PR,431,439,17th century,PR401-488,false,true
+PR441-(449),PR,441,449,18th century,PR401-488,false,true
+PR451-(469),PR,451,469,19th century,PR401-488,false,true
+PR471-(479),PR,471,479,20th century,PR401-488,false,true
+PR481-488,PR,481,488,21st century,PR401-488,false,false
+PR500-614,PR,500,614,Poetry,PR1-9680,false,false
+PR521-614,PR,521,614,By period,PR500-614,false,false
+PR621-744,PR,621,744,Drama,PR1-9680,false,false
+PR641-744,PR,641,744,By period,PR621-744,false,false
+PR750-890,PR,750,890,Prose,PR1-9680,false,false
+PR767-818,PR,767,818,By period,PR750-890,false,false
+PR821-890,PR,821,890,Prose fiction. The novel,PR750-890,false,false
+PR901-907.2,PR,901,907.2,Oratory,PR1-9680,false,false
+PR908,PR,908,908,Diaries,PR1-9680,false,false
+PR911-918,PR,911,918,Letters,PR1-9680,false,false
+PR921-928,PR,921,928,Essays,PR1-9680,false,false
+PR931-938,PR,931,938,Wit and humor,PR1-9680,false,false
+PR(951)-981,PR,951,981,Folk literature,PR1-9680,true,false
+PR1098-1369,PR,1098,1369,Collections of English literature,PR1-9680,false,false
+PR1110,PR,1110,1110,Special classes of authors,PR1098-1369,false,false
+PR1119-1151,PR,1119,1151,By period,PR1098-1369,false,false
+PR1170-1228,PR,1170,1228,Poetry,PR1098-1369,false,false
+PR1241-1273,PR,1241,1273,Drama,PR1098-1369,false,false
+PR1281-1309,PR,1281,1309,Prose (General),PR1098-1369,false,false
+PR1321-1329,PR,1321,1329,Oratory,PR1098-1369,false,false
+PR1330,PR,1330,1330,Diaries,PR1098-1369,false,false
+PR1341-1349,PR,1341,1349,Letters,PR1098-1369,false,false
+PR1361-1369,PR,1361,1369,Essays,PR1098-1369,false,false
+PR1490-1799,PR,1490,1799,Anglo-Saxon literature,PR1-9680,false,false
+PR1803-2165,PR,1803,2165,Anglo-Norman period. Early English. Middle English,PR1-9680,false,false
+PR2199-3195,PR,2199,3195,English renaissance (1500-1640),PR1-9680,false,false
+PR3291-3785,PR,3291,3785,17th and 18th centuries (1640-1770),PR1-9680,false,false
+PR3991-5990,PR,3991,5990,19th century. 1770/1800-1890/1900,PR1-9680,false,false
+PR6000-6049,PR,6000,6049,1900-1960,PR1-9680,false,false
+PR6050-6076,PR,6050,6076,1961-2000,PR1-9680,false,false
+PR6100-6126,PR,6100,6126,2001,PR1-9680,false,false
+PR8309-9680,PR,8309,9680,English literature: Provincial. local. etc.,PR1-9680,false,false
 PS1-3626,PS,1,3626,American literature,P,false,false
+PS126-138,PS,126,138,Biography. memoirs. letters. etc.,PS1-3626,false,false
+PS147-152,PS,147,152,Women authors,PS1-3626,false,false
+PS163-173,PS,163,173,Treatment of special subjects. classes,PS1-3626,false,false
+PS185-231,PS,185,231,By period,PS1-3626,false,false
+PS185-195,PS,185,195,17th-18th centuries,PS185-231,false,false
+PS201-217,PS,201,217,19th century,PS185-231,false,false
+PS221-228,PS,221,228,20th century,PS185-231,false,false
+PS229-231,PS,229,231,21st century,PS185-231,false,false
+PS241-286,PS,241,286,Special regions. states. etc.,PS1-3626,false,false
+PS241-255,PS,241,255,North,PS241-286,false,false
+PS261-267,PS,261,267,South,PS241-286,false,false
+PS271-285,PS,271,285,West and Central,PS241-286,false,false
+PS301-326,PS,301,326,Poetry,PS1-3626,false,false
+PS330-353,PS,330,353,Drama,PS1-3626,false,false
+PS360-380,PS,360,380,Prose,PS1-3626,false,false
+PS370-380,PS,370,380,Prose fiction,PS360-380,false,false
+PS400-408.2,PS,400,408.2,Oratory,PS1-3626,false,false
+PS409,PS,409,409,Diaries,PS1-3626,false,false
+PS410-419,PS,410,419,Letters,PS1-3626,false,false
+PS420-429,PS,420,429,Essays,PS1-3626,false,false
+PS430-439,PS,430,439,Wit and humor. Satire,PS1-3626,false,false
+PS(451)-478,PS,451,478,Folk literature,PS1-3626,true,false
+PS490,PS,490,490,Juvenile literature (General),PS1-3626,false,false
+PS501-689,PS,501,689,Collections of American literature,PS1-3626,false,false
+PS530-536.3,PS,530,536.3,By period,PS501-689,false,false
+PS537-574,PS,537,574,By region,PS501-689,false,false
+PS538-549,PS,538,549,North,PS537-574,false,false
+PS551-559,PS,551,559,South,PS537-574,false,false
+PS561-572,PS,561,572,West and Central,PS537-574,false,false
+PS580-619,PS,580,619,Poetry,PS501-689,false,false
+PS593,PS,593,593,By form,PS580-619,false,false
+PS601-617,PS,601,617,By period,PS580-619,false,false
+PS623-(635),PS,623,635,Drama,PS501-689,false,true
+PS642-659.5,PS,642,659.5,Prose (General),PS501-689,false,false
+PS651-659.2,PS,651,659.2,By period,PS642-659.5,false,false
+PS660-668.2,PS,660,668.2,Oratory,PS501-689,false,false
+PS666-668.2,PS,666,668.2,By period,PS660-668.2,false,false
+PS669,PS,669,669,Diaries,PS501-689,false,false
+PS670-678.2,PS,670,678.2,Letters,PS501-689,false,false
+PS680-689,PS,680,689,Essays,PS501-689,false,false
+PS700-3576,PS,700,3576,Individual authors,PS1-3626,false,false
+PS700-893,PS,700,893,Colonial period (17th and 18th centuries),PS700-3576,false,false
+PS991-(3390),PS,991,3390,19th century,PS700-3576,false,true
+PS3500-3549,PS,3500,3549,1900-1960,PS700-3576,false,false
+PS3550-3576,PS,3550,3576,1961-2000,PS700-3576,false,false
+PS3600-3626,PS,3600,3626,2001-,PS700-3576,false,false
 PS8001-8599,PS,8001,8599,Canadian literature,P,false,false
 PT1-9999,PT,1,9999,German literature. Dutch literature. Flemish literature. Afrikaans literature. Scandinavian literature,P,false,false
+PT1-4897,PT,1,4897,German literature,PT1-9999,false,false
+PT1-80,PT,1,80,Literary history and criticism,PT1-4897,false,false
+PT83-(873),PT,83,873,History of German literature,PT1-4897,false,true
+PT175-230,PT,175,230,Medieval,PT83-(873),false,false
+PT236-405,PT,236,405,Modern,PT83-(873),false,false
+PT500-597,PT,500,597,Poetry,PT83-(873),false,false
+PT605-709,PT,605,709,Drama,PT83-(873),false,false
+PT711-871,PT,711,871,Prose,PT83-(873),false,false
+PT(881)-(951),PT,881,951,Folk literature,PT1-4897,true,true
+PT923-937,PT,923,937,Faust legend,PT(881)-(951),false,false
+PT1100-1479,PT,1100,1479,Collections,PT1-4897,false,false
+PT1100-1141,PT,1100,1141,General,PT1100-1479,false,false
+PT1151-1241,PT,1151,1241,Poetry,PT1100-1479,false,false
+PT1251-1299,PT,1251,1299,Drama,PT1100-1479,false,false
+PT1301-1360,PT,1301,1360,Prose,PT1100-1479,false,false
+PT1371-(1374),PT,1371,1374,Early to 1950. Old and Middle High German,PT1100-1479,false,true
+PT1375-1479,PT,1375,1479,Middle High German,PT1100-1479,false,false
+PT1501-2688,PT,1501,2688,Individual authors or works,PT1-4897,false,false
+PT1501-1695,PT,1501,1695,Middle High German. ca. 1050-1450/1500,PT1501-2688,false,false
+PT1701-1797,PT,1701,1797,1500-ca. 1700,PT1501-2688,false,false
+PT1799-2592,PT,1799,2592,1700-ca. 1860/70,PT1501-2688,false,false
+PT1891-2239,PT,1891,2239,Goethe,PT1799-2592,false,false
+PT1891-2017,PT,1891,2017,Works,PT1891-2239,false,false
+PT2026-(2039),PT,2026,2039,Translations,PT1891-2239,false,true
+PT(2044)-2239,PT,2044,2239,Biography and criticism,PT1891-2239,true,false
+PT2600-2653,PT,2600,2653,1860/70-1960,PT1501-2688,false,false
+PT2660-2688,PT,2660,2688,1961-2000,PT1501-2688,false,false
+PT2700-2728,PT,2700,2728,2001-,PT1501-2688,false,false
+PT3701-3971,PT,3701,3971,Provincial. local. colonial. etc.,PT1-4897,false,false
+PT3701-3746,PT,3701,3746,East Germany,PT3701-3971,false,false
+PT4801-4897,PT,4801,4897,Low German literature,PT1-4897,false,false
+PT5001-5980,PT,5001,5980,Dutch literature,PT1-9999,false,false
+PT5001-5348,PT,5001,5348,Literary history and criticism,PT5001-5980,false,false
+PT5001-5112,PT,5001,5112,General,PT5001-5348,false,false
+PT5121-5185,PT,5121,5185,Special periods,PT5001-5348,false,false
+PT5201-5243,PT,5201,5243,Poetry,PT5001-5348,false,false
+PT5250-5295,PT,5250,5295,Drama,PT5001-5348,false,false
+PT5300-5348,PT,5300,5348,Prose,PT5001-5348,false,false
+PT(5351)-5395,PT,5351,5395,Folk literature,PT5001-5980,true,false
+PT5398,PT,5398,5398,Juvenile literature (General),PT5001-5980,false,false
+PT5400-5547,PT,5400,5547,Collections,PT5001-5980,false,false
+PT5400-5409,PT,5400,5409,General,PT5400-5547,false,false
+PT5410-5414,PT,5410,5414,Translations,PT5400-5547,false,false
+PT5420-5460,PT,5420,5460,Special periods,PT5400-5547,false,false
+PT5470-5488,PT,5470,5488,Poetry,PT5400-5547,false,false
+PT5490-5515,PT,5490,5515,Drama,PT5400-5547,false,false
+PT5517-5547,PT,5517,5547,Prose,PT5400-5547,false,false
+PT5555-5881.36,PT,5555,5881.36,Individual authors or works,PT5001-5980,false,false
+PT5555-5595,PT,5555,5595,Medieval,PT5555-5881.36,false,false
+PT5600-5739,PT,5600,5739,16th-18th centuries,PT5555-5881.36,false,false
+PT5620-5637,PT,5620,5637,Cats. Jacob,PT5600-5739,false,false
+PT5700-5732,PT,5700,5732,Vondel. Joost van den,PT5600-5739,false,false
+PT5800-5880,PT,5800,5880,1800-1960,PT5555-5881.36,false,false
+PT5881-5881.36,PT,5881,5881.36,1961-2000,PT5555-5881.36,false,false
+PT5882-5882.36,PT,5882,5882.36,2001-,PT5555-5881.36,false,false
+PT5901-5980,PT,5901,5980,Provincial. local. foreign,PT5001-5980,false,false
+PT6000-6467.36,PT,6000,6467.36,Flemish literature since 1830,PT1-9999,false,false
+PT6000-6199,PT,6000,6199,Literary history and criticism,PT6000-6467.36,false,false
+PT(6200)-(6230),PT,6200,6230,Folk literature,PT6000-6467.36,true,true
+PT6250,PT,6250,6250,Juvenile literature (General),PT6000-6467.36,false,false
+PT6300-6397,PT,6300,6397,Collections,PT6000-6467.36,false,false
+PT6400-6467.36,PT,6400,6467.36,Individual authors or works,PT6000-6467.36,false,false
+PT6500-6593.36,PT,6500,6593.36,Afrikaans literature,PT1-9999,false,false
+PT6500-6530,PT,6500,6530,Literary history and criticism,PT6500-6593.36,false,false
+PT(6540)-6545,PT,6540,6545,Folk literature,PT6500-6593.36,true,false
+PT6550-6575,PT,6550,6575,Collections,PT6500-6593.36,false,false
+PT6580,PT,6580,6580,Local,PT6500-6593.36,false,false
+PT6590-6593.36,PT,6590,6593.36,Individual authors or works,PT6500-6593.36,false,false
+PT7001-7099,PT,7001,7099,Scandinavian literature,PT1-9999,false,false
+PT7001-7087,PT,7001,7087,Literary history and criticism,PT7001-7099,false,false
+PT(7088)-(7089),PT,7088,7089,Folk literature,PT7001-7099,true,true
+PT7090-7099,PT,7090,7099,Collections,PT7001-7099,false,false
+PT7101-7338,PT,7101,7338,Old Norse literature: Old Icelandic and Old Norwegian,PT1-9999,false,false
+PT7101-7211,PT,7101,7211,Literary history and criticism,PT7101-7338,false,false
+PT7170-7176,PT,7170,7176,Poetry,PT7101-7211,false,false
+PT7177-7211,PT,7177,7211,Prose,PT7101-7211,false,false
+PT7181-7193,PT,7181,7193,Sagas,PT7177-7211,false,false
+PT7195-7211,PT,7195,7211,Scientific and learned literature,PT7177-7211,false,false
+PT7220-7262.5,PT,7220,7262.5,Collections,PT7101-7338,false,false
+PT7230-7252,PT,7230,7252,Poetry,PT7220-7262.5,false,false
+PT7255-7262.5,PT,7255,7262.5,Prose,PT7220-7262.5,false,false
+PT7261-7262.5,PT,7261,7262.5,Sagas,PT7255-7262.5,false,false
+PT7263-7296,PT,7263,7296,Individual sagas and historical works,PT7101-7338,false,false
+PT7298-7309,PT,7298,7309,Religious works,PT7101-7338,false,false
+PT7312-7318,PT,7312,7318,Scientific and learned literature,PT7101-7338,false,false
+PT7326-7338,PT,7326,7338,Individual authors or works before 1540,PT7101-7338,false,false
+PT7351-7550,PT,7351,7550,Modern Icelandic literature,PT1-9999,false,false
+PT7351-7418,PT,7351,7418,Literary history and criticism,PT7351-7550,false,false
+PT(7420)-(7438),PT,7420,7438,Folk literature,PT7351-7550,true,true
+PT7442,PT,7442,7442,Juvenile literature (General),PT7351-7550,false,false
+PT7450-7495,PT,7450,7495,Collections,PT7351-7550,false,false
+PT7500-7511,PT,7500,7511,Individual authors or works,PT7351-7550,false,false
+PT7500-7501,PT,7500,7501,16th-18th centuries,PT7500-7511,false,false
+PT7510-7511,PT,7510,7511,19th-20th centuries,PT7500-7511,false,false
+PT7512-7513,PT,7512,7513,21st century,PT7500-7511,false,false
+PT7520-7550,PT,7520,7550,Provincial. local. foreign,PT7351-7550,false,false
+PT7581-7599,PT,7581,7599,Faroese literature,PT1-9999,false,false
+PT7581-7592,PT,7581,7592,Literary history and criticism,PT7581-7599,false,false
+PT7593-7596.5,PT,7593,7596.5,Collections,PT7581-7599,false,false
+PT7597,PT,7597,7597,Local,PT7581-7599,false,false
+PT7598-7599,PT,7598,7599,Individual authors or works,PT7581-7599,false,false
+PT7601-8260,PT,7601,8260,Danish literature,PT1-9999,false,false
+PT7601-7869,PT,7601,7869,Literary history and criticism,PT7601-8260,false,false
+PT7721-7762,PT,7721,7762,Special periods,PT7601-7869,false,false
+PT7770-7794,PT,7770,7794,Poetry,PT7601-7869,false,false
+PT7800-7832,PT,7800,7832,Drama,PT7601-7869,false,false
+PT7835-7869,PT,7835,7869,Prose,PT7601-7869,false,false
+PT(7900)-7930,PT,7900,7930,Folk literature,PT7601-8260,true,false
+PT7935,PT,7935,7935,Juvenile literature (General),PT7601-8260,false,false
+PT7945-8046,PT,7945,8046,Collections,PT7601-8260,false,false
+PT7975-7994,PT,7975,7994,Poetry,PT7945-8046,false,false
+PT7999-8020,PT,7999,8020,Drama,PT7945-8046,false,false
+PT8021-8046,PT,8021,8046,Prose,PT7945-8046,false,false
+PT8050-8177.36,PT,8050,8177.36,Individual authors or works,PT7601-8260,false,false
+PT8050,PT,8050,8050,Medieval,PT8050-8177.36,false,false
+PT8060-8098,PT,8060,8098,16th-18th centuries,PT8050-8177.36,false,false
+PT8070-8094.5,PT,8070,8094.5,Holberg. Ludvig,PT8060-8098,false,false
+PT8100-8167,PT,8100,8167,19th century,PT8050-8177.36,false,false
+PT8102-8120,PT,8102,8120,Andersen. Hans Christian,PT8100-8167,false,false
+PT8145-8157,PT,8145,8157,Oehlenschläger. Adam Gottlob,PT8100-8167,false,false
+PT8174-8175,PT,8174,8175,1900-1960,PT8050-8177.36,false,false
+PT8176-8176.36,PT,8176,8176.36,1961-2000,PT8050-8177.36,false,false
+PT8177-8177.36,PT,8177,8177.36,2001-,PT8050-8177.36,false,false
+PT8205-8260,PT,8205,8260,Provincial. local. foreign,PT7601-8260,false,false
+PT8301-9155,PT,8301,9155,Norwegian literature,PT1-9999,false,false
+PT8301-8574,PT,8301,8574,Literary history and criticism,PT8301-9155,false,false
+PT(8420)-8456,PT,8420,8456,Special periods,PT8301-8574,true,false
+PT8460-8489,PT,8460,8489,Poetry,PT8301-8574,false,false
+PT8500-8534,PT,8500,8534,Drama,PT8301-8574,false,false
+PT8540-8574,PT,8540,8574,Prose,PT8301-8574,false,false
+PT(8600)-(8637),PT,8600,8637,Folk literature,PT8301-9155,true,true
+PT8640,PT,8640,8640,Juvenile literature (General),PT8301-9155,false,false
+PT8650-8733,PT,8650,8733,Collections,PT8301-9155,false,false
+PT8675-8695,PT,8675,8695,Poetry,PT8650-8733,false,false
+PT8699-8718,PT,8699,8718,Drama,PT8650-8733,false,false
+PT8719-8723,PT,8719,8723,Prose,PT8650-8733,false,false
+PT8750-8952.36,PT,8750,8952.36,Individual authors or works,PT8301-9155,false,false
+PT8750-8775,PT,8750,8775,16th-18th centuries,PT8750-8952.36,false,false
+PT8800-8942,PT,8800,8942,19th century,PT8750-8952.36,false,false
+PT8851-8900,PT,8851,8900,Ibsen. Henrik,PT8800-8942,false,false
+PT8949-8950,PT,8949,8950,1900-1960,PT8750-8952.36,false,false
+PT8951-8951.36,PT,8951,8951.36,1961-2000,PT8750-8952.36,false,false
+PT8952-8952.36,PT,8952,8952.36,2001-,PT8750-8952.36,false,false
+PT9000-9094,PT,9000,9094,Landsmaal or New Norwegian,PT8301-9155,false,false
+PT9000-9019,PT,9000,9019,Literary history and criticism,PT9000-9094,false,false
+PT9025-9055,PT,9025,9055,Collections,PT9000-9094,false,false
+PT9064-9094,PT,9064,9094,Individual authors,PT9000-9094,false,false
+PT9100-9155,PT,9100,9155,Provincial. local. foreign,PT8301-9155,false,false
+PT9201-9999,PT,9201,9999,Swedish literature,PT1-9999,false,false
+PT9201-9499,PT,9201,9499,Literary history and criticism,PT9201-9999,false,false
+PT9320-9370,PT,9320,9370,Special periods,PT9201-9499,false,false
+PT9375-9404,PT,9375,9404,Poetry,PT9201-9499,false,false
+PT9415-9449,PT,9415,9449,Drama,PT9201-9499,false,false
+PT9460-9499,PT,9460,9499,Prose,PT9201-9499,false,false
+PT(9509)-(9542),PT,9509,9542,Folk literature,PT9201-9999,true,true
+PT9544,PT,9544,9544,Juvenile literature (General),PT9201-9999,false,false
+PT9547-9639,PT,9547,9639,Collections,PT9201-9999,false,false
+PT9565-9570,PT,9565,9570,Translations,PT9547-9639,false,false
+PT9580-9599,PT,9580,9599,Poetry,PT9547-9639,false,false
+PT9605-9625,PT,9605,9625,Drama,PT9547-9639,false,false
+PT9626-9639,PT,9626,9639,Prose,PT9547-9639,false,false
+PT9650-9877.36,PT,9650,9877.36,Individual authors or works,PT9201-9999,false,false
+PT9650-9651,PT,9650,9651,Medieval,PT9650-9877.36,false,false
+PT9674-9715,PT,9674,9715,16th-18th centuries,PT9650-9877.36,false,false
+PT9725-9850,PT,9725,9850,19th century,PT9650-9877.36,false,false
+PT9759-9771,PT,9759,9771,Lagerlöf. Selma,PT9725-9850,false,false
+PT9800-9817,PT,9800,9817,Strindberg. Johan August,PT9725-9850,false,false
+PT9820-9838,PT,9820,9838,Tegnér. Esaias,PT9725-9850,false,false
+PT9870-9875,PT,9870,9875,1900-1960,PT9650-9877.36,false,false
+PT9876-9876.36,PT,9876,9876.36,1961-2000,PT9650-9877.36,false,false
+PT9877-9877.36,PT,9877,9877.36,2001-,PT9650-9877.36,false,false
+PT9950-9999,PT,9950,9999,Provincial. local. foreign,PT9201-9999,false,false
 PZ(1)-90,PZ,1,90,Fiction and juvenile belles lettres,P,true,false
+PZ(1)-(4),PZ,1,4,Fiction in English,PZ(1)-90,true,true
+PZ5-90,PZ,5,90,Juvenile belles lettres,PZ(1)-90,false,false
 Q,Q,,,Science,,false,false
 QA1-939,QA,1,939,Mathematics,Q,false,false
 QA1-43,QA,1,43,General,QA1-939,false,false
