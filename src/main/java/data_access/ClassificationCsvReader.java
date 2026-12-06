@@ -5,12 +5,20 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 import java.util.Scanner;
 
+/**
+ * Reads the classification CSV file and creates Classification objects.
+ */
 public class ClassificationCsvReader {
 
+    /**
+     * Reads all classifications from the CSV file.
+     *
+     * @return a list of classifications from the file
+     * @throws IOException if the file cannot be found or read
+     */
     public static List<Classification> load() throws IOException {
         List<Classification> classifications = new ArrayList<>();
 
@@ -30,10 +38,10 @@ public class ClassificationCsvReader {
                     continue;
                 }
 
+                // Keep empty columns when splitting CSV rows
                 String[] columns = line.split(",", -1);
-                int n = columns.length;
 
-                if (n < 8) {
+                if (columns.length != 8) {
                     throw new IOException("Invalid CSV row: " + line);
                 }
 
@@ -42,10 +50,10 @@ public class ClassificationCsvReader {
                         columns[1],
                         columns[2].isEmpty() ? Double.NaN : Double.parseDouble(columns[2]),
                         columns[3].isEmpty() ? Double.NaN : Double.parseDouble(columns[3]),
-                        String.join(",", Arrays.copyOfRange(columns, 4, n - 3)),
-                        columns[n - 3],
-                        Boolean.parseBoolean(columns[n - 2]),
-                        Boolean.parseBoolean(columns[n - 1])
+                        columns[4],
+                        columns[5],
+                        Boolean.parseBoolean(columns[6]),
+                        Boolean.parseBoolean(columns[7])
                 );
 
                 classifications.add(classification);
