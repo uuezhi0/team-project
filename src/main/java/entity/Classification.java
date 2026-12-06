@@ -81,14 +81,16 @@ public class Classification {
     public String getParentId() {return parentId;}
 
     /**
-     * Getter function to get whether classification's start range is inclusive or exclusive
-     * @return false for inclusive or true for exclusive
+     * Checks whether the start of the range is marked obsolete.
+     *
+     * @return true if the start is marked obsolete, false otherwise
      */
     public boolean isObsoleteStart() {return obsoleteStart;}
 
     /**
-     * Getter function to get whether classification's end range is inclusive or exclusive
-     * @return false for inclusive or true for exclusive
+     * Checks whether the end of the range is marked obsolete.
+     *
+     * @return true if the end is marked obsolete, false otherwise
      */
     public boolean isObsoleteEnd() {return obsoleteEnd;}
 
