@@ -1,6 +1,7 @@
 package use_case.call_number_classification;
 
 import entity.Classification;
+import entity.CallNumber;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -37,12 +38,11 @@ public class CallNumberClassificationInteractor {
     }
 
     /**
-     * Finds all matching classifications and their parent classifications.
-     * Each classification is included only once, with parents before children.
+     * Finds the matching classification with the smallest numerical range.
      *
      * @param prefix the class letters of the call number
      * @param number the numerical part of the call number
-     * @return a list of classifications, or an empty list if none match
+     * @return the matching classification with the smallest range, or null if none match
      */
     public Classification findMostSpecificMatch(String prefix, double number) {
         List<Classification> matches = findMatches(prefix, number);
@@ -51,7 +51,6 @@ public class CallNumberClassificationInteractor {
             return null;
         }
 
-        // Assume most specific comes first
         Classification mostSpecific = matches.get(0);
 
         for (Classification classification : matches) {
@@ -68,12 +67,25 @@ public class CallNumberClassificationInteractor {
     }
 
     /**
+     * Finds classifications for a complete call number.
+     *
+     * @param callNumber the call number to look up
+     * @return the matching classifications and their parents
+     */
+    public List<Classification> findAllClassifications(CallNumber callNumber) {
+        if (!callNumber.hasClassNumber()) {
+            return findBroadClassifications(callNumber.getClassLetters());
+        }
+
+        return findAllClassifications(callNumber.getClassLetters(), callNumber.getClassNumber());
+    }
+
+    /**
      * Finds all the classifications that match a call number
      *
      * @param prefix the class letters of the call number
      * @param number the numerical part of the call number
-     * @return a list containing all the classifications in order from broader to most specific,
-     *      or an empty string if the input is invalid
+     * @return a list of classifications, or an empty list if none are found
      */
     public List<Classification> findAllClassifications(String prefix, double number) {
         List<Classification> result = new ArrayList<>();
@@ -83,6 +95,55 @@ public class CallNumberClassificationInteractor {
             Set<String> visited = new HashSet<>();
             addWithParents(match, result, visited);
         }
+
+        // If no numerical ranges match, find a broader classification.
+        if (result.isEmpty()) {
+            return findBroadClassifications(prefix);
+        }
+
+        return result;
+    }
+
+    /**
+     * Finds a broad classification when there is no specific match.
+     *
+     * @param prefix the class letters
+     * @return the broad classification and its parents
+     */
+    private List<Classification> findBroadClassifications(String prefix) {
+        List<Classification> result = new ArrayList<>();
+
+        if (prefix == null || prefix.isEmpty()) {
+            return result;
+        }
+
+        String rootId = prefix.substring(0, 1);
+        Classification broadMatch = null;
+
+        // Find a broad classification with the same prefix.
+        for (Classification classification : classifications) {
+            if (classification.getPrefix().equals(prefix)
+                    && (rootId.equals(classification.getParentId())
+                    || "".equals(classification.getParentId()))) {
+                broadMatch = classification;
+                break;
+            }
+        }
+
+        // If none exists, try the main class (e.g. Q for QA).
+        if (broadMatch == null) {
+            for (Classification classification : classifications) {
+                if (classification.getId().equals(rootId)) {
+                    broadMatch = classification;
+                    break;
+                }
+            }
+        }
+
+        if (broadMatch != null) {
+            addWithParents(broadMatch, result, new HashSet<>());
+        }
+
         return result;
     }
 

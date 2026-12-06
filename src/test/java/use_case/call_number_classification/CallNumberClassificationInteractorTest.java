@@ -242,4 +242,45 @@ public class CallNumberClassificationInteractorTest {
     }
 
 
+    @Test
+    void testFullCallNumber() throws IOException {
+        List<Classification> classifications = ClassificationCsvReader.load();
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(classifications);
+
+        CallNumber callNumber = new CallNumber("QA76.73.J38 2018");
+
+        List<Classification> result =
+                interactor.findAllClassifications(callNumber);
+
+        assertNotNull(findById(result, "Q"));
+        assertNotNull(findById(result, "QA75.5-76.95"));
+    }
+
+    @Test
+    void testNoSpecificMatch() throws IOException {
+        List<Classification> classifications = ClassificationCsvReader.load();
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(classifications);
+
+        List<Classification> result =
+                interactor.findAllClassifications(new CallNumber("QA9999"));
+
+        assertNotNull(findById(result, "Q"));
+        assertNotNull(findById(result, "QA1-939"));
+    }
+
+    @Test
+    void testClassOnlyCallNumber() throws IOException {
+        List<Classification> classifications = ClassificationCsvReader.load();
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(classifications);
+
+        List<Classification> result =
+                interactor.findAllClassifications(new CallNumber("DA"));
+
+        assertNotNull(findById(result, "D"));
+        assertNotNull(findById(result, "DA1-995"));
+    }
+
 }
