@@ -33,3 +33,6 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### User-generated reading list data ###
+/reading_list.json
