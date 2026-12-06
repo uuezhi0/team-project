@@ -46,4 +46,43 @@ public class CallNumberClassificationInteractor {
         return mostSpecific;
     }
 
+    public List<Classification> findAllClassifications(String prefix, double number) {
+        List<Classification> result = new ArrayList<>();
+        List<Classification> matches = findMatches(prefix, number);
+
+        for (Classification match : matches) {
+            addWithParents(match, result);
+        }
+        return result;
+    }
+
+    private void addWithParents(Classification current, List<Classification> result) {
+        if (containsId(result, current.getId())){
+            return;
+        }
+
+        String parentId = current.getParentId();
+
+        if (parentId != null && !parentId.isEmpty()) {
+            for  (Classification classification : classifications) {
+                if (classification.getId().equals(parentId)) {
+                    addWithParents(classification, result);
+                    break;
+                }
+            }
+        }
+        if (!containsId(result, current.getId())){
+            result.add(current);
+        }
+    }
+
+    private boolean containsId(List<Classification> result, String id) {
+
+        for (Classification classification : result) {
+            if (classification.getId().equals(id)) {
+                return true;
+            }
+        }
+        return false;
+    }
 }

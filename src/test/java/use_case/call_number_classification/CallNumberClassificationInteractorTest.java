@@ -109,4 +109,96 @@ public class CallNumberClassificationInteractorTest {
 
         assertSame(specific, result);
     }
+
+
+    @Test
+    void testFindAllClassifications() {
+
+        Classification science = new Classification(
+                "Q",
+                "Q",
+                Double.NaN,
+                Double.NaN,
+                "Science",
+                "",
+                false,
+                false
+        );
+
+        Classification mathematics = new Classification(
+                "QA1-939",
+                "QA",
+                1,
+                939,
+                "Mathematics",
+                "Q",
+                false,
+                false
+        );
+
+        Classification machines = new Classification(
+                "QA71-90",
+                "QA",
+                71,
+                90,
+                "Instruments and machines",
+                "QA1-939",
+                false,
+                false
+        );
+
+        Classification calculatingMachines = new Classification(
+                "QA75-76.95",
+                "QA",
+                75,
+                76.95,
+                "Calculating machines",
+                "QA71-90",
+                false,
+                false
+        );
+
+        Classification computers = new Classification(
+                "QA75.5-76.95",
+                "QA",
+                75.5,
+                76.95,
+                "Electronic computers. Computer science",
+                "QA71-90",
+                false,
+                false
+        );
+
+        // Interactor with all five classifications
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(
+                        List.of(
+                                science,
+                                mathematics,
+                                machines,
+                                calculatingMachines,
+                                computers
+                        )
+                );
+
+        // Search classifications for QA76.73
+        List<Classification> result = interactor.findAllClassifications("QA", 76.73);
+
+        // All five classifications were returned
+        assertEquals(5, result.size());
+
+        // Verify order (Parent comes first)
+        assertEquals("Q", result.get(0).getId());
+        assertEquals("QA1-939", result.get(1).getId());
+        assertEquals("QA71-90", result.get(2).getId());
+
+        assertTrue(result.stream().anyMatch(
+                c -> c.getId().equals("QA75-76.95")
+        ));
+
+        assertTrue(result.stream().anyMatch(
+                c -> c.getId().equals("QA75.5-76.95")
+        ));
+    }
+
 }
