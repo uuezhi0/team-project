@@ -6445,15 +6445,195 @@ UH750-769,UH,750,769,Military social work. Social welfare services,UH20-910,fals
 UH800-910,UH,800,910,Recreation and information services,UH20-910,false,false
 V,V,,,Naval science,,false,false
 V1-995,V,1,995,Naval science (General),V,false,false
+V25-55,V,25,55,History and antiquities of naval science,V1-995,false,false
+V66-69,V,66,69,Navy clubs,V1-995,false,false
+V160-165,V,160,165,Strategy,V1-995,false,false
+V167-178,V,167,178,Tactics,V1-995,false,false
+V200,V,200,200,Coast defense,V1-995,false,false
+V210-214.5,V,210,214.5,Submarine warfare,V1-995,false,false
+V390-395,V,390,395,Naval research,V1-995,false,false
+V396-396.5,V,396,396.5,Military oceanography,V1-995,false,false
+V399,V,399,399,Automation in the naval sciences,V1-995,false,false
+V400-695,V,400,695,Naval education,V1-995,false,false
+V720-743,V,720,743,Naval life. manners and customs. antiquities. etc.,V1-995,false,false
+V750-995,V,750,995,War vessels: Construction. armament. etc.,V1-995,false,false
 VA10-750,VA,10,750,Navies: Organization. Distribution. Naval situation,V,false,false
+VA49-395,VA,49,395,United States,VA10-750,false,false
+VA400-750,VA,400,750,Other regions or countries,VA10-750,false,false
 VB15-(955),VB,15,955,Naval administration,V,false,true
+VB21-124,VB,21,124,By region or country,VB15-(955),false,false
+VB170-187,VB,170,187,Civil department,VB15-(955),false,false
+VB260-275,VB,260,275,Enlisted personnel,VB15-(955),false,false
+VB307-309,VB,307,309,Warrant officers,VB15-(955),false,false
+VB310-315,VB,310,315,Officers,VB15-(955),false,false
+VB320-325,VB,320,325,Minorities. women. etc. in navies,VB15-(955),false,false
 VC10-580,VC,10,580,Naval maintenance,V,false,false
+VC20-258,VC,20,258,Organization of service,VC10-580,false,false
+VC260-268,VC,260,268,Supplies and stores,VC10-580,false,false
+VC270-279,VC,270,279,Equipment of vessels. supplies. allowances. etc.,VC10-580,false,false
+VC280-345,VC,280,345,Clothing and equipment,VC10-580,false,false
+VC350-410,VC,350,410,Subsistence. Provisioning,VC10-580,false,false
+VC412-425,VC,412,425,Navy yards and stations. Shore facilities,VC10-580,false,false
 VD7-430,VD,7,430,Naval seamen,V,false,false
+VD21-124,VD,21,124,By region or country,VD7-430,false,false
+VD160-302,VD,160,302,Drill regulations,VD7-430,false,false
+VD330-335,VD,330,335,Shooting,VD7-430,false,false
+VD360-390,VD,360,390,Small arms,VD7-430,false,false
+VD400-405,VD,400,405,Small boat service,VD7-430,false,false
 VE7-500,VE,7,500,Marines,V,false,false
+VE23-124,VE,23,124,By region or country,VE7-500,false,false
+VE160-302,VE,160,302,Drill regulations,VE7-500,false,false
+VE330-335,VE,330,335,Shooting,VE7-500,false,false
+VE360-390,VE,360,390,Small arms,VE7-500,false,false
+VE420-425,VE,420,425,Barracks. quarters. etc.,VE7-500,false,false
+VE430-435,VE,430,435,Training camps,VE7-500,false,false
 VF1-580,VF,1,580,Naval ordnance,V,false,false
+VF21-124,VF,21,124,By region or country,VF1-580,false,false
+VF160-302,VF,160,302,Ordnance instructions and drill books,VF1-580,false,false
+VF310-315,VF,310,315,Target practice,VF1-580,false,false
+VF346-348,VF,346,348,Naval weapons systems,VF1-580,false,false
+VF350-375,VF,350,375,Ordnance and arms (General),VF1-580,false,false
+VF390-510,VF,390,510,Ordnance material (Ordnance proper),VF1-580,false,false
 VG20-2029,VG,20,2029,Minor services of navies,V,false,false
+VG20-25,VG,20,25,Chaplains,VG20-2029,false,false
+VG50-55,VG,50,55,Coast guard and coast signal service,VG20-2029,false,false
+VG70-85,VG,70,85,Naval communication by telegraphy. telephone. etc.,VG20-2029,false,false
+VG90-95,VG,90,95,Naval aviation,VG20-2029,false,false
+VG100-475,VG,100,475,Medical service,VG20-2029,false,false
+VG500-505,VG,500,505,Public relations. Press. War correspondents,VG20-2029,false,false
+VG2000-2005,VG,2000,2005,Social work. Social welfare services,VG20-2029,false,false
+VG2020-2029,VG,2020,2029,Recreation and information service,VG20-2029,false,false
 VK1-1661,VK,1,1661,Navigation. Merchant marine,V,false,false
+VK15-124,VK,15,124,History. conditions. etc.,VK1-1661,false,false
+VK321-369.8,VK,321,369.8,Harbors. Ports,VK1-1661,false,false
+VK381-397,VK,381,397,Signaling,VK1-1661,false,false
+VK401-529,VK,401,529,Study and teaching,VK1-1661,false,false
+VK549-572,VK,549,572,Science of navigation,VK1-1661,false,false
+VK573-587,VK,573,587,Nautical instruments,VK1-1661,false,false
+VK588-597,VK,588,597,Marine hydrography. Hydrographic surveying,VK1-1661,false,false
+VK600-794,VK,600,794,Tide and current tables,VK1-1661,false,false
+VK798-997,VK,798,997,Sailing directions. Pilot guides,VK1-1661,false,false
+VK1000-1249,VK,1000,1249,Lighthouse service,VK1-1661,false,false
+VK1250-1299,VK,1250,1299,Shipwrecks and fires,VK1-1661,false,false
+VK1299.5-1299.6,VK,1299.5,1299.6,Icebreaking operations,VK1-1661,false,false
+VK1300-1491,VK,1300,1491,Saving of life and property,VK1-1661,false,false
+VK1500-1661,VK,1500,1661,Pilots and pilotage,VK1-1661,false,false
 VM1-989,VM,1,989,Naval architecture. Shipbuilding. Marine engineering,V,false,false
+VM15-124,VM,15,124,History,VM1-989,false,false
+VM165-276,VM,165,276,Study and teaching,VM1-989,false,false
+VM295-296,VM,295,296,Contracts and specifications,VM1-989,false,false
+VM298.5-301,VM,298.5,301,Shipbuilding industry. Shipyards,VM1-989,false,false
+VM311-466,VM,311,466,Special types of vessels,VM1-989,false,false
+VM595-989,VM,595,989,Marine engineering,VM1-989,false,false
+VM975-989,VM,975,989,Diving,VM595-989,false,false
 Z,Z,,,Bibliography. Library science. Information resources (General),,false,false
 Z4-8999,Z,4,8999,Books (General). Writing. Paleography. Book industries and trade. Libraries. Bibliography,Z,false,false
+Z4-115.5,Z,4,115.5,Books (General). Writing. Paleography,Z4-8999,false,false
+Z4-8,Z,4,8,History of books and bookmaking,Z4-115.5,false,false
+Z40-104.5,Z,40,104.5,Writing,Z4-115.5,false,false
+Z41-42.5,Z,41,42.5,Autographs. Signatures,Z40-104.5,false,false
+Z43-45,Z,43,45,Calligraphy. Penmanship,Z40-104.5,false,false
+Z48,Z,48,48,Duplicating processes. Copying services Including mimeographing. multilithing,Z40-104.5,false,false
+Z49-51.5,Z,49,51.5,Typewriters. Typewriting. Keyboards. Keyboarding,Z40-104.5,false,false
+Z52-52.5,Z,52,52.5,Word processing,Z40-104.5,false,false
+Z53-102,Z,53,102,Shorthand. Stenography. Phonography,Z40-104.5,false,false
+Z102.5-104.5,Z,102.5,104.5,Cryptography. Ciphers. Invisible writing,Z40-104.5,false,false
+Z105-115.5,Z,105,115.5,Manuscripts. Paleography,Z4-115.5,false,false
+Z116-659,Z,116,659,Book industries and trade,Z4-8999,false,false
+Z116.A2,Z,116,116,Treatises on the modern printed book,Z116-659,false,false
+Z116.A3,Z,116,116,Book design,Z116-659,false,false
+Z116.A5-265.5,Z,116,265.5,Printing,Z116-659,false,false
+Z124-228,Z,124,228,History,Z116.A5-265.5,false,false
+Z231-234,Z,231,234,Printers and printing establishments,Z116.A5-265.5,false,false
+Z234,Z,234,234,Medallic history of printing. Tokens,Z231-234,false,false
+Z235-236,Z,235,236,Printer's marks. mottoes. etc.,Z116.A5-265.5,false,false
+Z237,Z,237,237,Paper. Watermarks. etc.,Z116.A5-265.5,false,false
+Z240-241.5,Z,240,241.5,Incunabula. Block books Including broadsides. playing cards,Z116.A5-265.5,false,false
+Z242.9-264.5,Z,242.9,264.5,Practical printing Including printing as a business. layout. paper and ink. machinery. type and type founding. electrotyping. desktop publishing. typesetting. presswork,Z116.A5-265.5,false,false
+Z265-265.5,Z,265,265.5,Representation or reproduction of books. documents. etc.. by photography. microphotography. or other means,Z116.A5-265.5,false,false
+Z266-276,Z,266,276,Bookbinding. Book decoration,Z116-659,false,false
+Z278-549,Z,278,549,Bookselling and publishing,Z116-659,false,false
+Z551-656,Z,551,656,Copyright,Z116-659,false,false
+Z657-659,Z,657,659,Freedom of the press. Censorship,Z116-659,false,false
+Z662-1000.5,Z,662,1000.5,Libraries,Z4-8999,false,false
+Z662-664,Z,662,664,Collections,Z662-1000.5,false,false
+Z665-718.8,Z,665,718.8,Library science. Information science,Z662-1000.5,false,false
+Z668-669.7,Z,668,669.7,Library education. Research,Z665-718.8,false,false
+Z672-Z672.13,Z,672,672.13,Library cooperation and coordination,Z665-718.8,false,false
+Z674.7-674.83,Z,674.7,674.83,Library information networks,Z665-718.8,false,false
+Z675,Z,675,675,Classes of libraries,Z665-718.8,false,false
+Z678-678.88,Z,678,678.88,Library administration and organization. Constitution,Z665-718.8,false,false
+Z678.89-678.892,Z,678.89,678.892,Library service agencies,Z665-718.8,false,false
+Z678.9-Z678.93,Z,678.9,678.93,Automation,Z665-718.8,false,false
+Z679-680,Z,679,680,Library buildings. Library architecture Including planning. space utilization. security. safety. lighting. etc.,Z665-718.8,false,false
+Z680.3-680.6,Z,680.3,680.6,Library communication systems,Z665-718.8,false,false
+Z681-681.3,Z,681,681.3,Reproduction of library materials. Storage media of library materials,Z665-718.8,false,false
+Z681.5-681.7,Z,681.5,681.7,Trustees. Library boards. committees. etc.,Z665-718.8,false,false
+Z682-682.4,Z,682,682.4,Personnel,Z665-718.8,false,false
+Z683-683.5,Z,683,683.5,Finance. Insurance,Z665-718.8,false,false
+Z684-685,Z,684,685,Supplies. Shelving. Bookstacks,Z665-718.8,false,false
+Z686,Z,686,686,Branches. Delivery stations. Bookmobiles,Z665-718.8,false,false
+Z687-718.85,Z,687,718.85,The collections. The books,Z665-718.8,false,false
+Z688,Z,688,688,Special collections,Z687-718.85,false,false
+Z688.5-Z688.6,Z,688.5,688.6,Processing,Z687-718.85,false,false
+Z689-689.8,Z,689,689.8,Acquisition (selection. purchase. gifts. duplicates),Z687-718.85,false,false
+Z690,Z,690,690,Exchanges,Z687-718.85,false,false
+Z691-692,Z,691,692,Special classes of materials Including manuscripts. maps. microforms. serials,Z687-718.85,false,false
+Z693-695.83,Z,693,695.83,Cataloging,Z687-718.85,false,false
+Z695.85,Z,695.85,695.85,Library handwriting,Z687-718.85,false,false
+Z695.87,Z,695.87,695.87,Printing of catalogs,Z687-718.85,false,false
+Z695.9-695.94,Z,695.9,695.94,Indexing. Abstracting,Z687-718.85,false,false
+Z695.95,Z,695.95,695.95,Alphabetizing. Filing,Z687-718.85,false,false
+Z695.98,Z,695.98,695.98,Recataloging. Reclassification,Z687-718.85,false,false
+Z696-697,Z,696,697,Classification and notation,Z687-718.85,false,false
+Z698,Z,698,698,Shelflisting. Author notation,Z687-718.85,false,false
+Z699-699.5,Z,699,699.5,Machine methods of information and retrieval. Mechanized bibliographic control,Z687-718.85,false,false
+Z699.7,Z,699.7,699.7,Physical processing. Shelf preparation,Z687-718.85,false,false
+Z700,Z,700,700,Bookbinding,Z687-718.85,false,false
+Z700.9-701.5,Z,700.9,701.5,Physical parameters. preservation. conservation and restoration of books and other library materials,Z687-718.85,false,false
+Z702,Z,702,702,Thefts and losses of books and other library materials,Z687-718.85,false,false
+Z703.5,Z,703.5,703.5,Stack management. Disposition of books on shelves. etc.,Z687-718.85,false,false
+Z703.6,Z,703.6,703.6,Discarding. Weeding,Z687-718.85,false,false
+Z711-711.95,Z,711,711.95,Public services. Reference services,Z665-718.8,false,false
+Z712-714,Z,712,714,Circulation. Loans. Charging systems,Z665-718.8,false,false
+Z716-716.15,Z,716,716.15,Library extension. Library commissions. Traveling libraries,Z665-718.8,false,false
+Z716.2-718.85,Z,716.2,718.85,Libraries in relation to special topics Including libraries and community. libraries and television. children's libraries. libraries and students,Z665-718.8,false,false
+Z719-723,Z,719,723,Libraries (General),Z662-1000.5,false,false
+Z729-875,Z,729,875,Library reports. History. Statistics,Z662-1000.5,false,false
+Z881-977,Z,881,977,Library catalogs and bulletins,Z662-1000.5,false,false
+Z987-996.3,Z,987,996.3,Book collecting Including bibliophilism. bookplates,Z662-1000.5,false,false
+Z997-997.2,Z,997,997.2,Private libraries,Z662-1000.5,false,false
+Z999-1000.5,Z,999,1000.5,Booksellers' catalogs,Z662-1000.5,false,false
+Z1001-1121,Z,1001,1121,General bibliography,Z4-8999,false,false
+Z1001,Z,1001,1001,Introduction to bibliography. Theory. philosophy. psychology. Bibliography. Documentation,Z1001-1121,false,false
+Z1003-1003.5,Z,1003,1003.5,Choice of books. Books and reading. Book reviews,Z1001-1121,false,false
+Z1003.8-Z1004,Z,1003.8,1004,Biography of bibliographers,Z1001-1121,false,false
+Z1011-1017,Z,1011,1017,General bibliographies,Z1001-1121,false,false
+Z1019-1033,Z,1019,1033,Special classes of books Including prohibited books. rare books. paperbacks. reprints,Z1001-1121,false,false
+Z1035-1035.9,Z,1035,1035.9,Best books,Z1001-1121,false,false
+Z1036,Z,1036,1036,Booksellers' general catalogs of modern books,Z1001-1121,false,false
+Z1037-1039,Z,1037,1039,Books for special classes of persons. institutions. etc.,Z1001-1121,false,false
+Z1041-1107,Z,1041,1107,Anonyms and pseudonyms,Z1001-1121,false,false
+Z1201-4980,Z,1201,4980,National bibliography,Z4-8999,false,false
+Z1201-1946,Z,1201,1946,America,Z1201-4980,false,false
+Z1215-1363,Z,1215,1363,United States,Z1201-1946,false,false
+Z1365-1401,Z,1365,1401,Canada. British North America,Z1201-1946,false,false
+Z1411-1939,Z,1411,1939,Mexico. Central America. West Indies. South America,Z1201-1946,false,false
+Z1975,Z,1975,1975,Eastern Hemisphere,Z1201-4980,false,false
+Z2000-2959,Z,2000,2959,Europe,Z1201-4980,false,false
+Z3001-3496,Z,3001,3496,Asia,Z1201-4980,false,false
+Z3501-3975,Z,3501,3975,Africa,Z1201-4980,false,false
+Z4001-4980,Z,4001,4980,Australia. Oceania,Z1201-4980,false,false
+Z5051-7999,Z,5051,7999,Subject bibliography Subjects arranged in alphabetical sequence,Z4-8999,false,false
+Z8001-8999,Z,8001,8999,Personal bibliography Names of individuals arranged in alphabetical sequence,Z4-8999,false,false
 ZA3038-5190,ZA,3038,5190,Information resources (General),Z,false,false
+ZA3150-3159,ZA,3150,3159,Information services. Information centers,ZA3038-5190,false,false
+ZA3201-3250,ZA,3201,3250,Information superhighway,ZA3038-5190,false,false
+ZA4050-4775,ZA,4050,4775,Information in specific formats or media,ZA3038-5190,false,false
+ZA4050-4480,ZA,4050,4480,Electronic information resources,ZA4050-4775,false,false
+ZA4150-4380,ZA,4150,4380,Computer network resources,ZA4050-4480,false,false
+ZA4450-4460,ZA,4450,4460,Databases,ZA4050-4480,false,false
+ZA4550-4575,ZA,4550,4575,Motion pictures. Video recordings,ZA4050-4775,false,false
+ZA4650-4675,ZA,4650,4675,Pictures. Photographs,ZA4050-4775,false,false
+ZA4750-4775,ZA,4750,4775,Sound recordings,ZA4050-4775,false,false
+ZA5049-5190,ZA,5049,5190,Government information,ZA3038-5190,false,false
