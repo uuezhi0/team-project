@@ -2517,48 +2517,1511 @@ GV1800-1860,GV,1800,1860,Circuses. spectacles. etc. Including rodeos. waxworks. 
 H,H,,,Social sciences,,false,false
 H1-99,H,1,99,Social sciences (General),H,false,false
 HA1-4737,HA,1,4737,Statistics,H,false,false
+HA29-32,HA,29,32,Theory and method of social science statistics,HA1-4737,false,false
+HA36-37,HA,36,37,Statistical services. Statistical bureaus,HA1-4737,false,false
+HA38-39,HA,38,39,Registration of vital events. Vital records,HA1-4737,false,false
+HA154-4737,HA,154,4737,Statistical data,HA1-4737,false,false
+HA154-155,HA,154,155,Universal statistics,HA154-4737,false,false
+HA175-473,HA,175,473,By region or country,HA154-4737,false,false
 HB1-3840,HB,1,3840,Economic theory. Demography,H,false,false
+HB71-74,HB,71,74,Economics as a science. Relation to other subjects,HB1-3840,false,false
+HB75-130,HB,75,130,History of economics. History of economic theory Including special economic schools,HB1-3840,false,false
+HB131-147,HB,131,147,Methodology,HB1-3840,false,false
+HB135-147,HB,135,147,Mathematical economics. Quantitative methods Including econometrics. input-output analysis. game theory,HB131-147,false,false
+HB201-206,HB,201,206,Value. Utility,HB1-3840,false,false
+HB221-236,HB,221,236,Price,HB1-3840,false,false
+HB238-251,HB,238,251,Competition. Production. Wealth,HB1-3840,false,false
+HB501,HB,501,501,Capital. Capitalism,HB1-3840,false,false
+HB522-715,HB,522,715,Income. Factor shares,HB1-3840,false,false
+HB535-551,HB,535,551,Interest,HB522-715,false,false
+HB601,HB,601,601,Profit,HB522-715,false,false
+HB615-715,HB,615,715,Entrepreneurship. Risk and uncertainty. Property,HB522-715,false,false
+HB801-843,HB,801,843,Consumption. Demand,HB1-3840,false,false
+HB846-846.8,HB,846,846.8,Welfare theory,HB1-3840,false,false
+HB848-3697,HB,848,3697,Demography. Population. Vital events,HB1-3840,false,false
+HB3711-3840,HB,3711,3840,Business cycles. Economic fluctuations,HB1-3840,false,false
 HC10-1085,HC,10,1085,Economic history and conditions,H,false,false
+HC79,HC,79,79,Special topics Including air pollution. automation. consumer demand. famines. flow of funds. etc.,HC10-1085,false,false
+HC92,HC,92,92,Economic geography of the oceans (General),HC10-1085,false,false
+HC94-1085,HC,94,1085,By region or country,HC10-1085,false,false
 HD28-9999,HD,28,9999,Industries. Land use. Labor,H,false,false
+HD28-70,HD,28,70,Management. Industrial management,HD28-9999,false,false
+HD39-40.7,HD,39,40.7,Capital. Capital investments,HD28-70,false,false
+HD41,HD,41,41,Competition,HD28-70,false,false
+HD45-45.2,HD,45,45.2,Technological innovations. Automation,HD28-70,false,false
+HD47-47.4,HD,47,47.4,Costs,HD28-70,false,false
+HD49-49.5,HD,49,49.5,Crisis management. Emergency management. Inflation,HD28-70,false,false
+HD50-50.5,HD,50,50.5,Delegation of authority. Decentralization. Span of control,HD28-70,false,false
+HD56-57.5,HD,56,57.5,Industrial productivity,HD28-70,false,false
+HD58,HD,58,58,Location of industry,HD28-70,false,false
+HD58.7-58.95,HD,58.7,58.95,Organizational behavior. change and effectiveness. Corporate culture,HD28-70,false,false
+HD59-59.6,HD,59,59.6,Public relations. Industrial publicity,HD28-70,false,false
+HD60-60.5,HD,60,60.5,Social responsibility of business,HD28-70,false,false
+HD61,HD,61,61,Risk in industry. Risk management,HD28-70,false,false
+HD62,HD,62,62,Standardization. Simplification. Waste,HD28-70,false,false
+HD62.2-62.8,HD,62.2,62.8,Management of special enterprises,HD28-70,false,false
+HD66-66.2,HD,66,66.2,Work groups. Team work in industry. Quality circles,HD28-70,false,false
+HD69,HD,69,69,Other Including business consultants. capacity. size of industries. etc.,HD28-70,false,false
+HD72-88,HD,72,88,Economic growth. development. planning,HD28-9999,false,false
+HD101-1395.5,HD,101,1395.5,Land use Land tenure,HD28-9999,false,false
+HD1286-1289,HD,1286,1289,Communal ownership,HD101-1395.5,false,false
+HD1290-1291,HD,1290,1291,Municipal ownership,HD101-1395.5,false,false
+HD1301-1313,HD,1301,1313,Nationalization (Agrarian socialism),HD101-1395.5,false,false
+HD1326-1329,HD,1326,1329,Large holdings,HD101-1395.5,false,false
+HD1330-1331,HD,1330,1331,Landlord and peasant,HD101-1395.5,false,false
+HD1332-1333.5,HD,1332,1333.5,Land reform. Agrarian reform,HD101-1395.5,false,false
+HD1334-1335,HD,1334,1335,Consolidation of land holdings,HD101-1395.5,false,false
+HD1336-1339,HD,1336,1339,Small holdings. Peasant proprietors. Parcellation,HD101-1395.5,false,false
+HD1361-1395.5,HD,1361,1395.5,Real estate business,HD101-1395.5,false,false
+HD1401-2210,HD,1401,2210,Agriculture,HD28-9999,false,false
+HD1428-1431,HD,1428,1431,International cooperation,HD1401-2210,false,false
+HD1470-1476,HD,1470,1476,Size of farms,HD1401-2210,false,false
+HD1478,HD,1478,1478,Sharecropping,HD1401-2210,false,false
+HD1483-1486,HD,1483,1486,Agricultural associations. societies. etc.,HD1401-2210,false,false
+HD1491-1491.5,HD,1491,1491.5,Cooperative agriculture,HD1401-2210,false,false
+HD1492-1492.5,HD,1492,1492.5,Collective farms,HD1401-2210,false,false
+HD1493-1493.5,HD,1493,1493.5,Government owned and operated farms. State farms. Sovkhozes,HD1401-2210,false,false
+HD1501-1542,HD,1501,1542,Agricultural classes Including farm tenancy. agricultural laborers,HD1401-2210,false,false
+HD1549,HD,1549,1549,Gleaning,HD1401-2210,false,false
+HD1580,HD,1580,1580,Reclamation of agricultural land. Melioration,HD1401-2210,false,false
+HD1635-1702,HD,1635,1702,Utilization and culture of special classes of lands Including pasture lands. water resources development,HD1401-2210,false,false
+HD1711-1741,HD,1711,1741,Irrigation,HD1401-2210,false,false
+HD2321-4730.9,HD,2321,4730.9,Industry,HD28-9999,false,false
+HD2329,HD,2329,2329,Industrialization,HD2321-4730.9,false,false
+HD2330,HD,2330,2330,Rural industries,HD2321-4730.9,false,false
+HD2331-2336,HD,2331,2336,Home labor. Home-based businesses,HD2321-4730.9,false,false
+HD2337-2339,HD,2337,2339,Sweatshops,HD2321-4730.9,false,false
+HD2340.8-2346.5,HD,2340.8,2346.5,Small and medium-sized businesses. artisans. handicrafts. trades,HD2321-4730.9,false,false
+HD2350.8-2356,HD,2350.8,2356,Large industry. Factory system. Big business,HD28-9999,false,false
+HD2365-2385,HD,2365,2385,Contracting. Letting of contracts,HD2350.8-2356,false,false
+HD2421-2429,HD,2421,2429,Trade associations,HD2350.8-2356,false,false
+HD2709-2930.7,HD,2709,2930.7,Corporations Including international business enterprises. diversification. industrial concentration. public utilities,HD2350.8-2356,false,false
+HD2951-3575,HD,2951,3575,Cooperation. Cooperative societies,HD2350.8-2356,false,false
+HD3611-4730.9,HD,3611,4730.9,Industrial policy. The state and industrial organization Including licensing of occupations and professions. subsidies. inspection. government ownership. municipal services,HD2350.8-2356,false,false
+HD4801-8943,HD,4801,8943,Labor. Work. Working class,HD28-9999,false,false
+HD4861-4895,HD,4861,4895,Labor systems,HD4801-8943,false,false
+HD4909-5100.9,HD,4909,5100.9,Wages,HD4801-8943,false,false
+HD5106-5267,HD,5106,5267,Hours of labor Including overtime. shift work. sick leave. vacations,HD4801-8943,false,false
+HD5306-5474,HD,5306,5474,Labor disputes. Strikes and lockouts,HD4801-8943,false,false
+HD5481-5630.7,HD,5481,5630.7,Industrial arbitration. Mediation and conciliation,HD4801-8943,false,false
+HD5650-5660,HD,5650,5660,Employee participation in management. Employee ownership. Industrial democracy. Works councils,HD4801-8943,false,false
+HD5701-6000.9,HD,5701,6000.9,Labor market. Labor supply. Labor demand Including unemployment. manpower policy. occupational training. employment agencies,HD4801-8943,false,false
+HD6050-6305,HD,6050,6305,Classes of labor Including women. children. students. middle-aged and older persons. minorities,HD4801-8943,false,false
+HD6350-6940.7,HD,6350,6940.7,Trade unions. Labor unions. Workers' associations,HD4801-8943,false,false
+HD6941-6948,HD,6941,6948,Employers' associations,HD4801-8943,false,false
+HD6951-6957,HD,6951,6957,Industrial sociology. Social conditions of labor,HD4801-8943,false,false
+HD6958.5-6976,HD,6958.5,6976,Industrial relations,HD4801-8943,false,false
+HD6977-7080,HD,6977,7080,Cost and standard of living,HD4801-8943,false,false
+HD7088-7252,HD,7088,7252,Social insurance. Social security. Pension,HD4801-8943,false,false
+HD7255-7256,HD,7255,7256,Vocational rehabilitation. Employment of people with disabilities,HD4801-8943,false,false
+HD7260-7780.8,HD,7260,7780.8,Industrial hygiene. Industrial welfare,HD4801-8943,false,false
+HD7795-8027,HD,7795,8027,Labor policy. Labor and the state,HD4801-8943,false,false
+HD8031,HD,8031,8031,Labor in politics. Political activity of the working class,HD4801-8943,false,false
+HD8038,HD,8038,8038,Professions (General). Professional employees,HD4801-8943,false,false
+HD8039,HD,8039,8039,By industry or trade,HD4801-8943,false,false
+HD8045-8943,HD,8045,8943,By region or country,HD4801-8943,false,false
+HD9000-9999,HD,9000,9999,Special industries and trades,HD28-9999,false,false
+HD9000-9495,HD,9000,9495,Agricultural industries,HD9000-9999,false,false
+HD9502-9502.5,HD,9502,9502.5,Energy industries. Energy policy. Fuel trade,HD9000-9999,false,false
+HD9506-9624,HD,9506,9624,Mineral industries. Metal trade,HD9000-9999,false,false
+HD9650-9663,HD,9650,9663,Chemical industries,HD9000-9999,false,false
+HD9665-9675,HD,9665,9675,Pharmaceutical industry,HD9000-9999,false,false
+HD9680-9714,HD,9680,9714,Mechanical industries Including electric utilities. electronic industries. and machinery,HD9000-9999,false,false
+HD9715-9717.5,HD,9715,9717.5,Construction industry,HD9000-9999,false,false
+HD9720-9975,HD,9720,9975,Manufacturing industries,HD9000-9999,false,false
+HD9999,HD,9999,9999,Miscellaneous industries and trades,HD9000-9999,false,false
 HE1-9990,HE,1,9990,Transportation and communications,H,false,false
+HE199-199.5,HE,199,199.5,Freight (General),HE1-9990,false,false
+HE199.9,HE,199.9,199.9,Passenger traffic (General),HE1-9990,false,false
+HE305-311,HE,305,311,Urban transportation,HE1-9990,false,false
+HE323-328,HE,323,328,Transportation geography. Trade routes,HE1-9990,false,false
+HE331-380,HE,331,380,Traffic engineering. Roads and highways. Streets,HE1-9990,false,false
+HE369-373,HE,369,373,Traffic surveys (General),HE331-380,false,false
+HE374-377,HE,374,377,Bridges,HE331-380,false,false
+HE379-380,HE,379,380,Tunnels. Vehicular tunnels,HE331-380,false,false
+HE380.8-971,HE,380.8,971,Water transportation,HE1-9990,false,false
+HE380.8-560,HE,380.8,560,Waterways,HE380.8-971,false,false
+HE561-971,HE,561,971,Shipping,HE380.8-971,false,false
+HE730-943,HE,730,943,Merchant marine. Ocean shipping. Coastwise shipping,HE561-971,false,false
+HE1001-5600,HE,1001,5600,Railroads. Rapid transit systems,HE1-9990,false,false
+HE5601-5725,HE,5601,5725,Automotive transportation Including trucking. bus lines. and taxicab service,HE1-9990,false,false
+HE5746-5749,HE,5746,5749,Stage lines,HE1-9990,false,false
+HE5751-5870,HE,5751,5870,Ferries,HE1-9990,false,false
+HE5880-5990,HE,5880,5990,Express service,HE1-9990,false,false
+HE6000-7500,HE,6000,7500,Postal service. Stamps. Philately,HE1-9990,false,false
+HE7511-7549,HE,7511,7549,Pneumatic service,HE1-9990,false,false
+HE7601-8700.9,HE,7601,8700.9,Telecommunication industry. Telegraph,HE1-9990,false,false
+HE8660-8688,HE,8660,8688,Wireless telegraph. Radiotelegraphy,HE7601-8700.9,false,false
+HE8689-8700.95,HE,8689,8700.95,Radio and television broadcasting,HE7601-8700.9,false,false
+HE8701-9680.7,HE,8701,9680.7,Telephone industry,HE1-9990,false,false
+HE9713-9715,HE,9713,9715,Cellular telephone services industry. Wireless telephone industry,HE1-9990,false,false
+HE9719-9721,HE,9719,9721,Artificial satellite telecommunications,HE1-9990,false,false
+HE9723-9737,HE,9723,9737,Signaling,HE1-9990,false,false
+HE9751-9756,HE,9751,9756,Messenger service,HE1-9990,false,false
+HE9761-9900,HE,9761,9900,Air transportation. Airlines,HE1-9990,false,false
 HF1-6182,HF,1,6182,Commerce,H,false,false
+HF294-343,HF,294,343,Boards of trade. Chambers of commerce. Merchants' associations,HF1-6182,false,false
+HF1014,HF,1014,1014,Balance of trade,HF1-6182,false,false
+HF1021-1027,HF,1021,1027,Commercial geography. Economic geography,HF1-6182,false,false
+HF1040-1054,HF,1040,1054,Commodities. Commercial products,HF1-6182,false,false
+HF1701-2701,HF,1701,2701,Tariff. Free trade. Protectionism,HF1-6182,false,false
+HF3000-4055,HF,3000,4055,By region or country,HF1-6182,false,false
+HF5001-6182,HF,5001,6182,Business,HF1-6182,false,false
+HF5381-5386,HF,5381,5386,Vocational guidance. Career development,HF5001-6182,false,false
+HF5387-5387.5,HF,5387,5387.5,Business ethics,HF5001-6182,false,false
+HF5410-5417.5,HF,5410,5417.5,Marketing. Distribution of products,HF5001-6182,false,false
+HF5419-5422,HF,5419,5422,Wholesale trade,HF5001-6182,false,false
+HF5428-5429.6,HF,5428,5429.6,Retail trade,HF5001-6182,false,false
+HF5429.7-5430.6,HF,5429.7,5430.6,Shopping centers. Shopping malls,HF5001-6182,false,false
+HF5437-5444,HF,5437,5444,Purchasing. Selling. Sales personnel. Sales executives,HF5001-6182,false,false
+HF5446-5459,HF,5446,5459,Canvassing. Peddling,HF5001-6182,false,false
+HF5460-5469.5,HF,5460,5469.5,Department stores. Mail order business. Supermarkets. Convenience stores,HF5001-6182,false,false
+HF5469.7-5481,HF,5469.7,5481,Markets. Fairs,HF5001-6182,false,false
+HF5482-5482.4,HF,5482,5482.4,Secondhand trade,HF5001-6182,false,false
+HF5482.6-5482.65,HF,5482.6,5482.65,Black market,HF5001-6182,false,false
+HF5484-5495,HF,5484,5495,Warehouses. Storage,HF5001-6182,false,false
+HF5520-5541,HF,5520,5541,Office equipment and supplies,HF5001-6182,false,false
+HF5546-5548.6,HF,5546,5548.6,Office management,HF5001-6182,false,false
+HF5548.7-5548.85,HF,5548.7,5548.85,Industrial psychology,HF5001-6182,false,false
+HF5549-5549.5,HF,5549,5549.5,Personnel management. Employment management,HF5001-6182,false,false
+HF5601-5689,HF,5601,5689,Accounting. Bookkeeping,HF5001-6182,false,false
+HF5691-5716,HF,5691,5716,Business mathematics. Commercial arithmetic Including tables. etc.,HF5001-6182,false,false
+HF5717-5734.7,HF,5717,5734.7,Business communication Including business report writing. business correspondence,HF5001-6182,false,false
+HF5735-5746,HF,5735,5746,Business records management,HF5001-6182,false,false
+HF5761-5780,HF,5761,5780,Shipment of goods. Delivery of goods,HF5001-6182,false,false
+HF5801-6182,HF,5801,6182,Advertising,HF5001-6182,false,false
 HG1-9999,HG,1,9999,Finance,H,false,false
+HG178,HG,178,178,Liquidity,HG1-9999,false,false
+HG179,HG,179,179,Personal finance,HG1-9999,false,false
+HG201-1496,HG,201,1496,Money,HG1-9999,false,false
+HG258-312,HG,258,312,Precious metals. Bullion,HG201-1496,false,false
+HG315,HG,315,315,Small coins,HG201-1496,false,false
+HG321-329,HG,321,329,Mints. Assaying,HG201-1496,false,false
+HG335-339,HG,335,339,Counterfeiting,HG201-1496,false,false
+HG348-353.5,HG,348,353.5,Paper money,HG201-1496,false,false
+HG361-363,HG,361,363,Legal tender,HG201-1496,false,false
+HG381-395,HG,381,395,International coinage,HG201-1496,false,false
+HG401-421,HG,401,421,Bimetallism,HG201-1496,false,false
+HG451-1496,HG,451,1496,By region or country,HG201-1496,false,false
+HG1501-3550,HG,1501,3550,Banking,HG1-9999,false,false
+HG1621-1638,HG,1621,1638,Interest rates. Interest tables,HG1501-3550,false,false
+HG1641-1643,HG,1641,1643,Bank loans. Bank credit. Commercial loans,HG1501-3550,false,false
+HG1651-1654,HG,1651,1654,Discount,HG1501-3550,false,false
+HG1655,HG,1655,1655,Acceptances,HG1501-3550,false,false
+HG1656,HG,1656,1656,Bank reserves. Bank liquidity. Loan loss reserves,HG1501-3550,false,false
+HG1660,HG,1660,1660,Bank accounts. Bank deposits. Deposit banking,HG1501-3550,false,false
+HG1662,HG,1662,1662,Insurance of deposits. Deposit insurance,HG1501-3550,false,false
+HG1685-1704,HG,1685,1704,Drafts. Checks,HG1501-3550,false,false
+HG1706-1708,HG,1706,1708,Accounting. Bookkeeping,HG1501-3550,false,false
+HG1709,HG,1709,1709,Data processing,HG1501-3550,false,false
+HG1710-1710.5,HG,1710,1710.5,Electronic funds transfers,HG1501-3550,false,false
+HG1722,HG,1722,1722,Bank mergers,HG1501-3550,false,false
+HG1723,HG,1723,1723,Bank stocks. Banking as an investment,HG1501-3550,false,false
+HG1725-1778,HG,1725,1778,Banks and the state. State supervision of banks,HG1501-3550,false,false
+HG1811-2351,HG,1811,2351,Special classes of banks and financial institutions,HG1501-3550,false,false
+HG2397-3550,HG,2397,3550,By region or country,HG1501-3550,false,false
+HG3691-3769,HG,3691,3769,Credit. Debt. Loans Including credit institutions. credit instruments. consumer credit. bankruptcy,HG1-9999,false,false
+HG3810-4000,HG,3810,4000,Foreign exchange. International finance. International monetary system,HG1-9999,false,false
+HG4001-4285,HG,4001,4285,Finance management. Business finance. Corporation finance,HG1-9999,false,false
+HG4301-4480.9,HG,4301,4480.9,Trust services. Trust companies,HG1-9999,false,false
+HG4501-6051,HG,4501,6051,Investment. capital formation. speculation,HG1-9999,false,false
+HG4530,HG,4530,4530,Investment companies. Investment trusts. Mutual funds,HG4501-6051,false,false
+HG4538,HG,4538,4538,Foreign investments,HG4501-6051,false,false
+HG4551-4598,HG,4551,4598,Stock exchanges,HG4501-6051,false,false
+HG4621,HG,4621,4621,Stockbrokers. Security dealers. Investment,HG4501-6051,false,false
+HG4701-4751,HG,4701,4751,Government securities. Industrial securities. Venture capital,HG4501-6051,false,false
+HG4900-5993,HG,4900,5993,By region or country,HG4501-6051,false,false
+HG6001-6051,HG,6001,6051,Speculation,HG4501-6051,false,false
+HG6105-6270.9,HG,6105,6270.9,Lotteries,HG1-9999,false,false
+HG8011-9999,HG,8011,9999,Insurance,HG1-9999,false,false
+HG8053.5-8054.45,HG,8053.5,8054.45,Insurance for professions. Malpractice insurance. Professional liability insurance,HG8011-9999,false,false
+HG8059,HG,8059,8059,Business insurance,HG8011-9999,false,false
+HG8075-8107,HG,8075,8107,Insurance business. Insurance management,HG8011-9999,false,false
+HG8111-8123,HG,8111,8123,Government policy. State supervision,HG8011-9999,false,false
+HG8205-8220,HG,8205,8220,Government insurance,HG8011-9999,false,false
+HG8501-8745,HG,8501,8745,By region or country,HG8011-9999,false,false
+HG8751-9295,HG,8751,9295,Life insurance,HG8011-9999,false,false
+HG8779-8793,HG,8779,8793,Actuarial science. Statistical theory and methodology applied to insurance,HG8751-9295,false,false
+HG8799-8830,HG,8799,8830,By class insured. by risk. by plan,HG8751-9295,false,false
+HG8835-8899,HG,8835,8899,Life insurance business. Management,HG8751-9295,false,false
+HG8901-8914,HG,8901,8914,Government policy. State supervision,HG8751-9295,false,false
+HG8941-9200.5,HG,8941,9200.5,By region or country,HG8751-9295,false,false
+HG9201-9245,HG,9201,9245,Mutual life insurance. Assessment life insurance. Fraternal life insurance,HG8751-9295,false,false
+HG9251-9262,HG,9251,9262,Industrial life insurance,HG8751-9295,false,false
+HG9271,HG,9271,9271,Child insurance. Life insurance for children,HG8751-9295,false,false
+HG9291-9295,HG,9291,9295,Maternity insurance,HG8011-9999,false,false
+HG9301-9343,HG,9301,9343,Accident insurance,HG8011-9999,false,false
+HG9371-9399,HG,9371,9399,Health insurance,HG8011-9999,false,false
+HG9651-9899,HG,9651,9899,Fire insurance,HG8011-9999,false,false
+HG9956-9969,HG,9956,9969,Casualty insurance,HG8011-9999,false,false
+HG9969.5-9999,HG,9969.5,9999,Other insurance Including automobile. burglary. credit. disaster. title insurance,HG8011-9999,false,false
 HJ9-9940,HJ,9,9940,Public finance,H,false,false
+HJ9-99.8,HJ,9,99.8,Periodicals. Serials. By region or country,HJ9-9940,false,false
+HJ210-240,HJ,210,240,History,HJ9-9940,false,false
+HJ241-1620,HJ,241,1620,By region or country,HJ9-9940,false,false
+HJ2005-2216,HJ,2005,2216,Income and expenditure. Budget,HJ9-9940,false,false
+HJ2240-5908,HJ,2240,5908,Revenue. Taxation. Internal revenue,HJ9-9940,false,false
+HJ2321-2323,HJ,2321,2323,Tax incidence. Tax shifting. Tax equity,HJ2240-5908,false,false
+HJ2326-2327,HJ,2326,2327,Progressive taxation,HJ2240-5908,false,false
+HJ2336-2337,HJ,2336,2337,Tax exemption,HJ2240-5908,false,false
+HJ2338,HJ,2338,2338,Taxation of government property,HJ2240-5908,false,false
+HJ2351,HJ,2351,2351,Inflation and taxation,HJ2240-5908,false,false
+HJ2351.4,HJ,2351.4,2351.4,Tax revenue estimating,HJ2240-5908,false,false
+HJ2361-3192.7,HJ,2361,3192.7,By region or country,HJ2240-5908,false,false
+HJ3801-3844,HJ,3801,3844,Revenue from sources other than taxation,HJ2240-5908,false,false
+HJ3863-3925,HJ,3863,3925,Direct taxation,HJ2240-5908,false,false
+HJ4113-4601,HJ,4113,4601,Property tax,HJ2240-5908,false,false
+HJ4629-4830,HJ,4629,4830,Income tax,HJ2240-5908,false,false
+HJ4919-4936,HJ,4919,4936,Capitation. Poll tax,HJ2240-5908,false,false
+HJ5309-5510,HJ,5309,5510,Administrative fees. User charges. License fees,HJ2240-5908,false,false
+HJ6603-7390,HJ,6603,7390,Customs administration,HJ9-9940,false,false
+HJ7461-7980,HJ,7461,7980,Expenditures. Government spending,HJ9-9940,false,false
+HJ8001-8899,HJ,8001,8899,Public debts,HJ9-9940,false,false
+HJ8052,HJ,8052,8052,Sinking funds. Amortization,HJ8001-8899,false,false
+HJ8101-8899,HJ,8101,8899,By region or country,HJ8001-8899,false,false
+HJ9103-9695,HJ,9103,9695,Local finance. Municipal finance Including the revenue. budget. expenditure. etc. of counties. boroughs. communes. municipalities. etc.,HJ9-9940,false,false
+HJ9701-9940,HJ,9701,9940,Public accounting. Auditing,HJ9-9940,false,false
 HM(1)-1281,HM,1,1281,Sociology,H,true,false
+(HM1-299),HM,1,299,These are obsolete numbers no longer used by the Library of Congress,HM(1)-1281,true,true
+HM435-477,HM,435,477,History of sociology. History of sociological theory,HM(1)-1281,false,false
+HM461-473,HM,461,473,Schools of sociology. Schools of social thought,HM435-477,false,false
+HM481-554,HM,481,554,Theory. Method. Relations to other subjects,HM(1)-1281,false,false
+HM621-656,HM,621,656,Culture,HM(1)-1281,false,false
+HM661-696,HM,661,696,Social control,HM(1)-1281,false,false
+HM701,HM,701,701,Social systems,HM(1)-1281,false,false
+HM706,HM,706,706,Social structure,HM(1)-1281,false,false
+HM711-806,HM,711,806,Groups and organizations,HM(1)-1281,false,false
+HM756-781,HM,756,781,Community,HM711-806,false,false
+HM786-806,HM,786,806,Organizational sociology. Organization theory,HM711-806,false,false
+HM811-821,HM,811,821,Deviant behavior. Social deviance,HM(1)-1281,false,false
+HM826,HM,826,826,Social institutions,HM(1)-1281,false,false
+HM831-901,HM,831,901,Social change,HM(1)-1281,false,false
+HM1001-1281,HM,1001,1281,Social psychology,HM(1)-1281,false,false
+HM1041-1101,HM,1041,1101,Social perception. Social cognition Including perception of the self and others. prejudices. stereotype,HM1001-1281,false,false
+HM1106-1171,HM,1106,1171,Interpersonal relations. Social behavior,HM1001-1281,false,false
+HM1176-1281,HM,1176,1281,Social influence. Social pressure,HM1001-1281,false,false
 HN1-995,HN,1,995,Social history and conditions. Social problems. Social reform,H,false,false
+HN30-39,HN,30,39,The church and social problems,HN1-995,false,false
+HN41-46,HN,41,46,Community centers. Social centers,HN1-995,false,false
+HN50-995,HN,50,995,By region or country,HN1-995,false,false
 HQ1-2044,HQ,1,2044,The family. Marriage. Women,H,false,false
+HQ12-449,HQ,12,449,Sexual life,HQ1-2044,false,false
+HQ19-30.7,HQ,19,30.7,Sexual behavior and attitudes. Sexuality,HQ12-449,false,false
+HQ31-64,HQ,31,64,Sex instruction and sexual ethics,HQ12-449,false,false
+HQ71-72,HQ,71,72,Sexual deviations,HQ12-449,false,false
+HQ74-74.2,HQ,74,74.2,Bisexuality,HQ12-449,false,false
+HQ75-76.8,HQ,75,76.8,Homosexuality. Lesbianism,HQ12-449,false,false
+HQ77-77.2,HQ,77,77.2,Transvestism,HQ12-449,false,false
+HQ77.7-77.95,HQ,77.7,77.95,Transexualism,HQ12-449,false,false
+HQ79,HQ,79,79,Sadism. Masochism. Fetishism. etc.,HQ12-449,false,false
+HQ101-440.7,HQ,101,440.7,Prostitution,HQ12-449,false,false
+HQ447,HQ,447,447,Masturbation,HQ12-449,false,false
+HQ449,HQ,449,449,Emasculation. Eunuchs. etc.,HQ12-449,false,false
+HQ450-472,HQ,450,472,Erotica,HQ1-2044,false,false
+HQ503-1064,HQ,503,1064,The family. Marriage. Home,HQ1-2044,false,false
+HQ750-755.5,HQ,750,755.5,Eugenics,HQ503-1064,false,false
+HQ755.7-759.92,HQ,755.7,759.92,Parents. Parenthood Including parent and child. husbands. fathers. wives. mothers,HQ503-1064,false,false
+HQ760-767.7,HQ,760,767.7,Family size,HQ503-1064,false,false
+HQ767.8-792.2,HQ,767.8,792.2,Children. Child development Including child rearing. child life. play. socialization. children's rights,HQ503-1064,false,false
+HQ793-799.2,HQ,793,799.2,Youth. Adolescents. Teenagers,HQ503-1064,false,false
+HQ799.5-799.9,HQ,799.5,799.9,Young men and women,HQ503-1064,false,false
+HQ799.95-799.97,HQ,799.95,799.97,Adulthood,HQ503-1064,false,false
+HQ800-800.4,HQ,800,800.4,Single people,HQ503-1064,false,false
+HQ801-801.83,HQ,801,801.83,Man-woman relationships. Courtship. Dating,HQ503-1064,false,false
+HQ802,HQ,802,802,Matrimonial bureaus. Marriage brokerage,HQ503-1064,false,false
+HQ802.5,HQ,802.5,802.5,Matrimonial advertisements,HQ503-1064,false,false
+HQ803,HQ,803,803,Temporary marriage. Trial marriage. Companionate marriage,HQ503-1064,false,false
+HQ804,HQ,804,804,Breach of promise,HQ503-1064,false,false
+HQ805,HQ,805,805,Desertion,HQ503-1064,false,false
+HQ806,HQ,806,806,Adultery,HQ503-1064,false,false
+HQ811-960.7,HQ,811,960.7,Divorce,HQ503-1064,false,false
+HQ961-967,HQ,961,967,Free love,HQ503-1064,false,false
+HQ981-996,HQ,981,996,Polygamy,HQ503-1064,false,false
+HQ997,HQ,997,997,Polyandry,HQ503-1064,false,false
+HQ998-999,HQ,998,999,Illegitimacy. Unmarried mothers,HQ503-1064,false,false
+HQ1001-1006,HQ,1001,1006,The state and marriage,HQ503-1064,false,false
+HQ1051-1057,HQ,1051,1057,The church and marriage,HQ503-1064,false,false
+HQ1058-1058.5,HQ,1058,1058.5,Widows and widowers. Widowhood,HQ503-1064,false,false
+HQ1060-1064,HQ,1060,1064,Aged. Gerontology (Social aspects). Retirement,HQ503-1064,false,false
+HQ1073-1073.5,HQ,1073,1073.5,Thanatology. Death. Dying,HQ1-2044,false,false
+HQ1075-1075.5,HQ,1075,1075.5,Sex role,HQ1-2044,false,false
+HQ1088-1090.7,HQ,1088,1090.7,Men,HQ1-2044,false,false
+HQ1101-2030.7,HQ,1101,2030.7,Women. Feminism,HQ1-2044,false,false
+HQ1871-2030.7,HQ,1871,2030.7,Women's clubs,HQ1101-2030.7,false,false
+HQ2035-2039,HQ,2035,2039,Life skills. Coping skills. Everyday living skills,HQ1-2044,false,false
+HQ2042-2044,HQ,2042,2044,Life style,HQ1-2044,false,false
 HS1-3371,HS,1,3371,Societies: secret and benevolent,H,false,false
+HS101-330.7,HS,101,330.7,Secret societies,HS1-3371,false,false
+HS351-929,HS,351,929,Freemasons,HS1-3371,false,false
+HS951-1179,HS,951,1179,Odd Fellows,HS1-3371,false,false
+HS1201-1350,HS,1201,1350,Knights of Pythias,HS1-3371,false,false
+HS1355,HS,1355,1355,Other societies,HS1-3371,false,false
+HS1501-2460.7,HS,1501,2460.7,Other societies. By classes,HS1-3371,false,false
+HS1501-1510,HS,1501,1510,"Benevolent and ""friendly"" societies and mutual assessment fraternities",HS1501-2460.7,false,false
+HS1525-1560,HS,1525,1560,Religious societies,HS1501-2460.7,false,false
+HS1601-2265,HS,1601,2265,Race societies,HS1501-2460.7,false,false
+HS2275,HS,2275,2275,Occupation societies,HS1501-2460.7,false,false
+HS2301-2460.7,HS,2301,2460.7,"Political and ""patriotic"" societies",HS1501-2460.7,false,false
+HS2501-3371,HS,2501,3371,Clubs. Clubs and societies for special classes Including boys' societies. Boy scouts. girls' societies,HS1-3371,false,false
 HT51-1595,HT,51,1595,Communities. Classes. Races,H,false,false
+HT51-65,HT,51,65,Human settlements. Communities,HT51-1595,false,false
+HT101-395,HT,101,395,Urban groups. The city. Urban sociology,HT51-1595,false,false
+HT161-165,HT,161,165,"Garden cities. ""The city beautiful""",HT101-395,false,false
+HT165.5-169.9,HT,165.5,169.9,City planning,HT101-395,false,false
+HT170-178,HT,170,178,Urban renewal. Urban redevelopment,HT101-395,false,false
+HT201-221,HT,201,221,City population Including children in cities. immigration,HT101-395,false,false
+HT231,HT,231,231,Effect of city life,HT101-395,false,false
+HT251-265,HT,251,265,Mental and moral life,HT101-395,false,false
+HT281,HT,281,281,Recreation. Amusements,HT101-395,false,false
+HT321-325,HT,321,325,The city as an economic factor. City promotion,HT101-395,false,false
+HT330-334,HT,330,334,Metropolitan areas,HT101-395,false,false
+HT351-352,HT,351,352,Suburban cities and towns,HT101-395,false,false
+HT361-384,HT,361,384,Urbanization. City and country,HT101-395,false,false
+HT388,HT,388,388,Regional economics. Space in economics,HT101-395,false,false
+HT390-395,HT,390,395,Regional planning,HT101-395,false,false
+HT401-485,HT,401,485,Rural groups. Rural sociology,HT51-1595,false,false
+HT601-1445,HT,601,1445,Classes,HT51-1595,false,false
+HT621-635,HT,621,635,Origin of social classes,HT601-1445,false,false
+HT641-657,HT,641,657,Classes arising from birth Including royalty. nobility. commons,HT601-1445,false,false
+HT675-690,HT,675,690,Classes arising from occupation,HT601-1445,false,false
+HT713-725,HT,713,725,Caste system,HT601-1445,false,false
+HT731,HT,731,731,Freedmen,HT601-1445,false,false
+HT751-815,HT,751,815,Serfdom,HT601-1445,false,false
+HT851-1445,HT,851,1445,Slavery,HT601-1445,false,false
+HT1501-1595,HT,1501,1595,Races Including race as a social group and race relations in general,HT51-1595,false,false
 HV1-9960,HV,1,9960,Social pathology. Social and public welfare. Criminology,H,false,false
+HV40-69,HV,40,69,Social service. Social work. Charity organization and practice Including social case work. private and public relief. institutional care. rural social work. work relief,HV1-9960,false,false
+HV85-525,HV,85,525,By region or country,HV1-9960,false,false
+HV530,HV,530,530,The church and charity,HV1-9960,false,false
+HV541,HV,541,541,Women and charity,HV1-9960,false,false
+HV544,HV,544,544,Charity fairs. bazaars. etc.,HV1-9960,false,false
+HV544.5,HV,544.5,544.5,International social work,HV1-9960,false,false
+HV547,HV,547,547,Self-help groups,HV1-9960,false,false
+HV551.2-639,HV,551.2,639,Emergency management,HV1-9960,false,false
+HV553-639,HV,553,639,Relief in case of disasters,HV551.2-639,false,false
+HV560-583,HV,560,583,Red Cross. Red Crescent,HV553-639,false,false
+HV599-639,HV,599,639,Special types of disasters,HV553-639,false,false
+HV640-645,HV,640,645,Refugee problems,HV1-9960,false,false
+HV650-670,HV,650,670,Life saving,HV1-9960,false,false
+HV675-677,HV,675,677,Accidents. Prevention of accidents,HV1-9960,false,false
+HV680-696,HV,680,696,Free professional services Including medical charities,HV1-9960,false,false
+HV697-4959,HV,697,4959,Protection. assistance and relief,HV1-9960,false,false
+HV697-3024,HV,697,3024,Special classes,HV697-4959,false,false
+HV697-700.7,HV,697,700.7,Families. Mothers. Widow's pensions,HV697-3024,false,false
+HV701-1420.5,HV,701,1420.5,Children,HV697-3024,false,false
+HV835-847,HV,835,847,Foundlings,HV701-1420.5,false,false
+HV873-887,HV,873,887,Destitute. neglected. and abandoned children. Street children,HV701-1420.5,false,false
+HV888-907,HV,888,907,Children with disabilities,HV701-1420.5,false,false
+HV931-941,HV,931,941,Fresh-air funds,HV701-1420.5,false,false
+HV959-1420.5,HV,959,1420.5,Orphanages. Orphans,HV701-1420.5,false,false
+HV1421-1441,HV,1421,1441,Young adults. Youth. Teenagers,HV697-3024,false,false
+HV1442-1448,HV,1442,1448,Women,HV697-3024,false,false
+HV1449,HV,1449,1449,Gay men. Lesbians,HV697-3024,false,false
+HV1450-1494,HV,1450,1494,Aged,HV697-3024,false,false
+HV1551-3024,HV,1551,3024,People with disabilities Including blind. deaf. people with physical and mental disabilities,HV697-3024,false,false
+HV3025-3174,HV,3025,3174,Special classes. By occupation,HV697-4959,false,false
+HV3025-3163,HV,3025,3163,Mariners,HV3025-3174,false,false
+HV3165-3173,HV,3165,3173,Shop women. clerks. etc.,HV3025-3174,false,false
+HV3174,HV,3174,3174,Other. By occupation,HV3025-3174,false,false
+HV3176-3199,HV,3176,3199,Special classes. By race or ethnic group,HV697-4959,false,false
+HV4005-4013,HV,4005,4013,Immigrants,HV697-4959,false,false
+HV4023-4470.7,HV,4023,4470.7,Poor in cities. Slums,HV697-4959,false,false
+HV4480-4630,HV,4480,4630,Mendicancy. Vagabondism. Tramps. Homelessness,HV697-4959,false,false
+HV4701-4890.9,HV,4701,4890.9,Protection of animals. Animal rights. Animal,HV697-4959,false,false
+HV4905-4959,HV,4905,4959,Animal experimentation. Anti-vivisection,HV697-4959,false,false
+HV4961-4995,HV,4961,4995,Degeneration,HV1-9960,false,false
+HV5001-5720.5,HV,5001,5720.5,Alcoholism. Intemperance. Temperance reform,HV1-9960,false,false
+HV5725-5770,HV,5725,5770,Tobacco habit,HV1-9960,false,false
+HV5800-5840,HV,5800,5840,Drug habits. Drug abuse,HV1-9960,false,false
+HV6001-7220.5,HV,6001,7220.5,Criminology,HV1-9960,false,false
+HV6035-6197,HV,6035,6197,Criminal anthropology Including criminal types. criminal psychology. prison psychology. causes of crime,HV6001-7220.5,false,false
+HV6201-6249,HV,6201,6249,Criminal classes,HV6001-7220.5,false,false
+HV6250-6250.4,HV,6250,6250.4,Victims of crimes. Victimology,HV6001-7220.5,false,false
+HV6251-6773.55,HV,6251,6773.55,Crimes and offenses,HV6001-7220.5,false,false
+HV6774-7220.5,HV,6774,7220.5,Crimes and criminal classes,HV6001-7220.5,false,false
+HV7231-9960,HV,7231,9960,Criminal justice administration,HV1-9960,false,false
+HV7428,HV,7428,7428,Social work with delinquents and criminals,HV7231-9960,false,false
+HV7431,HV,7431,7431,Prevention of crime. methods. etc.,HV7231-9960,false,false
+HV7435-7439,HV,7435,7439,Gun control,HV7231-9960,false,false
+HV7551-8280.7,HV,7551,8280.7,Police. Detectives. Constabulary,HV7231-9960,false,false
+HV7935-8025,HV,7935,8025,Administration and organization,HV7551-8280.7,false,false
+HV8031-8080,HV,8031,8080,Police duty. Methods of protection,HV7551-8280.7,false,false
+HV8035-8069,HV,8035,8069,Special classes of crimes. offenses and criminals,HV8031-8080,false,false
+HV8073-8079.35,HV,8073,8079.35,Investigation of crimes. Examination and identification of prisoners,HV8031-8080,false,false
+HV8079.2-8079.35,HV,8079.2,8079.35,Police social work,HV8031-8080,false,false
+HV8079.5-8079.55,HV,8079.5,8079.55,Traffic control. Traffic accident investigation,HV8031-8080,false,false
+HV8081-8099,HV,8081,8099,Private detectives. Detective bureaus,HV7551-8280.7,false,false
+HV8130-8280.7,HV,8130,8280.7,By region or country,HV7551-8280.7,false,false
+HV8290-8291,HV,8290,8291,Private security services,HV7231-9960,false,false
+HV8301-9920.7,HV,8301,9920.7,Penology. Prisons. Corrections,HV7231-9960,false,false
+HV9051-9230.7,HV,9051,9230.7,The juvenile offender. Juvenile delinquency. Reform schools. etc.,HV8301-9920.7,false,false
+HV9261-9430.7,HV,9261,9430.7,Reformation and reclamation of adult prisoners,HV8301-9920.7,false,false
+HV9441-9920.7,HV,9441,9920.7,By region or country,HV8301-9920.7,false,false
+HV9950-9960,HV,9950,9960,By region or country,HV7231-9960,false,false
 HX1-970.9,HX,1,970.9,Socialism. Communism. Anarchism,H,false,false
+HX1-970.7,HX,1,970.7,Socialism. Communism. Anarchism,HX1-970.9,false,false
+HX519-550,HX,519,550,Communism/socialism in relation to special topics,HX1-970.7,false,false
+HX626-696,HX,626,696,Communism: Utopian socialism. collective settlements,HX1-970.7,false,false
+HX806-811,HX,806,811,Utopias. The ideal state,HX1-970.7,false,false
+HX821-970.9,HX,821,970.9,Anarchism,HX1-970.7,false,false
 J,J,,,Political science,,false,false
 J(1)-981,J,1,981,General legislative and executive papers,J,true,false
+J(1)-(9),J,1,9,Gazettes The Library of Congress now classes this material in K,J(1)-981,true,true
+J80-87,J,80,87,United States,J(1)-981,false,false
+J80-82,J,80,82,Presidents' messages and other executive papers,J80-87,false,false
+J100-981,J,100,981,Other regions and countries,J(1)-981,false,false
 JA1-92,JA,1,92,Political science (General),J,false,false
+JA1-26,JA,1,26,Periodicals,JA1-92,false,false
+JA27-34,JA,27,34,Societies,JA1-92,false,false
+JA35.5,JA,35.5,35.5,Congresses,JA1-92,false,false
+JA60-64,JA,60,64,Dictionaries and encyclopedias,JA1-92,false,false
+JA71-80,JA,71,80,Theory. Relations to other subjects,JA1-92,false,false
+JA81-84,JA,81,84,History,JA1-92,false,false
+JA86-88,JA,86,88,Study and teaching. Research,JA1-92,false,false
+JA92,JA,92,92,Collective biography of political scientists,JA1-92,false,false
 JC11-605,JC,11,605,Political theory. The state. Theories of the state,J,false,false
+JC47,JC,47,47,Oriental state,JC11-605,false,false
+JC49,JC,49,49,Islamic state,JC11-605,false,false
+JC51-93,JC,51,93,Ancient state,JC11-605,false,false
+JC109-121,JC,109,121,Medieval state,JC11-605,false,false
+JC131-273,JC,131,273,Modern state,JC11-605,false,false
+JC177-178,JC,177,178,Thomas Paine,JC131-273,false,false
+JC311-314,JC,311,314,Nationalism. Nation state,JC11-605,false,false
+JC319-323,JC,319,323,Political geography,JC11-605,false,false
+JC327,JC,327,327,Sovereignty,JC11-605,false,false
+JC328.2,JC,328.2,328.2,Consensus. Consent of the governed,JC11-605,false,false
+JC328.6-.65,JC,328.6,328.65,Violence. Political violence,JC11-605,false,false
+JC329,JC,329,329,Patriotism,JC11-605,false,false
+JC345-347,JC,345,347,Symbolism,JC11-605,false,false
+JC348-497,JC,348,497,Forms of the state,JC11-605,false,false
+JC571-605,JC,571,605,Purpose. functions. and relations of the state,JC11-605,false,false
 JF20-2112,JF,20,2112,Political institutions and public administration,J,false,false
+JF20-1177,JF,20,1177,General. Comparative government,JF20-2112,false,false
+JF51-56,JF,51,56,General works. History,JF20-1177,false,false
+JF225-619,JF,225,619,Organs and functions of government,JF20-1177,false,false
+JF251-289,JF,251,289,Executive. Heads of state,JF225-619,false,false
+JF331-341,JF,331,341,Parliamentary government,JF225-619,false,false
+JF491-619,JF,491,619,Legislation. Legislative process. Law-making,JF225-619,false,false
+JF799-1177,JF,799,1177,Political rights. Political participation,JF20-1177,false,false
+JF1338-2112,JF,1338,2112,Public administration,JF20-2112,false,false
+JF1501-1521,JF,1501,1521,Civil service,JF1338-2112,false,false
+JF2011-2112,JF,2011,2112,Political parties,JF1338-2112,false,false
 JJ1000-1019,JJ,1000,1019,Political institutions and public administration (North America),J,false,false
 JK1-9993,JK,1,9993,Political institutions and public administration (United States),J,false,false
+JK1-9593,JK,1,9593,United States,JK1-9993,false,false
+JK404-1685,JK,404,1685,Government. Public administration,JK1-9593,false,false
+JK501-868,JK,501,868,Executive branch,JK404-1685,false,false
+JK631-868,JK,631,868,Civil Service. Departments and agencies,JK501-868,false,false
+JK1012-1432,JK,1012,1432,Congress. Legislative branch,JK404-1685,false,false
+JK1154-1276,JK,1154,1276,Senate,JK1012-1432,false,false
+JK1308-1432,JK,1308,1432,House of Representatives,JK1012-1432,false,false
+JK1606-1683,JK,1606,1683,Capital. Public buildings. Government property. Government purchasing,JK404-1685,false,false
+JK1717-2217,JK,1717,2217,Political rights. Practical politics,JK1-9593,false,false
+JK1758-1761,JK,1758,1761,Citizenship,JK1717-2217,false,false
+JK1846-1929,JK,1846,1929,Suffrage,JK1717-2217,false,false
+JK1965-2217,JK,1965,2217,Electoral system,JK1717-2217,false,false
+JK2255-2391,JK,2255,2391,Political parties,JK1-9593,false,false
+JK2403-9593,JK,2403,9593,State government,JK1-9593,false,false
+JK9663-9993,JK,9663,9993,Confederate States of America,JK1-9993,false,false
 JL1-3899,JL,1,3899,Political institutions and public administration (Canada and Latin America),J,false,false
+JL1-500,JL,1,500,Canada,JL1-3899,false,false
+JL599.5-839,JL,599.5,839,West Indies. Caribbean Area,JL1-3899,false,false
+JL1200-1299,JL,1200,1299,Mexico,JL1-3899,false,false
+JL1400-1679,JL,1400,1679,Central America,JL1-3899,false,false
+JL1850-3899,JL,1850,3899,South America,JL1-3899,false,false
 JN1-9689,JN,1,9689,Political institutions and public administration (Europe),J,false,false
+JN1-97,JN,1,97,General,JN1-9689,false,false
+JN101-1371,JN,101,1371,Great Britain,JN1-9689,false,false
+JN1187-1371,JN,1187,1371,Scotland,JN101-1371,false,false
+JN1395-1571.5,JN,1395,1571.5,Ireland,JN1-9689,false,false
+JN1601-2191,JN,1601,2191,Austria-Hungary. Austria. Hungary,JN1-9689,false,false
+JN2210-2229,JN,2210,2229,Czech Republic. Czechoslovakia,JN1-9689,false,false
+JN2240,JN,2240,2240,Slovakia,JN1-9689,false,false
+JN2301-3007,JN,2301,3007,France,JN1-9689,false,false
+JN3201-4944,JN,3201,4944,Germany,JN1-9689,false,false
+JN5001-5191,JN,5001,5191,Greece,JN1-9689,false,false
+JN5201-5690,JN,5201,5690,Italy,JN1-9689,false,false
+JN5701-5999,JN,5701,5999,Netherlands,JN1-9689,false,false
+JN6101-6371,JN,6101,6371,Belgium,JN1-9689,false,false
+JN6500-6598,JN,6500,6598,Soviet Union. Russia. Former Soviet Republics,JN1-9689,false,false
+JN6615,JN,6615,6615,Estonia,JN1-9689,false,false
+JN6630-6639,JN,6630,6639,Ukraine,JN1-9689,false,false
+JN6640-6649,JN,6640,6649,Belarus,JN1-9689,false,false
+JN6680-6689,JN,6680,6689,Moldova,JN1-9689,false,false
+JN6690-6699,JN,6690,6699,Russia (Federation),JN1-9689,false,false
+JN6730-6739,JN,6730,6739,Latvia,JN1-9689,false,false
+JN6745,JN,6745,6745,Lithuania,JN1-9689,false,false
+JN6750-6769,JN,6750,6769,Poland,JN1-9689,false,false
+JN7011-7066,JN,7011,7066,Scandinavia. Northern Europe,JN1-9689,false,false
+JN7101-7367,JN,7101,7367,Denmark,JN1-9689,false,false
+JN7370-7379,JN,7370,7379,Greenland,JN1-9689,false,false
+JN7380-7389,JN,7380,7389,Iceland,JN1-9689,false,false
+JN7390-7399,JN,7390,7399,Finland,JN1-9689,false,false
+JN7401-7695,JN,7401,7695,Norway,JN1-9689,false,false
+JN7721-7995,JN,7721,7995,Sweden,JN1-9689,false,false
+JN8101-8399,JN,8101,8399,Spain,JN1-9689,false,false
+JN8423-8661,JN,8423,8661,Portugal,JN1-9689,false,false
+JN8701-9599,JN,8701,9599,Switzerland,JN1-9689,false,false
+JN9600-9689,JN,9600,9689,Balkan States,JN1-9689,false,false
 JQ21-6651,JQ,21,6651,Political institutions and public administration (Asia. Africa. Australia. Pacific Area),J,false,false
+JQ21-1852,JQ,21,1852,Asia,JQ21-6651,false,false
+JQ200-620,JQ,200,620,India,JQ21-1852,false,false
+JQ1070-1199,JQ,1070,1199,Central Asia Including former republics of the Soviet Union,JQ21-1852,false,false
+JQ1499-1749,JQ,1499,1749,East Asia Including China. Japan. Korea,JQ21-1852,false,false
+JQ1758-1852,JQ,1758,1852,Middle East Including Turkey. Iran. Israel. Arabian Peninsula,JQ21-1852,false,false
+JQ1850,JQ,1850,1850,Arab countries,JQ1758-1852,false,false
+JQ1852,JQ,1852,1852,Islamic countries,JQ1758-1852,false,false
+JQ1870-3981,JQ,1870,3981,Africa,JQ21-6651,false,false
+JQ3981.5-3986.7,JQ,3981.5,3986.7,Atlantic Ocean islands,JQ21-6651,false,false
+JQ3995-6651,JQ,3995,6651,Australia. New Zealand. Pacific Ocean islands,JQ21-6651,false,false
 JS39-8500,JS,39,8500,Local government. Municipal government,J,false,false
+JS55-68,JS,55,68,History,JS39-8500,false,false
+JS141-163,JS,141,163,Executive branch. Mayor,JS39-8500,false,false
+JS171,JS,171,171,Legislative branch,JS39-8500,false,false
+JS221-227,JS,221,227,Elections. Local elections. Municipal elections,JS39-8500,false,false
+JS241-271,JS,241,271,Local government other than municipal,JS39-8500,false,false
+JS300-1583,JS,300,1583,United States,JS39-8500,false,false
+JS1701-1800,JS,1701,1800,Canada,JS39-8500,false,false
+JS1840-2058.9,JS,1840,2058.9,West Indies. Caribbean Area,JS39-8500,false,false
+JS2101-2143,JS,2101,2143,Mexico,JS39-8500,false,false
+JS2145-2219,JS,2145,2219,Central America,JS39-8500,false,false
+JS2300-2778,JS,2300,2778,South America,JS39-8500,false,false
+JS3000-6949.89,JS,3000,6949.89,Europe,JS39-8500,false,false
+JS6950-7520,JS,6950,7520,Asia,JS39-8500,false,false
+JS7510,JS,7510,7510,Arab countries,JS6950-7520,false,false
+JS7520,JS,7520,7520,Islamic countries,JS6950-7520,false,false
+JS7525-7819.9,JS,7525,7819.9,Africa,JS39-8500,false,false
+JS7820-7827.9,JS,7820,7827.9,Atlantic Ocean islands,JS39-8500,false,false
+JS7900-7906.9,JS,7900,7906.9,Indian Ocean islands,JS39-8500,false,false
+JS8001-8490.9,JS,8001,8490.9,Australia. New Zealand. Pacific Ocean islands,JS39-8500,false,false
 JV1-9480,JV,1,9480,Colonies and colonization. Emigration and immigration. International migration,J,false,false
+JV1-5397,JV,1,5397,Colonies and colonization,JV1-9480,false,false
+JV1-9,JV,1,9,Periodicals. Serials,JV1-5397,false,false
+JV10-19,JV,10,19,Societies,JV1-5397,false,false
+JV61-152,JV,61,152,History,JV1-5397,false,false
+JV412-461,JV,412,461,Administration,JV1-5397,false,false
+JV500-5397,JV,500,5397,Colonizing nations,JV1-5397,false,false
+JV6001-9480,JV,6001,9480,Emigration and immigration. International migration,JV1-9480,false,false
+JV6001-6006,JV,6001,6006,Periodicals. Serials,JV6001-9480,false,false
+JV6021-6033,JV,6021,6033,History,JV6001-9480,false,false
+JV6091-6124,JV,6091,6124,Emigration,JV6001-9480,false,false
+JV6201-6347,JV,6201,6347,Immigration,JV6001-9480,false,false
+JV6403-7127,JV,6403,7127,United States,JV6001-9480,false,false
+JV7200-7539,JV,7200,7539,Canada. Latin America. etc.,JV6001-9480,false,false
+JV7590-8339.7,JV,7590,8339.7,Europe,JV6001-9480,false,false
+JV8490-8758,JV,8490,8758,Asia,JV6001-9480,false,false
+JV8760,JV,8760,8760,Arab countries,JV6001-9480,false,false
+JV8762,JV,8762,8762,Islamic countries,JV6001-9480,false,false
+JV8790-9024.5,JV,8790,9024.5,Africa,JV6001-9480,false,false
+JV9029-9036,JV,9029,9036,Atlantic Ocean islands,JV6001-9480,false,false
+JV9040-9047,JV,9040,9047,Indian Ocean islands,JV6001-9480,false,false
+JV9100-9269,JV,9100,9269,Australia. New Zealand,JV6001-9480,false,false
+JV9290-9470,JV,9290,9470,Pacific Ocean islands,JV6001-9480,false,false
 JX(1)-(6650),JX,1,6650,International law (see JZ and KZ),J,true,true
+JX(63)-(191),JX,63,191,Collections. Documents. Cases,JX(1)-(6650),true,true
+JX(220)-(1195),JX,220,1195,Collections. cases. etc. By country,JX(1)-(6650),true,true
+JX(1261)-(1283),JX,1261,1283,Codification of international law,JX(1)-(6650),true,true
+JX(1305)-(1598),JX,1305,1598,Foreign relations,JX(1)-(6650),true,true
+JX(1621)-(1896),JX,1621,1896,Diplomacy,JX(1)-(6650),true,true
+JX(1901)-(1995),JX,1901,1995,International arbitration. organization. etc.,JX(1)-(6650),true,true
+JX(2001)-(6650),JX,2001,6650,International law,JX(1)-(6650),true,true
 JZ5-6530,JZ,5,6530,International relations,J,false,false
+JZ5.5-18,JZ,5.5,18,Periodicals,JZ5-6530,false,false
+JZ24-38,JZ,24,38,Societies. associations. academies. institutes. etc.. for the study of international relations,JZ5-6530,false,false
+JZ63-1153,JZ,63,1153,Sources,JZ5-6530,false,false
+JZ221-1153,JZ,221,1153,By region or country,JZ63-1153,false,false
+JZ1249-1254,JZ,1249,1254,Relation to other disciplines and topics,JZ5-6530,false,false
+JZ1305-2060,JZ,1305,2060,Scope of international relations. Political theory. Diplomacy,JZ5-6530,false,false
+JZ1329.5-1395,JZ,1329.5,1395,By period,JZ1305-2060,false,false
+JZ1400-1454,JZ,1400,1454,Diplomatic and consular service,JZ1305-2060,false,false
+JZ1464-2060,JZ,1464,2060,Scope of international relations with regard to countries. territories. regions. etc.,JZ1305-2060,false,false
+JZ3674-3875,JZ,3674,3875,State territory and its parts,JZ5-6530,false,false
+JZ3685,JZ,3685,3685,Boundaries,JZ3674-3875,false,false
+JZ3686-3875,JZ,3686,3875,International waters,JZ3674-3875,false,false
+JZ4835-5490,JZ,4835,5490,International organizations and associations,JZ5-6530,false,false
+JZ4841-4848,JZ,4841,4848,Political non-governmental organizations. NGOs,JZ4835-5490,false,false
+JZ4850-5490,JZ,4850,5490,Intergovernmental organizations. IGOs,JZ4835-5490,false,false
+JZ4853-4934,JZ,4853,4934,League of Nations,JZ4850-5490,false,false
+JZ4935-5160,JZ,4935,5160,United Nations,JZ4850-5490,false,false
+JZ5511.2-6300,JZ,5511.2,6300,Promotion of peace. Peaceful change,JZ5-6530,false,false
+JZ5514-5526,JZ,5514,5526,Societies. associations. academies. institutes. etc.. for peace promotion. research and education,JZ5511.2-6300,false,false
+JZ5527-5532,JZ,5527,5532,Congresses and conferences,JZ5511.2-6300,false,false
+JZ5587-6009,JZ,5587,6009,International security. Disarmament. Global survival,JZ5511.2-6300,false,false
+JZ6010-6060,JZ,6010,6060,Pacific settlement of international disputes,JZ5511.2-6300,false,false
+JZ6360-6377,JZ,6360,6377,Non-military coercion,JZ5-6530,false,false
+JZ6385-6405,JZ,6385,6405,The armed conflict. War and order,JZ5-6530,false,false
+JZ6422-6422.5,JZ,6422,6422.5,Neutrality. Non-participation in wars. Norms of neutrality,JZ5-6530,false,false
+JZ6530,JZ,6530,6530,Humanitarian aspects of war,JZ5-6530,false,false
 K,K,,,Law,,false,false
+KD,KD,,,Law of the United Kingdom and Ireland,K,false,false
+KD8850-9312,KD,8850,9312,Local laws of England,KD,false,false
+KD9320-9355,KD,9320,9355,Local laws of Wales,KD,false,false
+KD9400-9500,KD,9400,9500,Wales,KD,false,false
+KDC51-990,KDC,51,990,Scotland,KD,false,false
+KDE21-580,KDE,21,580,Northern Ireland,KD,false,false
+KDG26-540,KDG,26,540,Isle of Man. Channel Islands,KD,false,false
+KDK21-1950,KDK,21,1950,Ireland (Eire),KD,false,false
+KE,KE,,,Law of Canada,K,false,false
+KEA1-599,KEA,1,599,Alberta,KE,false,false
+KEB1-599,KEB,1,599,British Columbia,KE,false,false
+KEM1-599,KEM,1,599,Manitoba,KE,false,false
+KEN1-599,KEN,1,599,New Brunswick,KE,false,false
+KEN1201-1799,KEN,1201,1799,Newfoundland,KE,false,false
+KEN5401-5999,KEN,5401,5999,Northwest Territories,KE,false,false
+KEN7401-7999,KEN,7401,7999,Nova Scotia,KE,false,false
+KEO1-1199,KEO,1,1199,Ontario,KE,false,false
+KEP1-599,KEP,1,599,Prince Edward Island,KE,false,false
+KEQ1-1199,KEQ,1,1199,Quebec,KE,false,false
+KES1-599,KES,1,599,Saskatchewan,KE,false,false
+KEY1-599,KEY,1,599,Yukon Territory,KE,false,false
+KEZ1-9999,KEZ,1,9999,Individual cities. A-Z,KE,false,false
+KF,KF,,,Law of the United States,K,false,false
+KFA1-599,KFA,1,599,Alabama,KF,false,false
+KFA1201-1799,KFA,1201,1799,Alaska,KF,false,false
+KFA2401-2999,KFA,2401,2999,Arizona,KF,false,false
+KFA3601-4199,KFA,3601,4199,Arkansas,KF,false,false
+KFC1-1199,KFC,1,1199,California,KF,false,false
+KFC1801-2399,KFC,1801,2399,Colorado,KF,false,false
+KFC3601-4199,KFC,3601,4199,Connecticut,KF,false,false
+KFD1-599,KFD,1,599,Delaware,KF,false,false
+KFD1201-1799,KFD,1201,1799,District of Columbia,KF,false,false
+KFF1-599,KFF,1,599,Florida,KF,false,false
+KFG1-599,KFG,1,599,Georgia,KF,false,false
+KFH1-599,KFH,1,599,Hawaii,KF,false,false
+KFI1-599,KFI,1,599,Idaho,KF,false,false
+KFI1201-1799,KFI,1201,1799,Illinois,KF,false,false
+KFI3001-3599,KFI,3001,3599,Indiana,KF,false,false
+KFI4201-4799,KFI,4201,4799,Iowa,KF,false,false
+KFK1-599,KFK,1,599,Kansas,KF,false,false
+KFK1201-1799,KFK,1201,1799,Kentucky,KF,false,false
+KFL1-599,KFL,1,599,Louisiana,KF,false,false
+KFM1-599,KFM,1,599,Maine,KF,false,false
+KFM1201-1799,KFM,1201,1799,Maryland,KF,false,false
+KFM2401-2999,KFM,2401,2999,Massachusetts,KF,false,false
+KFM4201-4799,KFM,4201,4799,Michigan,KF,false,false
+KFM5401-5999,KFM,5401,5999,Minnesota,KF,false,false
+KFM6601-7199,KFM,6601,7199,Mississippi,KF,false,false
+KFM7801-8399,KFM,7801,8399,Missouri,KF,false,false
+KFM9001-9599,KFM,9001,9599,Montana,KF,false,false
+KFN1-599,KFN,1,599,Nebraska,KF,false,false
+KFN601-1199,KFN,601,1199,Nevada,KF,false,false
+KFN1201-1799,KFN,1201,1799,New Hampshire,KF,false,false
+KFN1801-2399,KFN,1801,2399,New Jersey,KF,false,false
+KFN3601-4199,KFN,3601,4199,New Mexico,KF,false,false
+KFN5001-6199,KFN,5001,6199,New York,KF,false,false
+KFN7401-7999,KFN,7401,7999,North Carolina,KF,false,false
+KFN8601-9199,KFN,8601,9199,North Dakota,KF,false,false
+KFO1-599,KFO,1,599,Ohio,KF,false,false
+KFO1201-1799,KFO,1201,1799,Oklahoma,KF,false,false
+KFO2401-2999,KFO,2401,2999,Oregon,KF,false,false
+KFP1-599,KFP,1,599,Pennsylvania,KF,false,false
+KFR1-599,KFR,1,599,Rhode Island,KF,false,false
+KFS1801-2399,KFS,1801,2399,South Carolina,KF,false,false
+KFS3001-3599,KFS,3001,3599,South Dakota,KF,false,false
+KFT1-599,KFT,1,599,Tennessee,KF,false,false
+KFT1201-1799,KFT,1201,1799,Texas,KF,false,false
+KFU1-599,KFU,1,599,Utah,KF,false,false
+KFV1-599,KFV,1,599,Vermont,KF,false,false
+KFV2401-2999,KFV,2401,2999,Virginia,KF,false,false
+KFW1-599,KFW,1,599,Washington,KF,false,false
+KFW1201-1799,KFW,1201,1799,West Virginia,KF,false,false
+KFW2401-2999,KFW,2401,2999,Wisconsin,KF,false,false
+KFW4201-4799,KFW,4201,4799,Wyoming,KF,false,false
+KFX1-9999,KFX,1,9999,Individual cities. A-Z,KF,false,false
+KFZ1801-2399,KFZ,1801,2399,Northwest Territory,KF,false,false
+KFZ8601-9199,KFZ,8601,9199,Confederate States of America,KF,false,false
+KJ,KJ,,,Europe,K,false,false
+KJ2-1040,KJ,2,1040,History of Law,KJ,false,false
+KJ160-1040,KJ,160,1040,Germanic law,KJ,false,false
+KJA2-3660,KJA,2,3660,Roman law,KJ,false,false
+KJC2-9799,KJC,2,9799,Regional comparative and uniform law,KJ,false,false
+KJE5-7975,KJE,5,7975,Regional organization and integration. Comparative law,KJ,false,false
+KJG1-4999,KJG,1,4999,Albania,KJ,false,false
+KJH1-499,KJH,1,499,Andorra,KJ,false,false
+KJJ1-4999,KJJ,1,4999,Austria,KJ,false,false
+KJK1-4999,KJK,1,4999,Belgium,KJ,false,false
+KJM1-4999,KJM,1,4999,Bulgaria,KJ,false,false
+KJN1-499,KJN,1,499,Cyprus,KJ,false,false
+KJP1-4999,KJP,1,4999,Czechoslovakia,KJ,false,false
+KJR1-4999,KJR,1,4999,Denmark,KJ,false,false
+KJS1-4985,KJS,1,4985,Estonia,KJ,false,false
+KJT1-4999,KJT,1,4999,Finland,KJ,false,false
+KJV2-9158,KJV,2,9158,National laws,KJ,false,false
+KJW51-4360,KJW,51,4360,Individual regions. provinces. departments. etc.,KJ,false,false
+KJW5201-9600,KJW,5201,9600,Individual cities,KJ,false,false
+KK2-9799.3,KK,2,9799.3,Germany and West Germany,KJ,false,false
+KKA7-9796,KKA,7,9796,East Germany,KJ,false,false
+KKE1-4999,KKE,1,4999,Greece,KJ,false,false
+KKF1-4999,KKF,1,4999,Hungary,KJ,false,false
+KKG1-499,KKG,1,499,Iceland,KJ,false,false
+KKH1-4999,KKH,1,4999,Italy,KJ,false,false
+KKI1-4890,KKI,1,4890,Latvia,KJ,false,false
+KKJ1-499,KKJ,1,499,Liechtenstein,KJ,false,false
+KKJ501-9890,KKJ,501,9890,Lithuania,KJ,false,false
+KKK1-499,KKK,1,499,Luxembourg,KJ,false,false
+KKK1001-1499,KKK,1001,1499,Malta,KJ,false,false
+KKL1-499,KKL,1,499,Monaco,KJ,false,false
+KKM1-4999,KKM,1,4999,Netherlands,KJ,false,false
+KKN1-4999,KKN,1,4999,Norway,KJ,false,false
+KKP1-4999,KKP,1,4999,Poland,KJ,false,false
+KKQ1-4999,KKQ,1,4999,Portugal,KJ,false,false
+KKR1-4999,KKR,1,4999,Romania,KJ,false,false
+KKS1-499,KKS,1,499,San Marino,KJ,false,false
+KKT1-4999,KKT,1,4999,Spain,KJ,false,false
+KKV1-4999,KKV,1,4999,Sweden,KJ,false,false
+KKW1-4999,KKW,1,4999,Switzerland,KJ,false,false
+KKX1-4999,KKX,1,4999,Turkey,KJ,false,false
+KKY1-4999,KKY,1,4999,Ukraine (1991- ),KJ,false,false
+KKZ1-4999,KKZ,1,4999,Yugoslavia,KJ,false,false
+KL2-5915,KL,2,5915,History of law. The ancient orient,K,false,false
+KL2-135,KL,2,135,General,KL2-5915,false,false
+KL147-177,KL,147,177,Ancient legal systems compared,KL2-5915,false,false
+KL190-420,KL,190,420,Sources,KL2-5915,false,false
+KL700-2215,KL,700,2215,Mesopotamia. Assyro-Babylonian law,KL2-5915,false,false
+KL1000-1299,KL,1000,1299,Sumer,KL2-5915,false,false
+KL1600-1899,KL,1600,1899,Assyria,KL2-5915,false,false
+KL2200-2499,KL,2200,2499,Babylonia,KL2-5915,false,false
+KL2800-3099,KL,2800,3099,Egypt,KL2-5915,false,false
+KL3500-3799,KL,3500,3799,Elam,KL2-5915,false,false
+KL4110-4399,KL,4110,4399,Greek law,KL2-5915,false,false
+KL4700-4999,KL,4700,4999,Hittite law,KL2-5915,false,false
+KL5300-5599,KL,5300,5599,Persia,KL2-5915,false,false
+KL5900-6199,KL,5900,6199,Phoenicia,KL2-5915,false,false
+KLA1-9999,KLA,1,9999,Russia. Soviet Union,K,false,false
+KLB1-6499,KLB,1,6499,Russia (Federation. 1992- ),K,false,false
+KLD1-490,KLD,1,490,Armenian S.S.R. (to 1991),K,false,false
+KLE1-490,KLE,1,490,Azerbaijan,K,false,false
+KLF1-490,KLF,1,490,Belarus (Republic),K,false,false
+KLH1-490,KLH,1,490,Georgia (Republic),K,false,false
+KLM1-490,KLM,1,490,Moldova,K,false,false
+KLN1-489,KLN,1,489,Russian S.F.S.R. (to 1991),K,false,false
+KLP1-4989,KLP,1,4989,Ukraine (1919-1991),K,false,false
+KLP9001-9499,KLP,9001,9499,Zakavkazskaia Sotsialisticheskaia Federativnaia Sovetskaia Respublika (to 1936),K,false,false
+KLQ1-499,KLQ,1,499,Bukharskaia Narodnaia Sovetskaia Respublika (to 1924),K,false,false
+KLR1-490,KLR,1,490,Kazakhstan,K,false,false
+KLR1001-1499,KLR,1001,1499,Khorezmskaia Sovetskaia Sotsialisticheskaia Respublika (to 1924),K,false,false
+KLS1-490,KLS,1,490,Kyrgyzstan,K,false,false
+KLT1-490,KLT,1,490,Tadjikistan,K,false,false
+KLV1-490,KLV,1,490,Turkmenistan,K,false,false
+KLW1-490,KLW,1,490,Uzbekistan,K,false,false
+KM1-999,KM,1,999,General,K,false,false
+KMC1-799,KMC,1,799,Regional comparative and uniform law,K,false,false
+KME10-799,KME,10,799,Regional organization and integration,K,false,false
+KMF1-293.5,KMF,1,293.5,Armenia (Republic),K,false,false
+KMF1001-1490,KMF,1001,1490,Bahrain,K,false,false
+KMG1-489,KMG,1,489,Gaza,K,false,false
+KMH1-4990,KMH,1,4990,Iran,K,false,false
+KMJ1-4990,KMJ,1,4990,Iraq,K,false,false
+KMK1-4990,KMK,1,4990,Israel,K,false,false
+KML1-490,KML,1,490,Jerusalem,K,false,false
+KMM1-490,KMM,1,490,Jordan,K,false,false
+KMM501-994,KMM,501,994,West Bank (Territory under Israeli occupation. 1967- ),K,false,false
+KMN1-499,KMN,1,499,Kuwait,K,false,false
+KMP1-490,KMP,1,490,Lebanon,K,false,false
+KMQ1-490,KMQ,1,490,Oman,K,false,false
+KMQ1001-1499,KMQ,1001,1499,Palestine (to 1948),K,false,false
+KMS1-490,KMS,1,490,Qatar,K,false,false
+KMT1-4990,KMT,1,4990,Saudi Arabia,K,false,false
+KMU1-490,KMU,1,490,Syria,K,false,false
+KMV1-9870,KMV,1,9870,United Arab Emirates,K,false,false
+KMX1001-1526,KMX,1001,1526,Yemen,K,false,false
+KMY1-489,KMY,1,489,Yemen (People's Democratic Republic) (to 1990),K,false,false
+KNC1-999,KNC,1,999,Regional comparative and uniform law,K,false,false
+KNE150-499,KNE,150,499,Regional organization and integration,K,false,false
+KNF1-4990,KNF,1,4990,Afghanistan,K,false,false
+KNG1-4990,KNG,1,4990,Bangladesh,K,false,false
+KNH1-490,KNH,1,490,Bhutan,K,false,false
+KNK1-490,KNK,1,490,Brunei,K,false,false
+KNL1-4990,KNL,1,4990,Burma,K,false,false
+KNM1-4990,KNM,1,4990,Cambodia,K,false,false
+KNN1-9000,KNN,1,9000,China,K,false,false
+KNP1-599,KNP,1,599,China (Republic. 1949- ). Taiwan,K,false,false
+KNQ1-9665,KNQ,1,9665,China (People's Republic. 1949- ),K,false,false
+KNR1-489,KNR,1,489,Hong Kong,K,false,false
+KNS1-4999,KNS,1,4999,India States. cities. etc.,K,false,false
+KNV1-489,KNV,1,489,French Indochina,K,false,false
+KNW1-4990,KNW,1,4990,Indonesia,K,false,false
+KNX1-4999,KNX,1,4999,Japan,K,false,false
+KNY10-220,KNY,10,220,Cities. etc.,K,false,false
+KPA1-4990,KPA,1,4990,Korea. South Korea,K,false,false
+KPC1-4990,KPC,1,4990,Democratic People's Republic of Korea. North Korea,K,false,false
+KPE1-4990,KPE,1,4990,Laos,K,false,false
+KPF1-489,KPF,1,489,Macao,K,false,false
+KPG1-6999,KPG,1,6999,Malaysia,K,false,false
+KPG7001-9999,KPG,7001,9999,States of East and West Malaysia (1957- ) (Part 1),KPG1-6999,false,false
+KPH1-4990,KPH,1,4990,States of East and West Malaysia (1957- ) (Part 2),K,false,false
+KPH5001-5490,KPH,5001,5490,Maldives,K,false,false
+KPJ1-490,KPJ,1,490,Mongolia,K,false,false
+KPK1-490,KPK,1,490,Nepal,K,false,false
+KPL1-4990,KPL,1,4990,Pakistan,K,false,false
+KPM1-4990,KPM,1,4990,Philippines,K,false,false
+KPP1-499,KPP,1,499,Singapore,K,false,false
+KPS1-4990,KPS,1,4990,Sri Lanka,K,false,false
+KPT1-4990,KPT,1,4990,Thailand,K,false,false
+KPV1-8094,KPV,1,8094,Vietnam,K,false,false
+KPW1-489,KPW,1,489,Vietnam. South Vietnam,K,false,false
+KQ2-197,KQ,2,197,History of law,K,false,false
+KQ2010-9000,KQ,2010,9000,Law of indigenous peoples,K,false,false
+KQC1-999,KQC,1,999,Regional comparative and uniform law,K,false,false
+KQE10-1249,KQE,10,1249,Regional organization and integration,K,false,false
+KQG1-4990,KQG,1,4990,Algeria,K,false,false
+KQH1-4990,KQH,1,4990,Angola,K,false,false
+KQJ1-490,KQJ,1,490,Benin,K,false,false
+KQK1-490,KQK,1,490,Botswana,K,false,false
+KQM1-499,KQM,1,499,British Central Africa Protectorate,K,false,false
+KQP1-499,KQP,1,499,British Indian Ocean Territory,K,false,false
+KQP1001-1499,KQP,1001,1499,British Somaliland,K,false,false
+KQT1-490,KQT,1,490,Burkina Faso,K,false,false
+KQV1-490,KQV,1,490,Burundi,K,false,false
+KQW1-8020,KQW,1,8020,Cameroon,K,false,false
+KQX1-490,KQX,1,490,Cape Verde,K,false,false
+KRB1-490,KRB,1,490,Central African Republic,K,false,false
+KRC1-490,KRC,1,490,Chad,K,false,false
+KRE1-490,KRE,1,490,Comoros,K,false,false
+KRG1-490,KRG,1,490,Congo,K,false,false
+KRK1-490,KRK,1,490,Djibouti,K,false,false
+KRL1-499,KRL,1,499,East Africa Protectorate,K,false,false
+KRM1-4990,KRM,1,4990,Egypt,K,false,false
+KRN1-499,KRN,1,499,Eritrea,K,false,false
+KRP1-4990,KRP,1,4990,Ethiopia,K,false,false
+KRR1-499,KRR,1,499,French Equatorial Africa,K,false,false
+KRS1-499,KRS,1,499,French West Africa,K,false,false
+KRU1-490,KRU,1,490,Gabon,K,false,false
+KRV1-489,KRV,1,489,Gambia,K,false,false
+KRW1-499,KRW,1,499,German East Africa,K,false,false
+KRX1-4990,KRX,1,4990,Ghana,K,false,false
+KRY1-499,KRY,1,499,Gibraltar,K,false,false
+KSA1-490,KSA,1,490,Guinea,K,false,false
+KSC1-490,KSC,1,490,Guinea-Bissau,K,false,false
+KSE1-490,KSE,1,490,Equatorial Guinea,K,false,false
+KSE601-699,KSE,601,699,Ifni,K,false,false
+KSG1-499,KSG,1,499,Italian East Africa,K,false,false
+KSG1001-1499,KSG,1001,1499,Italian Somaliland,K,false,false
+KSH1-4990,KSH,1,4990,Ivory Coast,K,false,false
+KSK1-4990,KSK,1,4990,Kenya,K,false,false
+KSL1-490,KSL,1,490,Lesotho,K,false,false
+KSN1-490,KSN,1,490,Liberia,K,false,false
+KSP1-4990,KSP,1,4990,Libya,K,false,false
+KSR1-490,KSR,1,490,Madagascar,K,false,false
+KSS1-490,KSS,1,490,Malawi,K,false,false
+KST1-490,KST,1,490,Mali,K,false,false
+KSU1-490,KSU,1,490,Mauritania,K,false,false
+KSV1-490,KSV,1,490,Mauritius,K,false,false
+KSV5001-5490,KSV,5001,5490,Mayotte,K,false,false
+KSW1-4990,KSW,1,4990,Morocco,K,false,false
+KSX1-4990,KSX,1,4990,Mozambique,K,false,false
+KSY1-4990,KSY,1,4990,Namibia,K,false,false
+KSZ1-490,KSZ,1,490,Niger,K,false,false
+KTA1-9150,KTA,1,9150,Nigeria,K,false,false
+KTC1-499,KTC,1,499,Réunion,K,false,false
+KTD1-490,KTD,1,490,Rwanda,K,false,false
+KTE1-490,KTE,1,490,Saint Helena,K,false,false
+KTF1-490,KTF,1,490,São Tomé and Principe,K,false,false
+KTG1-4990,KTG,1,4990,Senegal,K,false,false
+KTH1-490,KTH,1,490,Seychelles,K,false,false
+KTJ1-490,KTJ,1,490,Sierra Leone,K,false,false
+KTK1-490,KTK,1,490,Somalia,K,false,false
+KTL1-9560,KTL,1,9560,South Africa. Republic of,K,false,false
+KTN1-499,KTN,1,499,Spanish West Africa (to 1958),K,false,false
+KTN601-699,KTN,601,699,Spanish Sahara (to 1975),K,false,false
+KTQ1-4990,KTQ,1,4990,Sudan,K,false,false
+KTR1-490,KTR,1,490,Swaziland,K,false,false
+KTT1-9910,KTT,1,9910,Tanzania,K,false,false
+KTU1-490,KTU,1,490,Togo,K,false,false
+KTV1-4990,KTV,1,4990,Tunisia,K,false,false
+KTW1-490,KTW,1,490,Uganda,K,false,false
+KTX1-4990,KTX,1,4990,Zaire,K,false,false
+KTY1-490,KTY,1,490,Zambia,K,false,false
+KTY1501-1599,KTY,1501,1599,Zanzibar (to 1964),K,false,false
+KTZ1-490,KTZ,1,490,Zimbabwe,K,false,false
+KU1-4999,KU,1,4999,Australia States and territories External territories,K,false,false
+KUN501-599,KUN,501,599,Norfolk Island,K,false,false
+KUN3001-3050,KUN,3001,3050,Cities. communities. etc.,K,false,false
+KUQ1-4990,KUQ,1,4990,New Zealand,K,false,false
+KVB1-999,KVB,1,999,Australia and New Zealand,K,false,false
+KVC1-999,KVC,1,999,Other Pacific area jurisdictions,K,false,false
+KVE200-349,KVE,200,349,Regional organization and integration,K,false,false
+KVH1-490,KVH,1,490,American Samoa,K,false,false
+KVH1001-1499,KVH,1001,1499,British New Guinea (Territory of Papua),K,false,false
+KVL1-489,KVL,1,489,Cook Islands,K,false,false
+KVM1-489,KVM,1,489,Easter Island,K,false,false
+KVN1-490,KVN,1,490,Fiji,K,false,false
+KVP1-100,KVP,1,100,French Polynesia,K,false,false
+KVP1001-1099,KVP,1001,1099,German New Guinea (to 1914),K,false,false
+KVQ1-490,KVQ,1,490,Guam,K,false,false
+KVR1-490,KVR,1,490,Kiribati,K,false,false
+KVS1-490,KVS,1,490,Marshall Islands,K,false,false
+KVS501-990,KVS,501,990,Micronesia (Federated States),K,false,false
+KVS2501-2999,KVS,2501,2999,Midway Islands,K,false,false
+KVU1-499,KVU,1,499,Nauru,K,false,false
+KVU1001-1099,KVU,1001,1099,Netherlands New Guinea (to 1963),K,false,false
+KVW1-490,KVW,1,490,New Caledonia,K,false,false
+KWA1-489,KWA,1,489,Niue,K,false,false
+KWC1-490,KWC,1,490,Northern Mariana Islands,K,false,false
+KWE1-499,KWE,1,499,Pacific Islands (Trust Territory),K,false,false
+KWG1-490,KWG,1,490,Palau,K,false,false
+KWH1-490,KWH,1,490,Papua New Guinea,K,false,false
+KWL1-499,KWL,1,499,Pitcairn Island,K,false,false
+KWL2001-2490,KWL,2001,2490,Solomon Islands,K,false,false
+KWP1-490,KWP,1,490,Tonga,K,false,false
+KWQ1-490,KWQ,1,490,Tuvalu,K,false,false
+KWR1-490,KWR,1,490,Vanuatu,K,false,false
+KWT1-489,KWT,1,489,Wake Island,K,false,false
+KWT2001-2490,KWT,2001,2490,Wallis and Futuna Islands,K,false,false
+KWW1-490,KWW,1,490,Western Samoa,K,false,false
+KWX,KWX,,,Antarctica,K,false,false
 K1-7720,K,1,7720,Law in general. Comparative and uniform law. Jurisprudence,K,false,false
+K1-36.5,K,1,36.5,Periodicals,K1-7720,false,false
+K37-44,K,37,44,Bibliography,K1-7720,false,false
+K46,K,46,46,Monographic series,K1-7720,false,false
+K48,K,48,48,Encyclopedias,K1-7720,false,false
+K50-54,K,50,54,Dictionaries. Words and phrases,K1-7720,false,false
+K58,K,58,58,Maxims. Quotations,K1-7720,false,false
+K(64),K,64,64,Yearbooks,K1-7720,true,false
+K68-70,K,68,70,Directories,K1-7720,false,false
+K85-89,K,85,89,Legal research,K1-7720,false,false
+K94,K,94,94,Legal composition and draftsmanship,K1-7720,false,false
+K100-103,K,100,103,Legal education,K1-7720,false,false
+K109-110,K,109,110,Law societies. International bar associations,K1-7720,false,false
+K115-130,K,115,130,The legal profession,K1-7720,false,false
+K133,K,133,133,Legal aid. Legal assistance to the poor,K1-7720,false,false
+K140-165,K,140,165,History of law,K1-7720,false,false
+K170,K,170,170,Biography,K1-7720,false,false
+K(175),K,175,175,Congresses,K1-7720,true,false
+K(176)-(177),K,176,177,Collected works (nonserial),K1-7720,true,true
+K(179),K,179,179,Addresses. essays. lectures,K1-7720,true,false
+K181-184.7,K,181,184.7,Miscellany,K1-7720,false,false
+K190-195,K,190,195,Ethnological jurisprudence. Primitive law,K1-7720,false,false
+K201-487,K,201,487,Jurisprudence. Philosophy and theory of law,K1-7720,false,false
+K202,K,202,202,Periodicals,K201-487,false,false
+K212-213,K,212,213,Methodology,K201-487,false,false
+K215-218,K,215,218,History,K201-487,false,false
+K236,K,236,236,Universality and non-universality of law,K201-487,false,false
+K237-264,K,237,264,The concept of law,K201-487,false,false
+K270-274,K,270,274,Acts and events,K201-487,false,false
+K280-286,K,280,286,Sources of law,K201-487,false,false
+K288-296,K,288,296,Interpretation and construction of law. Lacunae in law,K201-487,false,false
+K300-304,K,300,304,Classification of law. Typology,K201-487,false,false
+K321-474,K,321,474,Schools of legal theory,K201-487,false,false
+K325-328,K,325,328,Historical jurisprudence,K321-474,false,false
+K330-344,K,330,344,Positivism,K321-474,false,false
+K366-380,K,366,380,Sociology of law. Sociological jurisprudence,K321-474,false,false
+K400-474,K,400,474,Natural law,K321-474,false,false
+K486-487,K,486,487,Relation of law to other topics,K201-487,false,false
+K(520)-5582,K,520,5582,Comparative law. International uniform law,K1-7720,true,false
+K524-525,K,524,525,Treaties and other international agreements,K(520)-5582,false,false
+K540-546,K,540,546,Trials,K(520)-5582,false,false
+K578-579,K,578,579,Concepts applying to several branches of law,K(520)-5582,false,false
+K583-(591),K,583,591,Legal systems compared,K(520)-5582,false,true
+K592-597,K,592,597,Regional divisions. Interregional comparative law,K(520)-5582,false,false
+K600-615,K,600,615,Private law,K(520)-5582,false,false
+K605-615,K,605,615,Unification,K600-615,false,false
+K623-968,K,623,968,Civil law,K(520)-5582,false,false
+K625-709,K,625,709,Persons,K623-968,false,false
+K670-709,K,670,709,Domestic relations. Family law,K623-968,false,false
+K720-792,K,720,792,Property,K623-968,false,false
+K795-798,K,795,798,Trusts and trustees,K623-968,false,false
+K805-821,K,805,821,Succession upon death,K623-968,false,false
+K830-968,K,830,968,Obligations,K623-968,false,false
+K840-917,K,840,917,Contracts,K830-968,false,false
+K920,K,920,920,Restitution. Quasi contracts. Unjust enrichment,K830-968,false,false
+K923-968,K,923,968,Torts,K830-968,false,false
+K970,K,970,970,Compensation to victims of crime. Reparation,K(520)-5582,false,false
+K1000-1395,K,1000,1395,Commercial law,K(520)-5582,false,false
+K1010-1014,K,1010,1014,The merchant. Business enterprises,K1000-1395,false,false
+K1021-1022,K,1021,1022,Commercial agency,K1000-1395,false,false
+K1024-1132,K,1024,1132,Commercial contracts,K1000-1395,false,false
+K1026-1045,K,1026,1045,Sale of goods,K1024-1132,false,false
+K1054-1065.5,K,1054,1065.5,Negotiable instruments,K1024-1132,false,false
+K1066-1089,K,1066,1089,Banking,K1024-1132,false,false
+K1094-1096,K,1094,1096,Loan of money,K1024-1132,false,false
+K1100-1109,K,1100,1109,Secured transactions,K1024-1132,false,false
+K1112-1116,K,1112,1116,Investments,K1024-1132,false,false
+K1130-1132,K,1130,1132,Carriage of goods and passengers. Carriers,K1024-1132,false,false
+K1150-1231,K,1150,1231,Maritime law,K1000-1395,false,false
+K1195-1223,K,1195,1223,Maritime social legislation,K1150-1231,false,false
+K1226-1231,K,1226,1231,Marine insurance,K1150-1231,false,false
+K1241-1287,K,1241,1287,Insurance,K1000-1395,false,false
+K1301-1366,K,1301,1366,Business associations,K1000-1395,false,false
+K1370-1395,K,1370,1395,Insolvency and bankruptcy. Creditors' rights,K1000-1395,false,false
+K1401-1578,K,1401,1578,Intellectual property,K(520)-5582,false,false
+K1411-1485,K,1411,1485,Copyright,K1401-1578,false,false
+K1500-1578,K,1500,1578,Industrial property,K1401-1578,false,false
+K1700-1973,K,1700,1973,Social legislation,K(520)-5582,false,false
+K1701-1841,K,1701,1841,Labor law,K1700-1973,false,false
+K1861-1929,K,1861,1929,Social insurance,K1700-1973,false,false
+K1960-1973,K,1960,1973,Public welfare. Public assistance,K1700-1973,false,false
+K2100-2385,K,2100,2385,Courts. Procedure,K(520)-5582,false,false
+K2110-2155,K,2110,2155,Court organization and procedure,K2100-2385,false,false
+K2201-2385,K,2201,2385,Civil procedure,K2100-2385,false,false
+K2390,K,2390,2390,Negotiated settlement. Compromise,K(520)-5582,false,false
+K2400-2405,K,2400,2405,Arbitration and award,K(520)-5582,false,false
+K3150,K,3150,3150,Public law,K(520)-5582,false,false
+K3154-3370,K,3154,3370,Constitutional law,K(520)-5582,false,false
+K3161,K,3161,3161,Constitutional history,K3154-3370,false,false
+K3169,K,3169,3169,The state,K3154-3370,false,false
+K3171-3179,K,3171,3179,Constitutional principles,K3154-3370,false,false
+K3184-3188,K,3184,3188,Form and structure of government,K3154-3370,false,false
+K3195,K,3195,3195,National territory,K3154-3370,false,false
+K3201,K,3201,3201,Foreign relations administration,K3154-3370,false,false
+K3220,K,3220,3220,Public policy,K3154-3370,false,false
+K3224-3278,K,3224,3278,Individual and state,K3154-3370,false,false
+K3280-3282,K,3280,3282,Church and state,K3154-3370,false,false
+K3289-3367,K,3289,3367,Organs of government,K3154-3370,false,false
+K3290-3304,K,3290,3304,The people. Election law,K3289-3367,false,false
+K3310-3329,K,3310,3329,The legislature,K3289-3367,false,false
+K3332-3363,K,3332,3363,Heads of state and the central government,K3289-3367,false,false
+K3367,K,3367,3367,The judiciary,K3289-3367,false,false
+K3370,K,3370,3370,Constitutional courts and procedure,K3154-3370,false,false
+K3375,K,3375,3375,Colonial law,K(520)-5582,false,false
+K3400-3431,K,3400,3431,Administrative law,K(520)-5582,false,false
+K3402-3417,K,3402,3417,The administrative process,K3400-3431,false,false
+K3420-3431,K,3420,3431,Administrative organization,K3400-3431,false,false
+K3440-3460,K,3440,3460,Civil service. Government officials and employees,K(520)-5582,false,false
+K3476-3560,K,3476,3560,Public property. Public restraint on private property,K(520)-5582,false,false
+K3566-3578,K,3566,3578,Public health,K(520)-5582,false,false
+K3581-(3598),K,3581,3598,Environmental law,K(520)-5582,false,true
+K3601-3611,K,3601,3611,Medical legislation,K(520)-5582,false,false
+K3615-3622,K,3615,3622,Veterinary laws. Veterinary medicine and hygiene. Prevention of cruelty to animals,K(520)-5582,false,false
+K3625-3649,K,3625,3649,Food. Drugs. Cosmetics,K(520)-5582,false,false
+K3651-3654,K,3651,3654,Alcohol. Alcoholic beverages,K(520)-5582,false,false
+K3661-3674,K,3661,3674,Public safety,K(520)-5582,false,false
+K3700-3705,K,3700,3705,Control of social activities,K(520)-5582,false,false
+K3740-3762,K,3740,3762,Education,K(520)-5582,false,false
+K3770-3795,K,3770,3795,Science and arts. Research,K(520)-5582,false,false
+K3820-3836,K,3820,3836,Economic constitution. policy. planning. and development,K(520)-5582,false,false
+K3840-4375,K,3840,4375,Regulation of industry. trade. and commerce. Occupational law,K(520)-5582,false,false
+K3842-3862,K,3842,3862,Trade regulations. Control of trade practices,K3840-4375,false,false
+K3870-3918,K,3870,3918,Primary production. Extractive industries,K3840-4375,false,false
+K3921-3925,K,3921,3925,Manufacturing industries,K3840-4375,false,false
+K3926-3935,K,3926,3935,Food processing industries,K3840-4375,false,false
+K3941-3974,K,3941,3974,Trade and commerce,K3840-4375,false,false
+K3978-3992,K,3978,3992,Public utilities,K3840-4375,false,false
+K4011-4343,K,4011,4343,Transportation and communication,K3840-4375,false,false
+K4360-4375,K,4360,4375,Professions and occupations,K3840-4375,false,false
+K4430-4675,K,4430,4675,Public finance,K(520)-5582,false,false
+K4453-4640,K,4453,4640,National revenue,K4430-4675,false,false
+K4650-4675,K,4650,4675,State and local finance,K4430-4675,false,false
+K4700-4705,K,4700,4705,Government measures in time of war. national emergency. or economic crisis,K(520)-5582,false,false
+K4720-4780,K,4720,4780,National defense. Military law,K(520)-5582,false,false
+K4725-4734,K,4725,4734,The military establishment. Armed forces,K4720-4780,false,false
+K4740-4760,K,4740,4760,Military criminal law and procedure,K4720-4780,false,false
+K5000-5582,K,5000,5582,Criminal law and procedure,K(520)-5582,false,false
+K5015.4-5350,K,5015.4,5350,Criminal law,K5000-5582,false,false
+K5401-5570,K,5401,5570,Criminal procedure,K5000-5582,false,false
+K5575-5582,K,5575,5582,Juvenile criminal law and procedure,K5000-5582,false,false
+K7000-7720,K,7000,7720,Private international law. Conflict of laws,K1-7720,false,false
+K7051-7054,K,7051,7054,International unification. approximation. and harmonization,K7000-7720,false,false
+K7060-7081,K,7060,7081,Choice of law,K7000-7720,false,false
+K7085,K,7085,7085,Retroactive law. Intertemporal law,K7000-7720,false,false
+K7090,K,7090,7090,Juristic acts,K7000-7720,false,false
+K7120-7197,K,7120,7197,Persons,K7000-7720,false,false
+K7125-7140,K,7125,7140,Natural persons,K7120-7197,false,false
+K7145-7148,K,7145,7148,Juristic persons. Associations,K7120-7197,false,false
+K7155-7197,K,7155,7197,Domestic relations. Family law,K7120-7197,false,false
+K7157-7179,K,7157,7179,Marriage. Husband and wife,K7155-7197,false,false
+K7181-7197,K,7181,7197,Parent and child. Guardian and ward,K7155-7197,false,false
+K7200-7218,K,7200,7218,Property,K7000-7720,false,false
+K7222,K,7222,7222,Trust and trustees,K7000-7720,false,false
+K7230-7245,K,7230,7245,Succession upon death,K7000-7720,false,false
+K7260-7338,K,7260,7338,Obligations,K7000-7720,false,false
+K7265-7305,K,7265,7305,Contracts,K7260-7338,false,false
+K7310,K,7310,7310,Restitution. Quasi contracts. Unjust enrichment,K7260-7338,false,false
+K7315-7338,K,7315,7338,Torts,K7260-7338,false,false
+K7340-7512,K,7340,7512,Commercial law,K7000-7720,false,false
+K7350-7444,K,7350,7444,Commercial contracts,K7340-7512,false,false
+K7449-7460,K,7449,7460,Maritime law,K7340-7512,false,false
+K7470,K,7470,7470,Insurance,K7340-7512,false,false
+K7485-7495,K,7485,7495,Business associations. Business corporations,K7340-7512,false,false
+K7510-7512,K,7510,7512,Insolvency and bankruptcy. Creditors' rights,K7340-7512,false,false
+K7550-7582,K,7550,7582,Intellectual property,K7000-7720,false,false
+K7555-7557,K,7555,7557,Copyright,K7550-7582,false,false
+K7570-7582,K,7570,7582,Industrial property,K7550-7582,false,false
+K7585-7595,K,7585,7595,Social legislation,K7000-7720,false,false
+K7611-7688,K,7611,7688,Civil procedure. International civil procedure,K7000-7720,false,false
+K7690,K,7690,7690,Arbitration and award,K7000-7720,false,false
+K7720,K,7720,7720,Recognition of foreign administrative acts,K7000-7720,false,false
 KB1-4855,KB,1,4855,Religious law in general. Comparative religious law. Jurisprudence,K,false,false
+KB2-4,KB,2,4,Bibliography,KB1-4855,false,false
+KB7-68,KB,7,68,Periodicals,KB1-4855,false,false
+KB68,KB,68,68,Annuals. Annuaires,KB1-4855,false,false
+KB70.A-Z,KB,70,70,Monographic series. By title. A-Z,KB1-4855,false,false
+KB73,KB,73,73,Collections. Compilations (General and comprehensive),KB1-4855,false,false
+KB74-78,KB,74,78,Auxiliary sciences,KB1-4855,false,false
+KB90.A-Z,KB,90,90,Encyclopedias. Law dictionaries. Terms and phrases. Vocabularies. By author or title. A-Z,KB1-4855,false,false
+KB100.A-Z,KB,100,100,Proverbia. Legal maxims. Brocardica juris. Regulae juris. By author or title. A-Z,KB1-4855,false,false
+KB122,KB,122,122,Biography (Collective),KB1-4855,false,false
+KB130,KB,130,130,Legal research. Legal bibliography. Methods of bibliographic research,KB1-4855,false,false
+KB150,KB,150,150,Conferences. Symposia,KB1-4855,false,false
+KB160,KB,160,160,General works. Treatises,KB1-4855,false,false
+KB162-250,KB,162,250,Legal systems compared,KB1-4855,false,false
+KB270-280,KB,270,280,Theory. philosophy. and science of religious law,KB1-4855,false,false
+KB400-4855,KB,400,4855,Interdisciplinary discussion of subjects,KB1-4855,false,false
+KB400,KB,400,400,Ritual law. Religious observances and rituals,KB400-4855,false,false
+KB410,KB,410,410,Law reform and policies. Criticism,KB400-4855,false,false
+KB479,KB,479,479,Private law (General),KB400-4855,false,false
+KB480-482,KB,480,482,Private international law. Conflict of laws,KB400-4855,false,false
+KB491,KB,491,491,Civil law (General),KB400-4855,false,false
+KB524-530,KB,524,530,Persons,KB400-4855,false,false
+KB531-619,KB,531,619,Domestic relations. Family law,KB400-4855,false,false
+KB622-628.5,KB,622,628.5,Guardianship. Guardian and ward,KB400-4855,false,false
+KB632-636.2,KB,632,636.2,Inheritance and succession,KB400-4855,false,false
+KB636.3,KB,636.3,636.3,Gifts. Charitable gifts. Donations,KB400-4855,false,false
+KB640-726,KB,640,726,Property. Res in commercio,KB400-4855,false,false
+KB810-962.8,KB,810,962.8,Obligations. Contracts and transactions,KB400-4855,false,false
+KB1270-1278,KB,1270,1278,Labor laws and legislation,KB400-4855,false,false
+KB1468-1550,KB,1468,1550,Social laws and legislation. Welfare. Charities,KB400-4855,false,false
+KB1572-1690,KB,1572,1690,Courts and procedure,KB400-4855,false,false
+KB2000-2035,KB,2000,2035,Public law. The State,KB400-4855,false,false
+KB2101-2862,KB,2101,2862,Constitutions and religion. Constitutional and administrative law,KB400-4855,false,false
+KB2870,KB,2870,2870,Civil service. Employees of state. communal agencies. and religious corporations,KB400-4855,false,false
+KB3000-3034,KB,3000,3034,Police and public safety,KB400-4855,false,false
+KB3040.5-3056,KB,3040.5,3056,Public property. Government property,KB400-4855,false,false
+KB3075-3096.5,KB,3075,3096.5,Public health,KB400-4855,false,false
+KB3098-3121.7,KB,3098,3121.7,Medical legislation,KB400-4855,false,false
+KB3122,KB,3122,3122,Veterinary medicine and hygiene. Veterinary public health,KB400-4855,false,false
+KB3123-3123.5,KB,3123,3123.5,Animal protection. Animal welfare. Animal rights,KB400-4855,false,false
+KB3124-3125,KB,3124,3125,Birth control. Family planning,KB400-4855,false,false
+KB3127-3135,KB,3127,3135,Environmental law,KB400-4855,false,false
+KB3137-3183,KB,3137,3183,Cultural affairs,KB400-4855,false,false
+KB3190-3429,KB,3190,3429,Economic law,KB400-4855,false,false
+KB3440-3500.7,KB,3440,3500.7,Transportation and communication,KB400-4855,false,false
+KB3515-3522,KB,3515,3522,Professions. Intelligentsia,KB400-4855,false,false
+KB3526-3694,KB,3526,3694,Public finance,KB400-4855,false,false
+KB3709-3726,KB,3709,3726,Government measures in time of war. national emergency. or economic crisis,KB400-4855,false,false
+KB3735-3780,KB,3735,3780,Military law,KB400-4855,false,false
+KB3790-4855,KB,3790,4855,Criminal law and procedure,KB400-4855,false,false
 KBM1-4855,KBM,1,4855,Jewish law,K,false,false
+KBM523.6,KBM,523.6,523.6,Even ha-#ezer law (General),KBM1-4855,false,false
+KBM523.72,KBM,523.72,523.72,H . oshen mishpat. law (General),KBM1-4855,false,false
+KBM523.8-4855,KBM,523.8,4855,Mishpat Ivri,KBM1-4855,false,false
+KBM523.8,KBM,523.8,523.8,Bibliography,KBM523.8-4855,false,false
+KBM523.82,KBM,523.82,523.82,Monographic series,KBM523.8-4855,false,false
+KBM523.9,KBM,523.9,523.9,Legal education. Study and teaching,KBM523.8-4855,false,false
+KBM524,KBM,524,524,General works,KBM523.8-4855,false,false
+KBM524.12-524.26,KBM,524.12,524.26,The concept of Jewish law,KBM523.8-4855,false,false
+KBM524.3,KBM,524.3,524.3,Sources of Jewish law (Mishpat Ivri),KBM523.8-4855,false,false
+KBM524.32-.34,KBM,524.32,524.34,Methodology of law development,KBM523.8-4855,false,false
+KBM524.36,KBM,524.36,524.36,Influence of other legal systems on Jewish law,KBM523.8-4855,false,false
+KBM524.38,KBM,524.38,524.38,Law reform and policies. Criticism,KBM523.8-4855,false,false
+KBM524.4.A-Z,KBM,524.4,524.4,Concepts applying to several branches of the law. A-Z,KBM523.8-4855,false,false
+KBM524.42,KBM,524.42,524.42,Private law,KBM523.8-4855,false,false
+KBM524.43,KBM,524.43,524.43,Conflict of laws. Plurality of laws conflict,KBM523.8-4855,false,false
+KBM524.5,KBM,524.5,524.5,Assistance in emergencies,KBM523.8-4855,false,false
+KBM524.6-530,KBM,524.6,530,Persons,KBM523.8-4855,false,false
+KBM531-619,KBM,531,619,Domestic relations. Family law,KBM523.8-4855,false,false
+KBM622-628.5,KBM,622,628.5,Guardian and ward. Apotropos,KBM523.8-4855,false,false
+KBM632-636.2,KBM,632,636.2,Inheritance and succession,KBM523.8-4855,false,false
+KBM636.3,KBM,636.3,636.3,Gifts. Charitable gifts. Donations,KBM523.8-4855,false,false
+KBM639-1424,KBM,639,1424,Dinei mamonot,KBM523.8-4855,false,false
+KBM1468-1547,KBM,1468,1547,Social laws and legislation,KBM523.8-4855,false,false
+KBM1572-1942,KBM,1572,1942,Courts and procedure,KBM523.8-4855,false,false
+KBM2000-2024,KBM,2000,2024,Public law. The state and the Jewish community. Kehillah,KBM523.8-4855,false,false
+KBM2070-2614,KBM,2070,2614,Constitutional law. Constitutional principles of the Jewish community,KBM523.8-4855,false,false
+KBM2711-2840,KBM,2711,2840,Administrative law and process of communal agencies,KBM523.8-4855,false,false
+KBM2970,KBM,2970,2970,Civil service. Employees of communal agencies,KBM523.8-4855,false,false
+KBM3000-3036.5,KBM,3000,3036.5,Police and public safety,KBM523.8-4855,false,false
+KBM3040.5-3073,KBM,3040.5,3073,Public property. Communal property. Restraints on private property,KBM523.8-4855,false,false
+KBM3075-3097,KBM,3075,3097,Public health,KBM523.8-4855,false,false
+KBM3098-3122,KBM,3098,3122,Medical legislation,KBM523.8-4855,false,false
+KBM3124-3125,KBM,3124,3125,Birth control. Family planning,KBM523.8-4855,false,false
+KBM3127-3134,KBM,3127,3134,Environmental law,KBM523.8-4855,false,false
+KBM3137-3183,KBM,3137,3183,Cultural affairs,KBM523.8-4855,false,false
+KBM3190-3436,KBM,3190,3436,Economic law,KBM523.8-4855,false,false
+KBM3440-3504.5,KBM,3440,3504.5,Transportation and communication,KBM523.8-4855,false,false
+KBM3515-3519,KBM,3515,3519,Professions,KBM523.8-4855,false,false
+KBM3526-3695,KBM,3526,3695,Public finance,KBM523.8-4855,false,false
+KBM3709-3729,KBM,3709,3729,Measures in time of war. national emergency. or economic crisis,KBM523.8-4855,false,false
+KBM3738-3785,KBM,3738,3785,Community defense. Military law,KBM523.8-4855,false,false
+KBM3790-4855,KBM,3790,4855,Criminal law and procedure,KBM523.8-4855,false,false
 KBP1-4860,KBP,1,4860,Islamic law,K,false,false
+KBP2.2-8,KBP,2.2,8,Bibliography,KBP1-4860,false,false
+KBP9.5,KBP,9.5,9.5,Monographic series,KBP1-4860,false,false
+KBP10-14.5,KBP,10,14.5,Societies. Associations,KBP1-4860,false,false
+KBP15,KBP,15,15,Congresses. Conferences,KBP1-4860,false,false
+KBP18,KBP,18,18,Academies. Institutes,KBP1-4860,false,false
+KBP40,KBP,40,40,Encyclopedias. Dictionaries,KBP1-4860,false,false
+KBP40.2,KBP,40.2,40.2,Maxims. Quotations,KBP1-4860,false,false
+KBP40.5,KBP,40.5,40.5,Directories,KBP1-4860,false,false
+KBP41,KBP,41,41,Legal research,KBP1-4860,false,false
+KBP42-43,KBP,42,43,Legal education. Study and teaching,KBP1-4860,false,false
+KBP50-69,KBP,50,69,History. development and application of Islamic law,KBP1-4860,false,false
+KBP70-75.4,KBP,70,75.4,Biography,KBP1-4860,false,false
+KBP100-136.8,KBP,100,136.8,Sources,KBP1-4860,false,false
+KBP144,KBP,144,144,General works,KBP1-4860,false,false
+KBP173.25-.6,KBP,173.25,173.6,Islamic law and other disciplines or subjects,KBP1-4860,false,false
+KBP174-190.5,KBP,174,190.5,Observances and practice of Islam,KBP1-4860,false,false
+KBP250-420,KBP,250,420,Schools of thought. Islamic legal schools. Madhāhib,KBP1-4860,false,false
+KBP425-466.3,KBP,425,466.3,Us . ūl al-fiqh. Jurisprudence and theory of law. Science of legal reasoning,KBP1-4860,false,false
+KBP469,KBP,469,469,Influence of other legal systems on Islamic law,KBP1-4860,false,false
+KBP470,KBP,470,470,Law reform. Criticism. Tanz . īm,KBP1-4860,false,false
+KBP480-485,KBP,480,485,Conflict of laws. Tanāzu* al-qawānīn,KBP1-4860,false,false
+KBP490-4860,KBP,490,4860,Furū# al-fiqh. Substantive law. Branches of law,KBP1-4860,false,false
+KBP490.2-.95,KBP,490.2,490.95,General works. Treatises,KBP490-4860,false,false
+KBP491-497.95,KBP,491,497.95,Particular genres,KBP490-4860,false,false
+KBP500-509.8,KBP,500,509.8,General concepts,KBP490-4860,false,false
+KBP524-638,KBP,524,638,Ah . wāl shakhs . īyah,KBP490-4860,false,false
+KBP639-1154,KBP,639,1154,Mu#āmalāt,KBP490-4860,false,false
+KBP1155-1194,KBP,1155,1194,Intellectual and industrial property,KBP490-4860,false,false
+KBP1234-1259,KBP,1234,1259,Unfair competition,KBP490-4860,false,false
+KBP1270-1467,KBP,1270,1467,Labor laws and legislation,KBP490-4860,false,false
+KBP1468-1569,KBP,1468,1569,Social laws and legislation,KBP490-4860,false,false
+KBP1572-1942,KBP,1572,1942,Courts and procedure,KBP490-4860,false,false
+KBP2000-2035,KBP,2000,2035,Public law. The state and Islam,KBP490-4860,false,false
+KBP2101-2612,KBP,2101,2612,Constitution of the state. Constitutional law,KBP490-4860,false,false
+KBP2730-2968,KBP,2730,2968,Government and administration. Siyāsah. Administrative process,KBP490-4860,false,false
+KBP2970,KBP,2970,2970,Civil service. Employees of communal agencies,KBP490-4860,false,false
+KBP3000-3037,KBP,3000,3037,Police and public safety,KBP490-4860,false,false
+KBP3040.5-3072,KBP,3040.5,3072,Public property. Government property,KBP490-4860,false,false
+KBP3075-3096.5,KBP,3075,3096.5,Public health,KBP490-4860,false,false
+KBP3098-3121.5,KBP,3098,3121.5,Medical legislation,KBP490-4860,false,false
+KBP3122,KBP,3122,3122,Veterinary medicine and hygiene. Veterinary public health,KBP490-4860,false,false
+KBP3123-3123.5,KBP,3123,3123.5,Animal protection. Animal welfare. Animal rights,KBP490-4860,false,false
+KBP3124-3125,KBP,3124,3125,Birth control. Family planning,KBP490-4860,false,false
+KBP3127-3135,KBP,3127,3135,Environmental law,KBP490-4860,false,false
+KBP3137-3183.3,KBP,3137,3183.3,Cultural affairs,KBP490-4860,false,false
+KBP3190-3437,KBP,3190,3437,Economic law,KBP490-4860,false,false
+KBP3440-3512,KBP,3440,3512,Transportation and communication,KBP490-4860,false,false
+KBP3515-3521,KBP,3515,3521,Professions. Intelligentsia,KBP490-4860,false,false
+KBP3526-3705,KBP,3526,3705,Public finance,KBP490-4860,false,false
+KBP3709-3727,KBP,3709,3727,Government measures in time of war. national emergency. or economic crisis,KBP490-4860,false,false
+KBP3738-3785,KBP,3738,3785,Military law,KBP490-4860,false,false
+KBP3790-4860,KBP,3790,4860,Criminal law and procedure,KBP490-4860,false,false
 KBR2-4090,KBR,2,4090,History of canon law,K,false,false
+KBR2-19,KBR,2,19,Bibliography,KBR2-4090,false,false
+KBR21,KBR,21,21,Annuals. Annuaires. Yearbooks,KBR2-4090,false,false
+KBR22,KBR,22,22,Monographic series,KBR2-4090,false,false
+KBR27-41.7,KBR,27,41.7,Official acts of the Holy See,KBR2-4090,false,false
+KBR42-54.5,KBR,42,54.5,Decisions of ecclesiastical tribunals and courts. and related materials,KBR2-4090,false,false
+KBR56,KBR,56,56,Encyclopedias. Law dictionaries. Terms and phrases. Vocabularia,KBR2-4090,false,false
+KBR64,KBR,64,64,Directories,KBR2-4090,false,false
+KBR74-83,KBR,74,83,Auxiliary sciences,KBR2-4090,false,false
+KBR100.A-Z,KBR,100,100,Proverbia. Legal maxims. Brocardica juris. Regulae juris,KBR2-4090,false,false
+KBR105.A-Z,KBR,105,105,Formularies. Clauses and forms. Formularia,KBR2-4090,false,false
+KBR122-124,KBR,122,124,Collective biography of canonists or jurists,KBR2-4090,false,false
+KBR127-129.5,KBR,127,129.5,Trials,KBR2-4090,false,false
+KBR130-132,KBR,130,132,Legal research. Legal bibliography. Methods of bibliographic research,KBR2-4090,false,false
+KBR133-134,KBR,133,134,Legal education. Study and teaching,KBR2-4090,false,false
+KBR136-148,KBR,136,148,Societies. Associations. Academies. etc.,KBR2-4090,false,false
+KBR150,KBR,150,150,Conferences. Symposia,KBR2-4090,false,false
+KBR160,KBR,160,160,General works,KBR2-4090,false,false
+KBR190-2154.5,KBR,190,2154.5,Sources,KBR2-4090,false,false
+KBR2155-2157,KBR,2155,2157,Canon law and other disciplines or subjects,KBR2-4090,false,false
+KBR2160-2204.5,KBR,2160,2204.5,Canonical jurisprudence. Canonical science,KBR2-4090,false,false
+KBR2205-2206.3,KBR,2205,2206.3,Influence of other legal systems on Canon law,KBR2-4090,false,false
+KBR2207,KBR,2207,2207,Law reform and policies. Criticism,KBR2-4090,false,false
+KBR2208.A-Z,KBR,2208,2208,General concepts and principles. A-Z,KBR2-4090,false,false
+KBR2224-2295,KBR,2224,2295,Ius ecclesiasticum privatum,KBR2-4090,false,false
+KBR2310-3026,KBR,2310,3026,Constitution of the Church,KBR2-4090,false,false
+KBR3040-3070,KBR,3040,3070,The teaching office of the church. Magisterium. De ecclesiae munere docendi,KBR2-4090,false,false
+KBR3077-3165,KBR,3077,3165,Sacraments. Administration of sacraments. De sacramentis et administratione,KBR2-4090,false,false
+KBR3180-3182,KBR,3180,3182,Sacramentals. Sacramentalia,KBR2-4090,false,false
+KBR3184-3256,KBR,3184,3256,Other acts of divine worship. De ceteris actibus Cultus Divini,KBR2-4090,false,false
+KBR3264-3280,KBR,3264,3280,Social work of the Church. Public welfare. Caritas,KBR2-4090,false,false
+KBR3320-3460,KBR,3320,3460,Church property. Church economics and finance. Administration,KBR2-4090,false,false
+KBR3500-3774,KBR,3500,3774,Penal (Criminal) law. De lege poenali,KBR2-4090,false,false
+KBR3780-3983,KBR,3780,3983,Judiciary. Ecclesiastical courts and procedure. De processibus,KBR2-4090,false,false
+KBR4000-4090,KBR,4000,4090,Church and state relationships. De relationibus inter ecclesiam et status. Ius publicum ecclesiae,KBR2-4090,false,false
 KBU2-4820,KBU,2,4820,Law of the Roman Catholic Church. The Holy See,K,false,false
+KBU2-19,KBU,2,19,Bibliography,KBU2-4820,false,false
+KBU21,KBU,21,21,Annuals. Annuaires. Yearbooks,KBU2-4820,false,false
+KBU22,KBU,22,22,Monographic series,KBU2-4820,false,false
+KBU25-26,KBU,25,26,Official gazette of the Holy See,KBU2-4820,false,false
+KBU26.8-41.5,KBU,26.8,41.5,Official acts of the Holy See,KBU2-4820,false,false
+KBU42-54.5,KBU,42,54.5,Decisions of ecclesiastical tribunals and courts. and related materials,KBU2-4820,false,false
+KBU56,KBU,56,56,Encyclopedias,KBU2-4820,false,false
+KBU56.5,KBU,56.5,56.5,Dictionaries. Terms and phrases. Vocabularies,KBU2-4820,false,false
+KBU64,KBU,64,64,Directories,KBU2-4820,false,false
+KBU102,KBU,102,102,Form books. Clauses and forms,KBU2-4820,false,false
+KBU127-129.5,KBU,127,129.5,Trials,KBU2-4820,false,false
+KBU130-132,KBU,130,132,Legal research. Legal bibliography. Methods of bibliographic research,KBU2-4820,false,false
+KBU133,KBU,133,133,Legal education. Study and teaching,KBU2-4820,false,false
+KBU136-148,KBU,136,148,Societies. Associations. Academies. etc.,KBU2-4820,false,false
+KBU149,KBU,149,149,Academies. Institutes,KBU2-4820,false,false
+KBU150,KBU,150,150,Conferences. Symposia,KBU2-4820,false,false
+KBU160,KBU,160,160,General works,KBU2-4820,false,false
+KBU180.A-Z,KBU,180,180,Works on diverse aspects of a particular subject and falling within several branches of the law. By subject. A-Z,KBU2-4820,false,false
+KBU195-1565,KBU,195,1565,Collections. Compilations. Selections,KBU2-4820,false,false
+KBU2155-2157,KBU,2155,2157,Canon law and other disciplines or subjects,KBU2-4820,false,false
+KBU2160-2204,KBU,2160,2204,Canonical jurisprudence. Theory and science of canon law,KBU2-4820,false,false
+KBU2205-2206,KBU,2205,2206,Influence of other legal systems on canon law,KBU2-4820,false,false
+KBU2207,KBU,2207,2207,Law reform and policies. Criticism,KBU2-4820,false,false
+KBU2208.A-Z,KBU,2208,2208,Concepts applying to several branches of the law. A-Z,KBU2-4820,false,false
+KBU2210-2212,KBU,2210,2212,The codes of canon law,KBU2-4820,false,false
+KBU2215-2308,KBU,2215,2308,General norms and principles. De normis generalibus,KBU2-4820,false,false
+KBU2310-3026,KBU,2310,3026,Constitution of the Church,KBU2-4820,false,false
+KBU3040-3070,KBU,3040,3070,The teaching office of the Church. Magisterium. De ecclesiae munere docendi,KBU2-4820,false,false
+KBU3075-3165,KBU,3075,3165,Sacraments. Administration of sacraments. De sacramentis et administratione,KBU2-4820,false,false
+KBU3180-3182,KBU,3180,3182,Sacramentals. Sacramentalia,KBU2-4820,false,false
+KBU3184-3256,KBU,3184,3256,Other acts of divine worship. De ceteris actibus Cultus Divini,KBU2-4820,false,false
+KBU3264-3280,KBU,3264,3280,Social work of the Church. Public welfare. Caritas,KBU2-4820,false,false
+KBU3282-3310,KBU,3282,3310,Medical ethics and legislation. Church policy,KBU2-4820,false,false
+KBU3320-3460,KBU,3320,3460,Church property. Church economics and finance,KBU2-4820,false,false
+KBU3500-3774,KBU,3500,3774,Sanctions in the Church. Criminal law. De sanctionibus in Ecclesia. De lege poenali,KBU2-4820,false,false
+KBU3780-3985,KBU,3780,3985,Courts and procedure. De processibus,KBU2-4820,false,false
+KBU4000-4097,KBU,4000,4097,Church and state relationships. De relationibus inter ecclesiam et status. Ius publicum ecclesiae,KBU2-4820,false,false
+KBU4112-4820,KBU,4112,4820,Local Church government,KBU2-4820,false,false
 KD51-9500,KD,51,9500,Law of England and Wales,K,false,false
 KDZ1-4999,KDZ,1,4999,Law of America. North America,K,false,false
+KDZ1101-1199,KDZ,1101,1199,Organization of American States (OAS),KDZ1-4999,false,false
+KDZ2001-2499.2,KDZ,2001,2499.2,Bermuda,KDZ1-4999,false,false
+KDZ3001-3499,KDZ,3001,3499,Greenland,KDZ1-4999,false,false
+KDZ4001-4499,KDZ,4001,4499,St. Pierre and Miquelon,KDZ1-4999,false,false
 KE1-9450,KE,1,9450,Law of Canada (federal and common provincial law),K,false,false
 KF1-9827,KF,1,9827,Law of the United States (federal and common state law),K,false,false
 KG1-999,KG,1,999,Law of Latin America (General),K,false,false
+KG3001-3999,KG,3001,3999,Mexico and Central America (General),KG1-999,false,false
+KGA1-9000,KGA,1,9000,Belize,KG3001-3999,false,false
+KGB1-9000,KGB,1,9000,Costa Rica,KG3001-3999,false,false
+KGC1-9800,KGC,1,9800,El Salvador,KG3001-3999,false,false
+KGD1-9990,KGD,1,9990,Guatemala,KG3001-3999,false,false
+KGE1-9990,KGE,1,9990,Honduras,KG3001-3999,false,false
+KGF1-9900,KGF,1,9900,Mexico,KG3001-3999,false,false
+KGG1-9800,KGG,1,9800,Nicaragua,KG3001-3999,false,false
+KGH1-8000,KGH,1,8000,Panama,KG3001-3999,false,false
+KGH9001-9499,KGH,9001,9499,Panama Canal Zone,KG3001-3999,false,false
+KGJ1-999,KGJ,1,999,General,KG1-999,false,false
+KGJ7001-7499,KGJ,7001,7499,Anguilla,KG1-999,false,false
+KGK1-499,KGK,1,499,Antigua and Barbuda,KG1-999,false,false
+KGK1001-1499,KGK,1001,1499,Aruba,KG1-999,false,false
+KGL1-499,KGL,1,499,Bahamas,KG1-999,false,false
+KGL1001-1499,KGL,1001,1499,Barbados,KG1-999,false,false
+KGL2001-2499,KGL,2001,2499,Bonaire,KG1-999,false,false
+KGL3001-3499,KGL,3001,3499,British Leeward Islands,KG1-999,false,false
+KGL4001-4499,KGL,4001,4499,British Virgin Islands,KG1-999,false,false
+KGL5001-5999,KGL,5001,5999,British West Indies,KG1-999,false,false
+KGL6001-6499,KGL,6001,6499,British Windward Islands,KG1-999,false,false
+KGM1-499,KGM,1,499,Cayman Islands,KG1-999,false,false
+KGN1-9800,KGN,1,9800,Cuba,KG1-999,false,false
+KGP1-499,KGP,1,499,Curaçao,KG1-999,false,false
+KGP2001-2499,KGP,2001,2499,Dominica,KG1-999,false,false
+KGQ1-9800,KGQ,1,9800,Dominican Republic,KG1-999,false,false
+KGR1-499,KGR,1,499,Dutch Leeward Islands (General),KG1-999,false,false
+KGR1001-1499,KGR,1001,1499,Dutch West Indies (Netherlands Antilles),KG1-999,false,false
+KGR2001-2499,KGR,2001,2499,Dutch Windward Islands (General),KG1-999,false,false
+KGR3001-3499,KGR,3001,3499,French West Indies (General),KG1-999,false,false
+KGR4001-4499,KGR,4001,4499,Grenada,KG1-999,false,false
+KGR5001-5499,KGR,5001,5499,Guadeloupe,KG1-999,false,false
+KGS1-9000,KGS,1,9000,Haiti,KG1-999,false,false
+KGT1-499,KGT,1,499,Jamaica,KG1-999,false,false
+KGT1001-1499,KGT,1001,1499,Martinique,KG1-999,false,false
+KGT2001-2499,KGT,2001,2499,Montserrat,KG1-999,false,false
+KGU1-499,KGU,1,499,Navassa Islands,KG1-999,false,false
+KGV1-8200,KGV,1,8200,Puerto Rico,KG1-999,false,false
+KGW1-499,KGW,1,499,Saba,KG1-999,false,false
+KGW2001-2499,KGW,2001,2499,Saint Christopher (Saint Kitts). Nevis. and Anguilla,KG1-999,false,false
+KGW3001-3499,KGW,3001,3499,Saint Lucia,KG1-999,false,false
+KGW5001-5499,KGW,5001,5499,Saint Vincent and the Grenadines,KG1-999,false,false
+KGW7001-7499,KGW,7001,7499,Sint Eustatius,KG1-999,false,false
+KGW8001-8499,KGW,8001,8499,Sint Maarten,KG1-999,false,false
+KGX1-499,KGX,1,499,Trinidad and Tobago,KG1-999,false,false
+KGY1-499,KGY,1,499,Turks and Caicos Islands,KG1-999,false,false
+KGZ1-499,KGZ,1,499,Virgin Islands of the United States,KG1-999,false,false
 KH1-999,KH,1,999,Law of South America (General),K,false,false
+KHA1-9800,KHA,1,9800,Argentina,KH1-999,false,false
+KHC1-8200,KHC,1,8200,Bolivia,KH1-999,false,false
+KHD1-9900,KHD,1,9900,Brazil,KH1-999,false,false
+KHF1-9800,KHF,1,9800,Chile,KH1-999,false,false
+KHH1-9900,KHH,1,9900,Colombia,KH1-999,false,false
+KHK1-9990,KHK,1,9990,Ecuador,KH1-999,false,false
+KHL1-9000,KHL,1,9000,Falkland Islands,KH1-999,false,false
+KHM1-9000,KHM,1,9000,French Guiana,KH1-999,false,false
+KHN1-9000,KHN,1,9000,Guyana,KH1-999,false,false
+KHP1-9700,KHP,1,9700,Paraguay,KH1-999,false,false
+KHQ1-9800,KHQ,1,9800,Peru,KH1-999,false,false
+KHS1-9000,KHS,1,9000,Surinam,KH1-999,false,false
+KHU1-9800,KHU,1,9800,Uruguay,KH1-999,false,false
+KHW1-9900,KHW,1,9900,Venezuela,KH1-999,false,false
 KZ2-6795,KZ,2,6795,Law of nations,K,false,false
+KZ2-5.5,KZ,2,5.5,Bibliography,KZ2-6795,false,false
+KZ24-38,KZ,24,38,Societies. etc.,KZ2-6795,false,false
+KZ27-37,KZ,27,37,National,KZ24-38,false,false
+KZ(60)-62.5,KZ,60,62.5,Intergovernmental congresses and conferences,KZ2-6795,true,false
+KZ(63)-1152,KZ,63,1152,Sources. Fontes juris gentium,KZ2-6795,true,false
+KZ118-194,KZ,118,194,Treaties and other international agreements,KZ(63)-1152,false,false
+KZ119-165,KZ,119,165,To 1920,KZ118-194,false,false
+KZ170-173,KZ,170,173,1920,KZ118-194,false,false
+KZ176-182.5,KZ,176,182.5,Boundary treaties,KZ118-194,false,false
+KZ183-183.5,KZ,183,183.5,Treaties of arbitration. investigation. etc.,KZ118-194,false,false
+KZ184-194,KZ,184,194,Peace treaties,KZ118-194,false,false
+KZ199-218,KZ,199,218,Judicial decisions and arbitral awards. Law reports,KZ(63)-1152,false,false
+KZ221-1152,KZ,221,1152,By region or country,KZ(63)-1152,false,false
+KZ1165-1208,KZ,1165,1208,Trials,KZ2-6795,false,false
+KZ1168-1208,KZ,1168,1208,War crime trials,KZ1165-1208,false,false
+KZ1234-1236,KZ,1234,1236,Legal research. Legal bibliography,KZ2-6795,false,false
+KZ1249-1252,KZ,1249,1252,International law and other disciplines,KZ2-6795,false,false
+KZ1255-1273,KZ,1255,1273,Theory and principles,KZ2-6795,false,false
+KZ1267-1273,KZ,1267,1273,Domain of the law of nations,KZ1255-1273,false,false
+KZ1284-1285.5,KZ,1284,1285.5,Methodology,KZ2-6795,false,false
+KZ1287-1296,KZ,1287,1296,Codification of the law of nations,KZ2-6795,false,false
+KZ1298-1304,KZ,1298,1304,The law of treaties. System of treaty law,KZ2-6795,false,false
+KZ(1319)-(1327),KZ,1319,1327,International legal regimes,KZ2-6795,true,true
+KZ1329-3085,KZ,1329,3085,Early/Medieval development to ca. 1900. Ius Naturae et Gentium,KZ2-6795,false,false
+KZ1330-1339,KZ,1330,1339,Peace of Westphalia to the French Revolution (1648-1789),KZ1329-3085,false,false
+KZ1345-1369,KZ,1345,1369,French Revolution to the American Civil War (1789-1861),KZ1329-3085,false,false
+KZ1373-1387.2,KZ,1373,1387.2,American Civil War to the First Conference of the Hague (1861-1899),KZ1329-3085,false,false
+KZ2064-3085,KZ,2064,3085,Publicists. Writers on public international law,KZ1329-3085,false,false
+KZ3092-3405,KZ,3092,3405,20th century,KZ2-6795,false,false
+KZ3110-3405,KZ,3110,3405,Publicists. Writers on public international law,KZ3092-3405,false,false
+KZ3410,KZ,3410,3410,21st century,KZ2-6795,false,false
+KZ3670-3881,KZ,3670,3881,Objects of the law of nations. Territory and its different parts,KZ2-6795,false,false
+KZ3900-(5490),KZ,3900,5490,The international legal community and members,KZ2-6795,false,true
+KZ3910-(5490),KZ,3910,5490,Subjects of the law of nations,KZ3900-(5490),false,true
+KZ4002-4080,KZ,4002,4080,The state,KZ3910-(5490),false,false
+KZ4110,KZ,4110,4110,By region,KZ3910-(5490),false,false
+KZ4112-4820,KZ,4112,4820,By state,KZ3910-(5490),false,false
+KZ4850-(5490),KZ,4850,5490,Intergovernmental organizations. IGOs,KZ3910-(5490),false,true
+KZ4853-(4934),KZ,4853,4934,The League of Nations,KZ4850-(5490),false,true
+KZ(4935)-5275,KZ,4935,5275,The United Nations,KZ4850-(5490),true,false
+KZ(5330)-(5490),KZ,5330,5490,Regional organizations,KZ4850-(5490),true,true
+KZ5510-6299,KZ,5510,6299,International law of peace and peace enforcement,KZ2-6795,false,false
+KZ5586-5893,KZ,5586,5893,The system of collective security,KZ5510-6299,false,false
+KZ5615-5893,KZ,5615,5893,Arms control and disarmament regimes,KZ5586-5893,false,false
+KZ5637-5645,KZ,5637,5645,Conventional arms control,KZ5615-5893,false,false
+KZ5647-5686,KZ,5647,5686,Nuclear (Strategic) arms limitation,KZ5615-5893,false,false
+KZ5687-5788.5,KZ,5687,5788.5,Nuclear weapon free zones and zones of peace,KZ5615-5893,false,false
+KZ5834-5865,KZ,5834,5865,Other weapons of mass destruction,KZ5615-5893,false,false
+KZ5870-5893,KZ,5870,5893,Mutual and balanced reduction of armed forces,KZ5615-5893,false,false
+KZ5900-5967,KZ,5900,5967,Military pact systems for collective self-defense,KZ5586-5893,false,false
+KZ6009-6299,KZ,6009,6299,Pacific settlement of international disputes and conflict resolution,KZ5586-5893,false,false
+KZ6115-6299,KZ,6115,6299,Arbitration and adjudication,KZ6009-6299,false,false
+KZ6350-6785,KZ,6350,6785,Enforced settlement of international disputes,KZ2-6795,false,false
+KZ6360-6373,KZ,6360,6373,Non-military coercion,KZ6350-6785,false,false
+KZ6374-(6377),KZ,6374,6377,Threat of force,KZ6350-6785,false,true
+KZ6378-6795,KZ,6378,6795,Law of war and neutrality. Jus belli,KZ6350-6785,false,false
+KZ6427-6437,KZ,6427,6437,Warfare on land,KZ6378-6795,false,false
+KZ6440-6530,KZ,6440,6530,Humanitarian law,KZ6378-6795,false,false
+KZ6540-6660,KZ,6540,6660,Warfare on sea,KZ6378-6795,false,false
+KZ6665-6714,KZ,6665,6714,Air warfare,KZ6378-6795,false,false
+KZ6730-6785,KZ,6730,6785,The end of war. Armistice. Surrender. Postliminy,KZ6378-6795,false,false
+KZA1002-(4205),KZA,1002,4205,Law of the sea,KZ2-6795,false,true
+KZA1040-1065,KZA,1040,1065,Intergovernmental congresses and conferences,KZA1002-(4205),false,false
+KZA1118-1122,KZA,1118,1122,Treaties and other international agreements,KZA1002-(4205),false,false
+KZA1340-1417,KZA,1340,1417,Concepts and principles,KZA1002-(4205),false,false
+KZA1340,KZA,1340,1340,Mare clausum doctrine,KZA1340-1417,false,false
+KZA1348-1405,KZA,1348,1405,Mare liberum doctrine,KZA1340-1417,false,false
+KZA1430-1690,KZA,1430,1690,Maritime boundaries,KZA1002-(4205),false,false
+KZA1630-1664,KZA,1630,1664,Continental shelf,KZA1430-1690,false,false
+KZA(3481)-(3900),KZA,3481,3900,Marine resources conservation and development,KZA1002-(4205),true,true
+KZA(3891)-(3900),KZA,3891,3900,High-seas fisheries and fisheries regimes,KZA(3481)-(3900),true,true
+KZA4130-(4205),KZA,4130,4205,Public order of the oceans,KZA1002-(4205),false,true
+KZD1002-6715,KZD,1002,6715,Space law. Law of outer space,KZ2-6795,false,false
+KZD1040-1065,KZD,1040,1065,Intergovernmental congresses and conferences,KZD1002-6715,false,false
+KZD1118-1122,KZD,1118,1122,Treaties and other international agreements,KZD1002-6715,false,false
+KZD1340-1400,KZD,1340,1400,Concepts and principles. Theory,KZD1002-6715,false,false
+KZD1390-1400,KZD,1390,1400,Regulated use theory,KZD1340-1400,false,false
+KZD1410,KZD,1410,1410,The source of the law of space,KZD1002-6715,false,false
+KZD1420-1455,KZD,1420,1455,Boundaries,KZD1002-6715,false,false
+KZD3489-4406,KZD,3489,4406,Peaceful uses of outer space,KZD1002-6715,false,false
+KZD3489.5-3608,KZD,3489.5,3608,Space resources,KZD3489-4406,false,false
+KZD4030-4326,KZD,4030,4326,Public order in space and outer space,KZD3489-4406,false,false
+KZD4080-4210,KZD,4080,4210,Space flight,KZD4030-4326,false,false
+KZD(4301)-4310,KZD,4301,4310,Space communication,KZD4030-4326,true,false
+KZD4320.2-4326,KZD,4320.2,4326,Rescue operations in outer space,KZD3489-4406,false,false
+KZD4440-4406,KZD,4440,4406,Liability for accidents,KZD3489-4406,false,false
+KZD5614-6715,KZD,5614,6715,Un-peaceful uses of outer space,KZD1002-6715,false,false
+KZD5620-5622.2,KZD,5620,5622.2,Treaties and other international agreements,KZD5614-6715,false,false
+KZD5648-5680.2,KZD,5648,5680.2,Disarmament and demilitarization regimes in outer space,KZD5614-6715,false,false
 L,L,,,Education,,false,false
 L7-991,L,7,991,Education (General),L,false,false
 LA5-2396,LA,5,2396,History of education,L,false,false
