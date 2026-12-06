@@ -816,24 +816,1149 @@ D900-2009,D,900,2009,Europe (General),D1-2027,false,false
 D901-980,D,901,980,Description and travel,D900-2009,false,false
 D1050-2027,D,1050,2027,History,D1-2027,false,false
 DA1-995,DA,1,995,History of Great Britain,D,false,false
+DA10-18.2,DA,10,18.2,British Empire. Commonwealth of Nations. The Commonwealth,DA1-995,false,false
+DA20-690,DA,20,690,England,DA1-995,false,false
+DA20-27.5,DA,20,27.5,General,DA20-690,false,false
+DA28-592,DA,28,592,History,DA20-690,false,false
+DA28-35,DA,28,35,General,DA28-592,false,false
+DA40-89.6,DA,40,89.6,Political. military. naval. and Air Force history. Foreign relations,DA28-592,false,false
+DA90-125,DA,90,125,Antiquities. Social life and customs. Ethnography,DA28-592,false,false
+DA129-592,DA,129,592,By period,DA28-592,false,false
+DA129-260,DA,129,260,Early and medieval to 1485,DA129-592,false,false
+DA140-199,DA,140,199,Celts. Romans. Saxons. Danes. Normans,DA129-260,false,false
+DA200-260,DA,200,260,1154-1485. Angevins. Plantagenets. Lancaster-York,DA129-260,false,false
+DA300-592,DA,300,592,Modern. 1485-,DA129-592,false,false
+DA310-360,DA,310,360,Tudors. 1485-1603,DA300-592,false,false
+DA350-360,DA,350,360,Elizabeth I. 1558-1603. Elizabethan age,DA310-360,false,false
+DA385-398,DA,385,398,Early Stuarts. 1603-1642,DA300-592,false,false
+DA400-429,DA,400,429,Civil War and Commonwealth. 1642-1660,DA300-592,false,false
+DA430-463,DA,430,463,Later Stuarts,DA300-592,false,false
+DA498-503,DA,498,503,1714-1760,DA300-592,false,false
+DA505-522,DA,505,522,George III. 1760-1820,DA300-592,false,false
+DA550-565,DA,550,565,Victorian era. 1837-1901,DA300-592,false,false
+DA566-592,DA,566,592,20th century,DA300-592,false,false
+DA600-667,DA,600,667,Description and travel. Guidebooks,DA20-690,false,false
+DA670-690,DA,670,690,Local history and description,DA20-690,false,false
+DA670,DA,670,670,Counties. regions. etc.. A-Z,DA670-690,false,false
+DA675-689,DA,675,689,London,DA670-690,false,false
+DA690,DA,690,690,Other cities. towns. etc.. A-Z,DA670-690,false,false
+DA700-745,DA,700,745,Wales,DA1-995,false,false
+DA700-713,DA,700,713,General,DA700-745,false,false
+DA714-722.1,DA,714,722.1,History,DA700-745,false,false
+DA725-738,DA,725,738,Description and travel,DA700-745,false,false
+DA740-745,DA,740,745,Local history and description,DA700-745,false,false
+DA750-890,DA,750,890,Scotland,DA1-995,false,false
+DA750-757.7,DA,750,757.7,General,DA750-890,false,false
+DA757.9-826,DA,757.9,826,History,DA750-890,false,false
+DA757.9-763,DA,757.9,763,General,DA757.9-826,false,false
+DA765-774.5,DA,765,774.5,Political and military history. Antiquities. etc.,DA757.9-826,false,false
+DA774.8-826,DA,774.8,826,By period,DA757.9-826,false,false
+DA777-790,DA,777,790,Early and medieval to 1603,DA774.8-826,false,false
+DA783.2-783.45,DA,783.2,783.45,War of Independence. 1285-1371,DA777-790,false,false
+DA783.5-790,DA,783.5,790,Stuarts. 1371-1603,DA777-790,false,false
+DA800-814.5,DA,800,814.5,1603-1707/1745,DA774.8-826,false,false
+DA807,DA,807,807,The Union. 1707,DA800-814.5,false,false
+DA813-814.5,DA,813,814.5,1707-1745. Jacobite movements,DA800-814.5,false,false
+DA815-826,DA,815,826,19th-20th centuries,DA774.8-826,false,false
+DA850-878,DA,850,878,Description and travel,DA750-890,false,false
+DA880-890,DA,880,890,Local history and description,DA750-890,false,false
+DA900-995,DA,900,995,Ireland,DA1-995,false,false
+DA900-908.7,DA,900,908.7,General,DA900-995,false,false
+DA909-965,DA,909,965,History,DA900-995,false,false
+DA909-916.8,DA,909,916.8,General,DA909-965,false,false
+DA920-927,DA,920,927,Antiquities. Social life and customs. Ethnography,DA909-965,false,false
+DA930-965,DA,930,965,By period,DA909-965,false,false
+DA930-937.5,DA,930,937.5,Early and medieval to 1603,DA930-965,false,false
+DA933.3,DA,933.3,933.3,English conquest. 1154-1189,DA930-937.5,false,false
+DA938-966.2,DA,938,966.2,Modern. 1603-,DA930-965,false,false
+DA949.5,DA,949.5,949.5,The Union. 1800,DA938-966.2,false,false
+DA949.7-965,DA,949.7,965,19th-20th centuries. Irish question,DA938-966.2,false,false
+DA963,DA,963,963,1922- . Republic of Ireland. Irish Free State,DA949.7-965,false,false
+DA966-966.2,DA,966,966.2,21st century,DA938-966.2,false,false
+DA969-988,DA,969,988,Description and travel,DA900-995,false,false
+DA990-995,DA,990,995,Local history and description,DA900-995,false,false
+DA990.U45-U46,DA,990,990,Northern Ireland (Ulster),DA990-995,false,false
 DAW1001-1051,DAW,1001,1051,History of Central Europe,D,false,false
+DAW1001-1028,DAW,1001,1028,General,DAW1001-1051,false,false
+DAW1031-1051,DAW,1031,1051,History,DAW1001-1051,false,false
 DB1-3150,DB,1,3150,History of Austria. Liechtenstein. Hungary. Czechoslovakia,D,false,false
+DB1-879,DB,1,879,Austria. Austro-Hungarian Empire,DB1-3150,false,false
+DB1-20.5,DB,1,20.5,General,DB1-879,false,false
+DB21-27.5,DB,21,27.5,Description and travel,DB1-879,false,false
+DB29-34.5,DB,29,34.5,Antiquities. Social life and customs. Ethnography,DB1-879,false,false
+DB35-99.2,DB,35,99.2,History,DB1-879,false,false
+DB35-40.5,DB,35,40.5,General,DB35-99.2,false,false
+DB42-49,DB,42,49,Military. naval. and political history. Foreign relations,DB35-99.2,false,false
+DB51-99.2,DB,51,99.2,By period,DB35-99.2,false,false
+DB51-64,DB,51,64,Early and medieval to 1521,DB51-99.2,false,false
+DB60-64,DB,60,64,Wars with the Turks,DB51-64,false,false
+DB65-99.2,DB,65,99.2,1521-,DB51-99.2,false,false
+DB65.2-65.9,DB,65.2,65.9,1521-1648,DB65-99.2,false,false
+DB66-69.5,DB,66,69.5,1648-1740,DB65-99.2,false,false
+DB69.7-77,DB,69.7,77,1740-1815,DB65-99.2,false,false
+DB80-99.2,DB,80,99.2,19th-20th centuries,DB65-99.2,false,false
+DB83,DB,83,83,Revolution. 1848,DB80-99.2,false,false
+DB96-99.2,DB,96,99.2,Republic. 1918-,DB80-99.2,false,false
+DB99-99.1,DB,99,99.1,1938-1955. German annexation. Allied occupation,DB96-99.2,false,false
+DB99.2,DB,99.2,99.2,1955-,DB96-99.2,false,false
+DB101-879,DB,101,879,Local history and description,DB1-879,false,false
+DB101-785,DB,101,785,Provinces. regions. etc.,DB101-879,false,false
+DB841-860,DB,841,860,Vienna,DB101-879,false,false
+DB879,DB,879,879,Other cities. towns. etc.. A-Z,DB101-879,false,false
+DB881-898,DB,881,898,Liechtenstein,DB1-3150,false,false
+DB901-999,DB,901,999,Hungary,DB1-3150,false,false
+DB901-906.7,DB,901,906.7,General,DB901-999,false,false
+DB906.9-920.5,DB,906.9,920.5,Description and travel. Antiquities. Ethnography,DB901-999,false,false
+DB921-958.6,DB,921,958.6,History,DB901-999,false,false
+DB927-958.6,DB,927,958.6,By period,DB921-958.6,false,false
+DB927-932.9,DB,927,932.9,Early to 1792,DB927-958.6,false,false
+DB929-929.8,DB,929,929.8,Árpád dynasty. 896-1301,DB927-932.9,false,false
+DB929.95-931.9,DB,929.95,931.9,Elective kings. 1301-1526,DB927-932.9,false,false
+DB932.95-945,DB,932.95,945,1792-1918. 19th century,DB927-958.6,false,false
+DB934.5-939.5,DB,934.5,939.5,Revolution of 1848-1849,DB932.95-945,false,false
+DB940-945,DB,940,945,1849-1918,DB932.95-945,false,false
+DB946-958.6,DB,946,958.6,20th century,DB927-958.6,false,false
+DB955-955.8,DB,955,955.8,1918-1945. Revolution of 1919-1920,DB946-958.6,false,false
+DB955.9-957.5,DB,955.9,957.5,1945-1989. Revolution of 1956,DB946-958.6,false,false
+DB957.9-958.6,DB,957.9,958.6,1989-,DB946-958.6,false,false
+DB974.9-999,DB,974.9,999,Local history and description,DB901-999,false,false
+DB974.9-975,DB,974.9,975,Counties. regions. etc.,DB974.9-999,false,false
+DB981-997,DB,981,997,Budapest,DB974.9-999,false,false
+DB2000-3150,DB,2000,3150,Czechoslovakia,DB1-3150,false,false
+DB2000-2035,DB,2000,2035,General. Description and travel. Antiquities. Social life and customs,DB2000-3150,false,false
+DB2040-2043,DB,2040,2043,Ethnography,DB2000-3150,false,false
+DB2044-2247,DB,2044,2247,History,DB2000-3150,false,false
+DB2080-2247,DB,2080,2247,By period,DB2044-2247,false,false
+DB2080-2133,DB,2080,2133,Early and medieval to 1526,DB2080-2247,false,false
+DB2135-2182,DB,2135,2182,Hapsburg rule. 1526-1918,DB2080-2247,false,false
+DB2185-2241,DB,2185,2241,Czechoslovak Republic. 1918-1992,DB2080-2247,false,false
+DB2242-2247,DB,2242,2247,1993- . Independent Czech Republic,DB2080-2247,false,false
+DB2300-2650,DB,2300,2650,Local history and description of Czech lands,DB2000-3150,false,false
+DB2300-2421,DB,2300,2421,Moravia,DB2300-2650,false,false
+DB2600-2649,DB,2600,2649,Prague (Praha),DB2300-2650,false,false
+DB2700-3150,DB,2700,3150,Slovakia,DB2000-3150,false,false
+DB3100-3139,DB,3100,3139,Bratislava (Pressburg),DB2700-3150,false,false
 DC1-947,DC,1,947,History of France. Andorra. Monaco,D,false,false
+DC1-20.5,DC,1,20.5,General,DC1-947,false,false
+DC21-29.3,DC,21,29.3,Description and travel,DC1-947,false,false
+DC30-34.5,DC,30,34.5,Antiquities. Social life and customs. Ethnography,DC1-947,false,false
+DC35-424,DC,35,424,History,DC1-947,false,false
+DC35-41,DC,35,41,General,DC35-424,false,false
+DC44-59.8,DC,44,59.8,Military. naval. and political history. Foreign relations,DC35-424,false,false
+DC60-424,DC,60,424,By period,DC35-424,false,false
+DC60-109,DC,60,109,Early and medieval to 1515,DC60-424,false,false
+DC62-64,DC,62,64,Gauls. Celts. Franks,DC60-109,false,false
+DC64.7-94,DC,64.7,94,476-1328. Merovingians. Carlovingians. Capetians,DC60-109,false,false
+DC95-109,DC,95,109,1328-1515,DC60-109,false,false
+DC96-101.7,DC,96,101.7,Hundred Years’ War. 1339-1453,DC95-109,false,false
+DC101.9-109,DC,101.9,109,15th century. Jeanne d’Arc. Saint,DC95-109,false,false
+DC110-433,DC,110,433,Modern. 1515-,DC60-424,false,false
+DC111-120,DC,111,120,1515-1589. 16th century,DC110-433,false,false
+DC118,DC,118,118,Massacre of St. Bartholomew. 1572,DC111-120,false,false
+DC120.8-130,DC,120.8,130,1589-1715. Henri IV. Louis XIII. Louis XIV,DC110-433,false,false
+DC131-138,DC,131,138,1715-1789. 18th century. Louis XV. Louis XVI,DC110-433,false,false
+DC139-249,DC,139,249,Revolutionary and Napoleonic period. 1789-1815,DC110-433,false,false
+DC251-354.9,DC,251,354.9,19th century,DC110-433,false,false
+DC256-260,DC,256,260,Restoration. 1815-1830,DC251-354.9,false,false
+DC261-269,DC,261,269,July Revolution of 1830. July Monarchy. 1830-1848,DC251-354.9,false,false
+DC270-274.5,DC,270,274.5,February Revolution and Second Republic,DC251-354.9,false,false
+DC275-280.5,DC,275,280.5,Second Empire. 1852-1870,DC251-354.9,false,false
+DC281-326.5,DC,281,326.5,Franco-German or Franco-Prussian War. 1870-1871,DC251-354.9,false,false
+DC330-354.9,DC,330,354.9,Later 19th century,DC251-354.9,false,false
+DC361-424,DC,361,424,20th century,DC110-433,false,false
+DC397,DC,397,397,1940-1946,DC361-424,false,false
+DC398-409,DC,398,409,Fourth Republic. 1947-1958,DC361-424,false,false
+DC411-424,DC,411,424,Fifth Republic. 1958-,DC361-424,false,false
+DC425-433,DC,425,433,21st century,DC110-433,false,false
+DC600-801,DC,600,801,Local history and description,DC1-947,false,false
+DC601.1-609.83,DC,601.1,609.83,North. East. etc. France,DC600-801,false,false
+DC611,DC,611,611,Regions. provinces. departments. etc.. A-Z,DC600-801,false,false
+DC701-790,DC,701,790,Paris,DC600-801,false,false
+DC801,DC,801,801,Other cities. towns. etc.. A-Z,DC600-801,false,false
+DC921-930,DC,921,930,Andorra,DC1-947,false,false
+DC941-947,DC,941,947,Monaco,DC1-947,false,false
 DD1-(905),DD,1,905,History of Germany,D,false,true
+DD1-21,DD,1,21,General,DD1-(905),false,false
+DD21.5-43,DD,21.5,43,Description and travel,DD1-(905),false,false
+DD51-78,DD,51,78,Antiquities. Social life and customs. Ethnography,DD1-(905),false,false
+DD84-257.4,DD,84,257.4,History,DD1-(905),false,false
+DD84-96,DD,84,96,General,DD84-257.4,false,false
+DD99-120,DD,99,120,Military. naval. and political history. Foreign relations,DD84-257.4,false,false
+DD121-257.4,DD,121,257.4,By period,DD84-257.4,false,false
+DD121-124,DD,121,124,Earliest to 481,DD121-257.4,false,false
+DD125-174.6,DD,125,174.6,Early and medieval to 1519,DD121-257.4,false,false
+DD126-155,DD,126,155,Medieval Empire. 481-1273,DD125-174.6,false,false
+DD127-135,DD,127,135,481-918. Merovingians. Carolingians,DD126-155,false,false
+DD136-144,DD,136,144,919-1125. Houses of Saxony and Franconia,DD126-155,false,false
+DD145-155,DD,145,155,1125-1273. Hohenstaufen period,DD126-155,false,false
+DD156-174.6,DD,156,174.6,1273-1519. Houses of Habsburg and Luxemburg,DD125-174.6,false,false
+DD175-257.4,DD,175,257.4,Modern. 1519-,DD121-257.4,false,false
+DD176-189,DD,176,189,1519-1648. Reformation and Counter-reformation,DD175-257.4,false,false
+DD181-183,DD,181,183,Peasants’ War. 1524-1525,DD176-189,false,false
+DD184-184.7,DD,184,184.7,Schmalkaldic League and War. 1530-1547,DD176-189,false,false
+DD189,DD,189,189,Period of Thirty Years’ War. 1618-1648,DD176-189,false,false
+DD190-199,DD,190,199,1648-1815. 18th century. French Revolutionary and Napoleonic period,DD175-257.4,false,false
+DD201-257.4,DD,201,257.4,19th-20th centuries,DD175-257.4,false,false
+DD206-216,DD,206,216,1815-1871,DD201-257.4,false,false
+DD217-231,DD,217,231,New Empire. 1871-1918,DD201-257.4,false,false
+DD228.8,DD,228.8,228.8,Period of World War I. 1914-1918,DD217-231,false,false
+DD233-257.4,DD,233,257.4,Revolution and Republic. 1918-,DD201-257.4,false,false
+DD253-256.8,DD,253,256.8,Hitler. 1933-1945. National socialism,DD233-257.4,false,false
+DD(256),DD,256,256,Period of World War II. 1939-1945,DD253-256.8,true,true
+DD257-257.4,DD,257,257.4,Period of Allied occupation. 1945-,DD201-257.4,false,false
+DD258-262,DD,258,262,West Germany,DD1-(905),false,false
+DD280-289.5,DD,280,289.5,East Germany,DD1-(905),false,false
+DD301-454,DD,301,454,Prussia,DD1-(905),false,false
+DD301-312,DD,301,312,General,DD301-454,false,false
+DD314-320,DD,314,320,Description and travel,DD301-454,false,false
+DD325-339,DD,325,339,Antiquities. Social life and customs. Ethnography,DD301-454,false,false
+DD341-454,DD,341,454,History,DD301-454,false,false
+DD701-901,DD,701,901,Local history and description,DD1-(905),false,false
+DD701-788,DD,701,788,North and Central. Northeast. etc. Germany,DD701-901,false,false
+DD801,DD,801,801,States. provinces. regions. etc.. A-Z,DD701-901,false,false
+DD851-900,DD,851,900,Berlin,DD701-901,false,false
+DD900.2-900.76,DD,900.2,900.76,Bonn,DD701-901,false,false
+DD901,DD,901,901,Other cities. towns. etc.. A-Z,DD701-901,false,false
 DE1-100,DE,1,100,History of the Greco-Roman world,D,false,false
+DE1-15.5,DE,1,15.5,General,DE1-100,false,false
+DE23-31,DE,23,31,Geography,DE1-100,false,false
+DE46-73.2,DE,46,73.2,Antiquities. Civilization. Culture. Ethnography,DE1-100,false,false
+DE80-100,DE,80,100,History,DE1-100,false,false
 DF10-951,DF,10,951,History of Greece,D,false,false
+DF10-289,DF,10,289,Ancient Greece,DF10-951,false,false
+DF10-16,DF,10,16,General,DF10-289,false,false
+DF27-41,DF,27,41,Geography. Travel,DF10-289,false,false
+DF75-136,DF,75,136,Antiquities. Civilization. Culture. Ethnography,DF10-289,false,false
+DF207-241,DF,207,241,History,DF10-289,false,false
+DF207-218,DF,207,218,General,DF207-241,false,false
+DF220-241,DF,220,241,By period,DF207-241,false,false
+DF220-221,DF,220,221,Bronze Age. Minoan. and Mycenaean ages,DF220-241,false,false
+DF221.2-224,DF,221.2,224,ca. 1125-500 B.C. Age of Tyrants,DF220-241,false,false
+DF225-226,DF,225,226,Persian wars. 499-479 B.C.,DF220-241,false,false
+DF227-228,DF,227,228,Athenian supremacy. Age of Pericles. 479-431 B.C.,DF220-241,false,false
+DF229-230,DF,229,230,Peloponnesian War. 431-404 B.C.,DF220-241,false,false
+DF230.9-231.9,DF,230.9,231.9,Spartan and Theban supremacies. 404-362 B.C.,DF220-241,false,false
+DF232.5-233.8,DF,232.5,233.8,Macedonian epoch. Age of Philip. 359-336 B.C.,DF220-241,false,false
+DF234-234.9,DF,234,234.9,Alexander the Great. 336-323 B.C.,DF220-241,false,false
+DF235-238.9,DF,235,238.9,Hellenistic period. 323-146.B.C.,DF220-241,false,false
+DF239-241,DF,239,241,Roman epoch. 140 B.C.-323/476 A.D.,DF220-241,false,false
+DF251-289,DF,251,289,Local history and description,DF10-289,false,false
+DF501-649,DF,501,649,Medieval Greece. Byzantine Empire. 323-1453,DF10-951,false,false
+DF501-518,DF,501,518,General,DF501-649,false,false
+DF520-542.4,DF,520,542.4,Antiquities. Social life and customs. Ethnography,DF501-649,false,false
+DF545-548,DF,545,548,Military history. Political history. Empire and papacy,DF501-649,false,false
+DF550-649,DF,550,649,History,DF501-649,false,false
+DF550-552.8,DF,550,552.8,General,DF550-649,false,false
+DF553-599.5,DF,553,599.5,Eastern Empire. 323/476-1057. Constantine the Great,DF550-649,false,false
+DF599.8-649,DF,599.8,649,1057-1453,DF550-649,false,false
+DF610-629,DF,610,629,1204-1261. Latin Empire,DF599.8-649,false,false
+DF630-649,DF,630,649,1261-1453. Palaeologi,DF599.8-649,false,false
+DF645-649,DF,645,649,1453. Fall of Constantinople,DF630-649,false,false
+DF701-951,DF,701,951,Modern Greece,DF10-951,false,false
+DF701-720,DF,701,720,General,DF701-951,false,false
+DF720.5-728,DF,720.5,728,Description and travel,DF701-951,false,false
+DF741-748,DF,741,748,Social life and customs. Ethnography,DF701-951,false,false
+DF750-854.32,DF,750,854.32,History,DF701-951,false,false
+DF750-760,DF,750,760,General,DF750-854.32,false,false
+DF765-787,DF,765,787,Military. naval. and political history. Foreign relations,DF750-854.32,false,false
+DF801-854.32,DF,801,854.32,By period,DF750-854.32,false,false
+DF801-801.9,DF,801,801.9,Turkish rule. 1453-1821,DF801-854.32,false,false
+DF802-832,DF,802,832,1821-1913,DF801-854.32,false,false
+DF804-815,DF,804,815,War of Independence. 1821-1829,DF802-832,false,false
+DF816-818,DF,816,818,Kapodistrias. 1827-1831,DF802-832,false,false
+DF833-854.32,DF,833,854.32,20th century,DF801-854.32,false,false
+DF848,DF,848,848,Republic. 1924-1935,DF833-854.32,false,false
+DF895-951,DF,895,951,Local history and description,DF10-951,false,false
+DF901,DF,901,901,Regions. provinces. islands. etc.. A-Z,DF895-951,false,false
+DF901.C78-C88,DF,901,901,Crete,DF901,false,false
+DF915-936,DF,915,936,Athens,DF895-951,false,false
+DF951,DF,951,951,Other cities. towns. etc.. A-Z,DF895-951,false,false
 DG11-999,DG,11,999,History of Italy. Malta,D,false,false
+DG11-365,DG,11,365,Ancient Italy. Rome to 476,DG11-999,false,false
+DG11-16,DG,11,16,General,DG11-365,false,false
+DG27-41,DG,27,41,Geography. Description and travel,DG11-365,false,false
+DG51-70,DG,51,70,Local history and description,DG11-365,false,false
+DG51-55,DG,51,55,Regions in Italy. A-Z,DG51-70,false,false
+DG59,DG,59,59,Regions outside of Italy. A-Z,DG51-70,false,false
+DG61-69,DG,61,69,Rome (City) to 476,DG51-70,false,false
+DG70,DG,70,70,Other cities. towns. etc.. A-Z,DG51-70,false,false
+DG75-190,DG,75,190,Antiquities. Civilization. Culture. Ethnography,DG11-365,false,false
+DG201-365,DG,201,365,History,DG11-365,false,false
+DG201-215,DG,201,215,General,DG201-365,false,false
+DG221-365,DG,221,365,By period,DG201-365,false,false
+DG221-225,DG,221,225,Pre-Roman Italy. Etruria. Etruscans,DG221-365,false,false
+DG231-269,DG,231,269,Kings and Republic. 753-27 B.C.,DG221-365,false,false
+DG233-233.9,DG,233,233.9,Foundations and kings. 753-510,DG231-269,false,false
+DG235-269,DG,235,269,Republic. 509-27,DG231-269,false,false
+DG237-238,DG,237,238,Subjection of Italy. 343-290,DG235-269,false,false
+DG241-253,DG,241,253,Conquest of Mediterranean world. 264-133,DG235-269,false,false
+DG242-249.4,DG,242,249.4,First and Second Punic Wars. Illyrian wars. 264-201,DG241-253,false,false
+DG250-253,DG,250,253,Wars in the East and in the West. 200-133,DG241-253,false,false
+DG253.5-269,DG,253.5,269,Fall of the Republic and establishment of the Empire. 133-27,DG235-269,false,false
+DG256-260,DG,256,260,Period of Marius and Sulla (Pompey). 111-78,DG253.5-269,false,false
+DG261-267,DG,261,267,Julius Caesar. First Triumvirate. 60,DG253.5-269,false,false
+DG268-269,DG,268,269,Second Triumvirate. 43-31,DG253.5-269,false,false
+DG269.5-365,DG,269.5,365,Empire. 27 B.C. - 476 A.D.,DG221-365,false,false
+DG269.5-274.3,DG,269.5,274.3,General,DG269.5-365,false,false
+DG275-309.3,DG,275,309.3,Constitutional Empire. 27 B.C. - 284 A.D.,DG269.5-365,false,false
+DG310-365,DG,310,365,284-476. Decline and fall,DG269.5-365,false,false
+DG401-583.8,DG,401,583.8,Medieval and modern Italy. 476-,DG11-999,false,false
+DG401-421,DG,401,421,General,DG401-583.8,false,false
+DG421.5-430.2,DG,421.5,430.2,Description and travel,DG401-583.8,false,false
+DG431-457,DG,431,457,Antiquities. Social life and customs. Ethnography,DG401-583.8,false,false
+DG461-583.8,DG,461,583.8,History,DG401-583.8,false,false
+DG461-473,DG,461,473,General,DG461-583.8,false,false
+DG480-499,DG,480,499,Military. naval. and political history. Foreign relations,DG461-583.8,false,false
+DG500-583.8,DG,500,583.8,By period,DG461-583.8,false,false
+DG500-537.8,DG,500,537.8,Medieval. 476-1492,DG500-583.8,false,false
+DG503-529,DG,503,529,476-1268,DG500-537.8,false,false
+DG506-514.7,DG,506,514.7,489-774. Gothic and Lombard kingdoms. Byzantine exarchate. 553-568,DG503-529,false,false
+DG515-529,DG,515,529,774-1268. Frankish and German emperors,DG503-529,false,false
+DG530-537.8,DG,530,537.8,1268-1492,DG500-537.8,false,false
+DG532-537.8,DG,532,537.8,Renaissance,DG530-537.8,false,false
+DG538-583.8,DG,538,583.8,Modern. 1492-,DG500-583.8,false,false
+DG539-545.8,DG,539,545.8,16th-18th centuries,DG538-583.8,false,false
+DG546-549,DG,546,549,1792-1815. Napoleonic period,DG538-583.8,false,false
+DG548-549,DG,548,549,Kingdom of Italy,DG546-549,false,false
+DG550.5-564,DG,550.5,564,19th century,DG538-583.8,false,false
+DG552-554.5,DG,552,554.5,1848-1871. Risorgimento,DG550.5-564,false,false
+DG553-553.5,DG,553,553.5,1848-1849. Austro-Sardinian War,DG552-554.5,false,false
+DG555-575,DG,555,575,1871-1947. United Italy (Monarchy),DG538-583.8,false,false
+DG571-572,DG,571,572,1919-1945. Fascism,DG555-575,false,false
+DG576-583.8,DG,576,583.8,1948- . Republic,DG538-583.8,false,false
+DG600-684.72,DG,600,684.72,Northern Italy,DG11-999,false,false
+DG600-609,DG,600,609,General,DG600-684.72,false,false
+DG610-618.78,DG,610,618.78,Piedmont. Savoy,DG600-684.72,false,false
+DG631-645,DG,631,645,Genoa,DG600-684.72,false,false
+DG651-664.5,DG,651,664.5,Milan. Lombardy,DG600-684.72,false,false
+DG670-684.72,DG,670,684.72,Venice,DG600-684.72,false,false
+DG691-817.3,DG,691,817.3,Central Italy,DG11-999,false,false
+DG691-694,DG,691,694,General,DG691-817.3,false,false
+DG731-759.3,DG,731,759.3,Tuscany. Florence,DG691-817.3,false,false
+DG791-800,DG,791,800,Papal States (States of the Church). Holy See. Vatican City,DG691-817.3,false,false
+DG803-817.3,DG,803,817.3,Rome (Modern city),DG691-817.3,false,false
+DG819-875,DG,819,875,Southern Italy,DG11-999,false,false
+DG819-829,DG,819,829,General,DG819-875,false,false
+DG831,DG,831,831,Sicily and Malta,DG819-875,false,false
+DG840-857.5,DG,840,857.5,Naples. Kingdom of the Two Sicilies,DG819-875,false,false
+DG861-875,DG,861,875,Sicily,DG819-875,false,false
+DG975,DG,975,975,Other cities (non-metropolitan). provinces. etc.. A-Z,DG11-999,false,false
+DG987-999,DG,987,999,Malta. Maltese Islands,DG11-999,false,false
 DH1-925,DH,1,925,History of Low Countries. Benelux Countries,D,false,false
+DH1-23,DH,1,23,General,DH1-925,false,false
+DH31-40,DH,31,40,Description and travel,DH1-925,false,false
+DH51-92,DH,51,92,Antiquities. Social life and customs. Ethnography,DH1-925,false,false
+DH95-207,DH,95,207,History,DH1-925,false,false
+DH95-109,DH,95,109,General,DH95-207,false,false
+DH113-137,DH,113,137,Military. naval. and political history. Foreign relations,DH95-207,false,false
+DH141-207,DH,141,207,By period,DH95-207,false,false
+DH141-162,DH,141,162,Early and medieval to 1384,DH141-207,false,false
+DH171-184,DH,171,184,1384-1555. House of Burgundy,DH141-207,false,false
+DH185-207,DH,185,207,Wars of Independence. 1555-1648,DH141-207,false,false
+DH401-811,DH,401,811,Belgium,DH1-925,false,false
+DH401-430,DH,401,430,General,DH401-811,false,false
+DH431-435,DH,431,435,Description and travel,DH401-811,false,false
+DH451-492,DH,451,492,Antiquities. Social life and customs. Ethnography,DH401-811,false,false
+DH503-694,DH,503,694,History,DH401-811,false,false
+DH503-527,DH,503,527,General,DH503-694,false,false
+DH540-569,DH,540,569,Military. naval. and political history. Foreign relations,DH503-694,false,false
+DH571-694,DH,571,694,By period,DH503-694,false,false
+DH571-584,DH,571,584,Early and medieval to 1555,DH571-694,false,false
+DH585-619,DH,585,619,1555-1794. Spanish and Austrian rule,DH571-694,false,false
+DH611-619,DH,611,619,1714-1794. Austrian Netherlands,DH585-619,false,false
+DH620-676,DH,620,676,1794-1909,DH571-694,false,false
+DH631,DH,631,631,French rule. 1794-1813,DH620-676,false,false
+DH650-652,DH,650,652,Revolution of 1830,DH620-676,false,false
+DH677-694,DH,677,694,20th century,DH571-694,false,false
+DH801-811,DH,801,811,Local history and description,DH401-811,false,false
+DH801,DH,801,801,Provinces. regions. etc.. A-Z,DH801-811,false,false
+DH802-809.95,DH,802,809.95,Brussels,DH801-811,false,false
+DH811,DH,811,811,Other cities. towns. etc.. A-Z,DH801-811,false,false
+DH901-925,DH,901,925,Luxembourg,DH1-925,false,false
 DJ1-(500),DJ,1,500,History of Netherlands (Holland),D,false,true
+DJ1-30,DJ,1,30,General,DJ1-(500),false,false
+DJ33-41,DJ,33,41,Description and travel,DJ1-(500),false,false
+DJ51-92,DJ,51,92,Antiquities. Social life and customs. Ethnography,DJ1-(500),false,false
+DJ95-292,DJ,95,292,History,DJ1-(500),false,false
+DJ95-116,DJ,95,116,General,DJ95-292,false,false
+DJ124-150,DJ,124,150,Military. naval. and political history. etc. Foreign relations,DJ95-292,false,false
+DJ151-292,DJ,151,292,By period,DJ95-292,false,false
+DJ151-152,DJ,151,152,Early and medieval to 1555,DJ151-292,false,false
+DJ154-210,DJ,154,210,1555-1795. United provinces,DJ151-292,false,false
+DJ180-182,DJ,180,182,Anglo-Dutch wars. 1652-1667,DJ154-210,false,false
+DJ190-191,DJ,190,191,War with France. 1672-1678,DJ154-210,false,false
+DJ193,DJ,193,193,Anglo-Dutch War. 1672-1674,DJ154-210,false,false
+DJ196-199.2,DJ,196,199.2,Stadtholders. 1702-1747,DJ154-210,false,false
+DJ205-206,DJ,205,206,Anglo-Dutch War. 1780-1784,DJ154-210,false,false
+DJ208-209,DJ,208,209,War with France. 1793-1795,DJ154-210,false,false
+DJ211,DJ,211,211,1795-1806. Batavian Republic,DJ151-292,false,false
+DJ215-292,DJ,215,292,19th-20th centuries,DJ151-292,false,false
+DJ401-411,DJ,401,411,Local history and description,DJ1-(500),false,false
+DJ411.A5-A59,DJ,411,411,Amsterdam,DJ401-411,false,false
 DJK1-77,DJK,1,77,History of Eastern Europe (General),D,false,false
+DJK26-28,DJK,26,28,Ethnography,DJK1-77,false,false
+DJK27,DJK,27,27,Slavic peoples (General),DJK26-28,false,false
+DJK30-51,DJK,30,51,History,DJK1-77,false,false
+DJK61-77,DJK,61,77,Local history and description,DJK1-77,false,false
+DJK61-66,DJK,61,66,Black Sea region,DJK61-77,false,false
+DJK71-76,DJK,71,76,Carpathian Mountain region,DJK61-77,false,false
+DJK76.2-76.8,DJK,76.2,76.8,Danube River Valley,DJK61-77,false,false
+DJK77,DJK,77,77,Pannonia,DJK61-77,false,false
 DK1-4800,DK,1,4800,History of Russia. Soviet Union. Former Soviet Republics. Poland,D,false,false
+DK1-949.5,DK,1,949.5,History of Russia. Soviet Union. Former Soviet Republics,DK1-4800,false,false
+DK33-35.5,DK,33,35.5,Ethnography,DK1-949.5,false,false
+DK36-293,DK,36,293,History,DK1-949.5,false,false
+DK70-112.42,DK,70,112.42,Early to 1613,DK36-293,false,false
+DK70-99.7,DK,70,99.7,Rus’,DK70-112.42,false,false
+DK99.8-112.42,DK,99.8,112.42,Muscovy,DK70-112.42,false,false
+DK112.8-264.8,DK,112.8,264.8,House of Romanov. 1613-1917,DK36-293,false,false
+DK265-265.95,DK,265,265.95,Revolution. 1917-1921,DK36-293,false,false
+DK266-292,DK,266,292,Soviet regime. 1918-1991,DK36-293,false,false
+DK293,DK,293,293,1991-,DK36-293,false,false
+DK500,DK,500,500,Regions not limited to one Republic. A-Z,DK1-949.5,false,false
+DK501-949.5,DK,501,949.5,Local history and description,DK1-949.5,false,false
+DK502.3-502.75,DK,502.3,502.75,Baltic States,DK501-949.5,false,false
+DK503-503.95,DK,503,503.95,Estonia,DK501-949.5,false,false
+DK503.92-503.939,DK,503.92,503.939,Tallinn,DK503-503.95,false,false
+DK504-504.95,DK,504,504.95,Latvia,DK501-949.5,false,false
+DK504.92-504.939,DK,504.92,504.939,Riga,DK504-504.95,false,false
+DK505-505.95,DK,505,505.95,Lithuania,DK501-949.5,false,false
+DK505.92-505.939,DK,505.92,505.939,Vilnius,DK505-505.95,false,false
+DK507-507.95,DK,507,507.95,Belarus. Byelorussian S.S.R. White Russia,DK501-949.5,false,false
+DK507.92-507.939,DK,507.92,507.939,Minsk,DK507-507.95,false,false
+DK508-508.95,DK,508,508.95,Ukraine,DK501-949.5,false,false
+DK508.92-508.939,DK,508.92,508.939,Kiev,DK508-508.95,false,false
+DK509,DK,509,509,Southern Soviet Union,DK501-949.5,false,false
+DK509.1-509.95,DK,509.1,509.95,Moldova. Moldovian S.S.R. Bessarabia,DK501-949.5,false,false
+DK509.92-509.939,DK,509.92,509.939,Chisinau. Kishinev,DK509.1-509.95,false,false
+DK510-651,DK,510,651,Russia (Federation). Russian S.F.S.R.,DK501-949.5,false,false
+DK541-579,DK,541,579,Saint Petersburg. Leningrad. Petrograd,DK510-651,false,false
+DK588-609,DK,588,609,Moscow,DK510-651,false,false
+DK670-679.5,DK,670,679.5,Georgia (Republic). Georgian S.S.R. Georgian Sakartvelo,DK501-949.5,false,false
+DK679.2-679.39,DK,679.2,679.39,Tbilisi. Tiflis,DK670-679.5,false,false
+DK680-689.5,DK,680,689.5,Armenia (Republic). Armenian S.S.R.,DK501-949.5,false,false
+DK689.2-689.39,DK,689.2,689.39,Yerevan. Erevan,DK680-689.5,false,false
+DK690-699.5,DK,690,699.5,Azerbaijan. Azerbaijan S.S.R.,DK501-949.5,false,false
+DK699.2-699.39,DK,699.2,699.39,Baku,DK690-699.5,false,false
+DK751-781,DK,751,781,Siberia,DK501-949.5,false,false
+DK845-860,DK,845,860,Soviet Central Asia. West Turkestan,DK501-949.5,false,false
+DK901-909.5,DK,901,909.5,Kazakhstan. Kazakh S.S.R.,DK501-949.5,false,false
+DK909.2-909.39,DK,909.2,909.39,Alma Ata,DK901-909.5,false,false
+DK911-919.5,DK,911,919.5,Kyrgyzstan. Kirghiz S.S.R. Kirghizia,DK501-949.5,false,false
+DK919.2-919.39,DK,919.2,919.39,Frunze,DK911-919.5,false,false
+DK921-929.5,DK,921,929.5,Tajikistan. Tajik S.S.R. Tadzhikistan,DK501-949.5,false,false
+DK929.2-929.39,DK,929.2,929.39,Dushanbe,DK921-929.5,false,false
+DK931-939.5,DK,931,939.5,Turkmenistan. Turkmen S.S.R. Turkmenia,DK501-949.5,false,false
+DK939.2-939.39,DK,939.2,939.39,Ashkhabad,DK931-939.5,false,false
+DK941-949.5,DK,941,949.5,Uzbekistan. Uzbek S.S.R.,DK501-949.5,false,false
+DK949.2-949.39,DK,949.2,949.39,Tashkent,DK941-949.5,false,false
+DK4010-4800,DK,4010,4800,History of Poland,DK1-4800,false,false
+DK4120-4122,DK,4120,4122,Ethnography,DK4010-4800,false,false
+DK4123-4452,DK,4123,4452,History,DK4010-4800,false,false
+DK4186-4348,DK,4186,4348,To 1795,DK4123-4452,false,false
+DK4348.5-4395,DK,4348.5,4395,1795-1918. 19th century (General),DK4123-4452,false,false
+DK4397-4420,DK,4397,4420,1918-1945,DK4123-4452,false,false
+DK4429-4442,DK,4429,4442,1945-1989. People’s Republic,DK4123-4452,false,false
+DK4445-4452,DK,4445,4452,1989-,DK4123-4452,false,false
+DK4600-4800,DK,4600,4800,Local history and description,DK4010-4800,false,false
+DK4610-4645,DK,4610,4645,Warsaw (Warszawa),DK4600-4800,false,false
+DK4650-4685,DK,4650,4685,Gdansk (Danzig),DK4600-4800,false,false
+DK4700-4735,DK,4700,4735,Krakow (Cracow),DK4600-4800,false,false
 DL1-1180,DL,1,1180,History of Northern Europe. Scandinavia,D,false,false
+DL1-6.8,DL,1,6.8,General,DL1-1180,false,false
+DL7-11.5,DL,7,11.5,Description and travel,DL1-1180,false,false
+DL20-42.5,DL,20,42.5,Antiquities. Social life and customs. Ethnography,DL1-1180,false,false
+DL43-87,DL,43,87,History,DL1-1180,false,false
+DL43-49,DL,43,49,General,DL43-87,false,false
+DL52-59,DL,52,59,Military. naval. and political history. Foreign relations,DL43-87,false,false
+DL61-87,DL,61,87,By period,DL43-87,false,false
+DL61-65,DL,61,65,Earliest to 1387. Scandinavian Empire. Northmen. Vikings,DL61-87,false,false
+DL75-81,DL,75,81,1387-1900,DL61-87,false,false
+DL83-87,DL,83,87,1900- . Period of World War I. 1914-1918,DL61-87,false,false
+DL101-291,DL,101,291,Denmark,DL1-1180,false,false
+DL101-114.5,DL,101,114.5,General,DL101-291,false,false
+DL115-120,DL,115,120,Description and travel,DL101-291,false,false
+DL121-142.5,DL,121,142.5,Antiquities. Social life and customs. Ethnography,DL101-291,false,false
+DL143-263.3,DL,143,263.3,History,DL101-291,false,false
+DL143-151,DL,143,151,General,DL143-263.3,false,false
+DL154-159.5,DL,154,159.5,Military. naval. and political history. Foreign relations,DL143-263.3,false,false
+DL160-263.3,DL,160,263.3,By period,DL143-263.3,false,false
+DL160-183.9,DL,160,183.9,Early and medieval to 1523,DL160-263.3,false,false
+DL162-173.8,DL,162,173.8,750-1241. Norwegian rule. 1042-1047,DL160-183.9,false,false
+DL174-183.9,DL,174,183.9,1241-1523. Union of Kalmar. 1397,DL160-183.9,false,false
+DL184-263.3,DL,184,263.3,Modern. 1523-,DL160-263.3,false,false
+DL185-192.8,DL,185,192.8,1523-1670,DL184-263.3,false,false
+DL190,DL,190,190,War with Sweden. 1643-1645,DL185-192.8,false,false
+DL192,DL,192,192,War with Sweden. 1657-1660,DL185-192.8,false,false
+DL193-199.8,DL,193,199.8,1670-1808,DL184-263.3,false,false
+DL196.3,DL,196.3,196.3,Period of Northern War. 1700-1721,DL193-199.8,false,false
+DL201-249,DL,201,249,1808-1906. 19th century,DL184-263.3,false,false
+DL217-223,DL,217,223,Schleswig-Holstein War. 1848-1850,DL201-249,false,false
+DL236-239.6,DL,236,239.6,Schleswig-Holstein War. 1864,DL201-249,false,false
+DL250-263.3,DL,250,263.3,20th century,DL184-263.3,false,false
+DL269-291,DL,269,291,Local history and description,DL101-291,false,false
+DL271,DL,271,271,Counties. regions. islands. etc.. A-Z,DL269-291,false,false
+DL276,DL,276,276,Copenhagen,DL269-291,false,false
+DL291,DL,291,291,Other cities. towns. etc.. A-Z,DL269-291,false,false
+DL301-398,DL,301,398,Iceland,DL1-1180,false,false
+DL301-334,DL,301,334,General. Description and travel. etc.,DL301-398,false,false
+DL335-380,DL,335,380,History,DL301-398,false,false
+DL396-398,DL,396,398,Local history and description,DL301-398,false,false
+DL401-596,DL,401,596,Norway,DL1-1180,false,false
+DL401-414,DL,401,414,General,DL401-596,false,false
+DL415-419.2,DL,415,419.2,Description and travel,DL401-596,false,false
+DL420-442.5,DL,420,442.5,Antiquities. Social life and customs. Ethnography,DL401-596,false,false
+DL443-537,DL,443,537,History,DL401-596,false,false
+DL443-451.5,DL,443,451.5,General,DL443-537,false,false
+DL453-459,DL,453,459,Military. naval. and political history. Foreign relations,DL443-537,false,false
+DL460-537,DL,460,537,By period,DL443-537,false,false
+DL460-478,DL,460,478,Early and medieval to 1387,DL460-537,false,false
+DL480-502,DL,480,502,1387-1814. Union of Kalmar. 1397,DL460-537,false,false
+DL499,DL,499,499,War of 1807-1814,DL480-502,false,false
+DL500-502,DL,500,502,Union with Sweden. 1814,DL480-502,false,false
+DL503-526,DL,503,526,1814-1905. 19th century,DL460-537,false,false
+DL525,DL,525,525,Dissolution of the Swedish-Norwegian union. 1905,DL503-526,false,false
+DL527-537,DL,527,537,20th century. Period of World War II. 1939-1945,DL460-537,false,false
+DL576-596,DL,576,596,Local history and description,DL401-596,false,false
+DL576,DL,576,576,Counties. regions. etc.. A-Z,DL576-596,false,false
+DL581,DL,581,581,Oslo (Christiania),DL576-596,false,false
+DL596,DL,596,596,Other cities. towns. etc.. A-Z,DL576-596,false,false
+DL601-991,DL,601,991,Sweden,DL1-1180,false,false
+DL601-614.5,DL,601,614.5,General,DL601-991,false,false
+DL614.55-619.5,DL,614.55,619.5,Description and travel,DL601-991,false,false
+DL621-642,DL,621,642,Antiquities. Social life and customs. Ethnography,DL601-991,false,false
+DL643-879,DL,643,879,History,DL601-991,false,false
+DL643-651,DL,643,651,General,DL643-879,false,false
+DL654-659,DL,654,659,Military. naval. and political history. Foreign relations,DL643-879,false,false
+DL660-879,DL,660,879,By period,DL643-879,false,false
+DL660-700.9,DL,660,700.9,Early and medieval to 1523. Union of Kalmar. 1397,DL660-879,false,false
+DL701-879,DL,701,879,Modern. 1523-,DL660-879,false,false
+DL701-719.9,DL,701,719.9,Vasa dynasty. 1523-1654. Gustaf II Adolf. 1611-1632,DL701-879,false,false
+DL710-712,DL,710,712,Wars with Denmark. Russia. Poland,DL701-719.9,false,false
+DL721-743,DL,721,743,Zweibrücken dynasty. 1654-1718,DL701-879,false,false
+DL733-743,DL,733,743,Northern War. 1700-1721,DL721-743,false,false
+DL747-805,DL,747,805,1718-1818,DL701-879,false,false
+DL790,DL,790,790,Revolution and loss of Finland. 1809,DL747-805,false,false
+DL805,DL,805,805,Union with Norway. 1814,DL747-805,false,false
+DL807-859,DL,807,859,1814-1907. 19th century,DL701-879,false,false
+DL860-879,DL,860,879,20th century,DL701-879,false,false
+DL971-991,DL,971,991,Local history and description,DL601-991,false,false
+DL971,DL,971,971,Provinces. regions. etc.. A-Z,DL971-991,false,false
+DL976,DL,976,976,Stockholm,DL971-991,false,false
+DL991,DL,991,991,Other cities. towns. etc.. A-Z,DL971-991,false,false
+DL1002-1180,DL,1002,1180,Finland,DL1-1180,false,false
+DL1002-1014.5,DL,1002,1014.5,General,DL1002-1180,false,false
+DL1015-1015.4,DL,1015,1015.4,Description and travel,DL1002-1180,false,false
+DL1016-1022,DL,1016,1022,Antiquities. Social life and customs. Ethnography,DL1002-1180,false,false
+DL1024-1141.6,DL,1024,1141.6,History,DL1002-1180,false,false
+DL1024-1033,DL,1024,1033,General,DL1024-1141.6,false,false
+DL1036-1048,DL,1036,1048,Military. naval. and political history. Foreign relations,DL1024-1141.6,false,false
+DL1050-1141.6,DL,1050,1141.6,By period,DL1024-1141.6,false,false
+DL1050-1052.9,DL,1050,1052.9,Early to 1523,DL1050-1141.6,false,false
+DL1055-1141.6,DL,1055,1141.6,Modern. 1523-,DL1050-1141.6,false,false
+DL1070-1078,DL,1070,1078,Revolution. 1917-1918. Civil War,DL1055-1141.6,false,false
+DL1090-1105,DL,1090,1105,1939-1945,DL1055-1141.6,false,false
+DL1095-1105,DL,1095,1105,Russo-Finnish War. 1939-1940,DL1090-1105,false,false
+DL1122-1135.5,DL,1122,1135.5,1945-1981,DL1050-1141.6,false,false
+DL1140-1141.6,DL,1140,1141.6,1981-,DL1050-1141.6,false,false
+DL1170-1180,DL,1170,1180,Local history and description,DL1002-1180,false,false
+DL1170,DL,1170,1170,Regions. provinces. historical regions. etc.. A-Z,DL1170-1180,false,false
+DL1175-1175.95,DL,1175,1175.95,Helsinki (Helsingfors),DL1170-1180,false,false
+DL1180,DL,1180,1180,Other cities. towns. etc.. A-Z,DL1170-1180,false,false
 DP1-(900.22),DP,1,900.22,History of Spain. Portugal,D,false,true
+DP1-402,DP,1,402,History of Spain,DP1-(900.22),false,false
+DP1-27,DP,1,27,General,DP1-402,false,false
+DP27.5-43.2,DP,27.5,43.2,Description and travel,DP1-402,false,false
+DP44-53,DP,44,53,Antiquities. Social life and customs. Ethnography,DP1-402,false,false
+DP56-272.4,DP,56,272.4,History,DP1-402,false,false
+DP56-75,DP,56,75,General,DP56-272.4,false,false
+DP76-86,DP,76,86,Military. naval. and political history. Foreign relations,DP56-272.4,false,false
+DP91-272.4,DP,91,272.4,By period,DP56-272.4,false,false
+DP91-96,DP,91,96,Earliest to 711,DP91-272.4,false,false
+DP92-96,DP,92,96,Pre-Roman. Roman. and Gothic periods,DP91-96,false,false
+DP97.3-160.8,DP,97.3,160.8,711-1516. Moorish domination and the Reconquest,DP91-272.4,false,false
+DP100-123,DP,100,123,Moors in Spain. Córdoba. Kingdom of Granada,DP97.3-160.8,false,false
+DP124-133.7,DP,124,133.7,Aragon (Catalonia),DP97.3-160.8,false,false
+DP134-143.8,DP,134,143.8,Castile and Leon,DP97.3-160.8,false,false
+DP145-152.8,DP,145,152.8,León (Asturias),DP97.3-160.8,false,false
+DP153-160.8,DP,153,160.8,Navarre,DP97.3-160.8,false,false
+DP161-272.4,DP,161,272.4,Modern Spain. 1479/1516-,DP91-272.4,false,false
+DP161.5-166,DP,161.5,166,1479-1516. Fernando V and Isabel I,DP161-272.4,false,false
+DP170-189,DP,170,189,1516-1700. Habsburgs,DP161-272.4,false,false
+DP192-200.8,DP,192,200.8,1700-1808. Bourbons,DP161-272.4,false,false
+DP201-232.6,DP,201,232.6,1808-1886. 19th century,DP161-272.4,false,false
+DP204-208,DP,204,208,1808-1814. Napoleonic period,DP201-232.6,false,false
+DP212-220,DP,212,220,1814-1868. Bourbon restoration,DP201-232.6,false,false
+DP219-219.2,DP,219,219.2,Carlist War. 1833-1840,DP212-220,false,false
+DP222-232.6,DP,222,232.6,1868-1886,DP201-232.6,false,false
+DP224-226,DP,224,226,Revolution. 1868-1870,DP222-232.6,false,false
+DP230-231.5,DP,230,231.5,First Republic. 1873-1875,DP222-232.6,false,false
+DP233-272.4,DP,233,272.4,20th century. 1886-,DP161-272.4,false,false
+DP250-269.9,DP,250,269.9,Second Republic. 1931-1939,DP233-272.4,false,false
+DP269-269.9,DP,269,269.9,Civil War. 1936-1939,DP250-269.9,false,false
+DP269.97-271,DP,269.97,271,1939-1975,DP233-272.4,false,false
+DP272-272.4,DP,272,272.4,1975-,DP233-272.4,false,false
+DP285-402,DP,285,402,Local history and description,DP1-402,false,false
+DP285-295,DP,285,295,Northern. Northwestern. Southern Spain,DP285-402,false,false
+DP302,DP,302,302,Provinces. regions. ets.. A-Z,DP285-402,false,false
+DP350-374,DP,350,374,Madrid,DP285-402,false,false
+DP402,DP,402,402,Other cities. towns. etc.. A-Z,DP285-402,false,false
+DP501-(900.22),DP,501,900.22,History of Portugal,DP1-(900.22),false,true
+DP501-520,DP,501,520,General,DP501-(900.22),false,false
+DP521-526.5,DP,521,526.5,Description and travel,DP501-(900.22),false,false
+DP528-534.5,DP,528,534.5,Antiquities. Social life and customs. Ethnography,DP501-(900.22),false,false
+DP535-682.2,DP,535,682.2,History,DP501-(900.22),false,false
+DP535-546,DP,535,546,General,DP535-682.2,false,false
+DP547-557,DP,547,557,Military. naval. and political history. Foreign relations,DP535-682.2,false,false
+DP558-682.2,DP,558,682.2,By period,DP535-682.2,false,false
+DP558-618,DP,558,618,Early and medieval to 1580,DP558-682.2,false,false
+DP568-578,DP,568,578,House of Burgundy. 1095-1383,DP558-618,false,false
+DP580,DP,580,580,Interregnum. 1383-1385,DP558-618,false,false
+DP582-618,DP,582,618,House of Aviz. 1385-1580,DP558-618,false,false
+DP620-682.2,DP,620,682.2,1580-,DP558-682.2,false,false
+DP622-629,DP,622,629,1580-1640. Spanish dynasty (Sixty years’ captivity),DP620-682.2,false,false
+DP632-644.9,DP,632,644.9,1640-1816. House of Braganza,DP620-682.2,false,false
+DP645-669,DP,645,669,1816-1908,DP620-682.2,false,false
+DP650,DP,650,650,Revolution of 1820,DP645-669,false,false
+DP657,DP,657,657,Wars of succession. 1826-1840,DP645-669,false,false
+DP670-682.2,DP,670,682.2,20th century,DP620-682.2,false,false
+DP674,DP,674,674,Revolution of October 1910,DP670-682.2,false,false
+DP675-682.2,DP,675,682.2,Republic. 1910- . Revolution of 1919,DP670-682.2,false,false
+DP702-802,DP,702,802,Local history and description,DP501-(900.22),false,false
+DP702,DP,702,702,Provinces. regions. etc.. A-Z,DP702-802,false,false
+DP752-776,DP,752,776,Lisbon,DP702-802,false,false
+DP802,DP,802,802,Other cities. towns. etc.. A-Z,DP702-802,false,false
 DQ1-851,DQ,1,851,History of Switzerland,D,false,false
+DQ1-20,DQ,1,20,General,DQ1-851,false,false
+DQ20.5-26,DQ,20.5,26,Description and travel,DQ1-851,false,false
+DQ30-49.5,DQ,30,49.5,Antiquities. Social life and customs. Ethnography,DQ1-851,false,false
+DQ51-210,DQ,51,210,History,DQ1-851,false,false
+DQ51-57,DQ,51,57,General,DQ51-210,false,false
+DQ59-76,DQ,59,76,Military and political history. Foreign relations,DQ51-210,false,false
+DQ78-210,DQ,78,210,By period,DQ51-210,false,false
+DQ78-110,DQ,78,110,Early and medieval to 1516,DQ78-210,false,false
+DQ79-84,DQ,79,84,Early to 687. Celts and Romans. Teutonic tribes,DQ78-110,false,false
+DQ85-87,DQ,85,87,687-1291. Carolingian and German rule,DQ78-110,false,false
+DQ88-110,DQ,88,110,1291-1516. Federation and independence,DQ78-110,false,false
+DQ111-123,DQ,111,123,1516-1798,DQ78-210,false,false
+DQ124-191,DQ,124,191,19th century,DQ78-210,false,false
+DQ131-151,DQ,131,151,1789/1798-1815. Helvetic Republic. 1798-1803,DQ124-191,false,false
+DQ154-161,DQ,154,161,1815-1848. Sonderbund. 1845-1847,DQ124-191,false,false
+DQ171-191,DQ,171,191,1848-1900,DQ124-191,false,false
+DQ201-210,DQ,201,210,20th century,DQ78-210,false,false
+DQ301-851,DQ,301,851,Local history and description,DQ1-851,false,false
+DQ301-800.35,DQ,301,800.35,Cantons (and cantonal capitals),DQ301-851,false,false
+DQ820-829,DQ,820,829,Alps,DQ301-851,false,false
+DQ841,DQ,841,841,Regions. peaks. etc.. A-Z,DQ301-851,false,false
+DQ851,DQ,851,851,Cities. towns. etc.. A-Z,DQ301-851,false,false
 DR1-2285,DR,1,2285,History of Balkan Peninsula,D,false,false
+DR1-11,DR,1,11,General,DR1-2285,false,false
+DR11.5-16,DR,11.5,16,Description and travel,DR1-2285,false,false
+DR20-27,DR,20,27,Antiquities. Social life and customs. Ethnography,DR1-2285,false,false
+DR32-48.5,DR,32,48.5,History. Balkan War. 1912-1913,DR1-2285,false,false
+DR50-50.84,DR,50,50.84,Thrace,DR1-2285,false,false
+DR51-98,DR,51,98,Bulgaria,DR1-2285,false,false
+DR51-56.7,DR,51,56.7,General,DR51-98,false,false
+DR57-60.2,DR,57,60.2,Description and travel,DR51-98,false,false
+DR62-64.5,DR,62,64.5,Antiquities. Social life and customs. Ethnography,DR51-98,false,false
+DR65-93.47,DR,65,93.47,History,DR51-98,false,false
+DR65-69.5,DR,65,69.5,General,DR65-93.47,false,false
+DR70-73,DR,70,73,Military and political history. Foreign relations,DR65-93.47,false,false
+DR73.7-93.47,DR,73.7,93.47,By period,DR65-93.47,false,false
+DR73.7-80.8,DR,73.7,80.8,Early and medieval,DR73.7-93.47,false,false
+DR74.5-77.8,DR,74.5,77.8,First Bulgarian Empire. 681-1018,DR73.7-80.8,false,false
+DR79-79.25,DR,79,79.25,Greek rule. 1018-1185,DR73.7-80.8,false,false
+DR80-80.8,DR,80,80.8,Second Bulgarian Empire. 1185-1396,DR73.7-80.8,false,false
+DR81-84,DR,81,84,Turkish rule. 1396-1878,DR73.7-93.47,false,false
+DR84.9-89.8,DR,84.9,89.8,1878-1944,DR73.7-93.47,false,false
+DR89.9-93.34,DR,89.9,93.34,1944-1990,DR73.7-93.47,false,false
+DR93.4-93.47,DR,93.4,93.47,1990-,DR73.7-93.47,false,false
+DR95-98,DR,95,98,Local history and description,DR51-98,false,false
+DR95,DR,95,95,Provinces. regions. etc.. A-Z,DR95-98,false,false
+DR97,DR,97,97,Sofia,DR95-98,false,false
+DR98,DR,98,98,Other cities. towns. etc.. A-Z,DR95-98,false,false
+DR201-296,DR,201,296,Romania,DR1-2285,false,false
+DR201-206,DR,201,206,General,DR201-296,false,false
+DR207-210,DR,207,210,Description and travel,DR201-296,false,false
+DR211-214.2,DR,211,214.2,Antiquities. Social life and customs. Ethnography,DR201-296,false,false
+DR215-269.6,DR,215,269.6,History,DR201-296,false,false
+DR215-218,DR,215,218,General,DR215-269.6,false,false
+DR219-229,DR,219,229,Military. naval. and political history. Foreign relations,DR215-269.6,false,false
+DR238-269.6,DR,238,269.6,By period,DR215-269.6,false,false
+DR238-240.5,DR,238,240.5,Early and medieval to 1601. Roman period,DR238-269.6,false,false
+DR241-241.5,DR,241,241.5,Phanariote regime. 1601-1822,DR238-269.6,false,false
+DR242-249,DR,242,249,1822-1881. 19th century,DR238-269.6,false,false
+DR250-266.5,DR,250,266.5,1866/1881-1944,DR238-269.6,false,false
+DR267-267.5,DR,267,267.5,1944-1989,DR238-269.6,false,false
+DR268-269.6,DR,268,269.6,1989-,DR238-269.6,false,false
+DR279-296,DR,279,296,Local history and description,DR201-296,false,false
+DR279-280.74,DR,279,280.74,Transylvania,DR279-296,false,false
+DR281,DR,281,281,Other provinces. regions. etc.. A-Z,DR279-296,false,false
+DR286,DR,286,286,Bucharest,DR279-296,false,false
+DR296,DR,296,296,Other cities. towns. etc.. A-Z,DR279-296,false,false
+DR401-741,DR,401,741,Turkey,DR1-2285,false,false
+DR401-419,DR,401,419,General,DR401-741,false,false
+DR421-429.4,DR,421,429.4,Description and travel,DR401-741,false,false
+DR431-435,DR,431,435,Antiquities. Social life and customs. Ethnography,DR401-741,false,false
+DR436-605,DR,436,605,History,DR401-741,false,false
+DR436-446,DR,436,446,General,DR436-605,false,false
+DR448-479,DR,448,479,Military. naval. and political history. Foreign relations,DR436-605,false,false
+DR481-605,DR,481,605,By period,DR436-605,false,false
+DR481,DR,481,481,Earliest to 1281/1453,DR481-605,false,false
+DR485-555.7,DR,485,555.7,1281/1453-1789. Fall of Constantinople. 1453,DR481-605,false,false
+DR511-529,DR,511,529,1566-1640. Period of decline,DR481-605,false,false
+DR515-516,DR,515,516,Cyprian War. 1570-1571. Holy League. 1571,DR511-529,false,false
+DR531-555.7,DR,531,555.7,1640-1789,DR481-605,false,false
+DR534.2-534.5,DR,534.2,534.5,War of Candia. 1644-1669,DR531-555.7,false,false
+DR556-567,DR,556,567,1789-1861. 19th century,DR481-605,false,false
+DR568-575,DR,568,575,1861-1909. War with Russia. 1877-1878,DR481-605,false,false
+DR576-605,DR,576,605,20th century. Constitutional movement,DR481-605,false,false
+DR701-741,DR,701,741,Local history and description (European Turkey),DR401-741,false,false
+DR701,DR,701,701,Provinces. regions. etc.. A-Z,DR701-741,false,false
+DR716-739,DR,716,739,Istanbul (Constantinople),DR701-741,false,false
+DR741,DR,741,741,Other cities. towns. etc.. A-Z,DR701-741,false,false
+DR901-998,DR,901,998,Albania,DR1-2285,false,false
+DR901-914.5,DR,901,914.5,General,DR901-998,false,false
+DR915-918,DR,915,918,Description and travel,DR901-998,false,false
+DR921-926,DR,921,926,Antiquities. Social life and customs. Ethnography,DR901-998,false,false
+DR927-978.52,DR,927,978.52,History,DR901-998,false,false
+DR927-946,DR,927,946,General,DR927-978.52,false,false
+DR947-953,DR,947,953,Military. naval. and political history. Foreign relations,DR927-978.52,false,false
+DR954-978.52,DR,954,978.52,By period,DR927-978.52,false,false
+DR954-960.5,DR,954,960.5,To 1501,DR954-978.52,false,false
+DR961-969,DR,961,969,1501-1912. Turkish rule,DR954-978.52,false,false
+DR969.8-978.52,DR,969.8,978.52,20th century,DR954-978.52,false,false
+DR996-998,DR,996,998,Local history and description,DR901-998,false,false
+DR996,DR,996,996,Provinces. regions. etc.. A-Z,DR996-998,false,false
+DR997,DR,997,997,Tiranë,DR996-998,false,false
+DR998,DR,998,998,Other cities. towns. etc.. A-Z,DR996-998,false,false
+DR1202-2285,DR,1202,2285,Yugoslavia,DR1-2285,false,false
+DR1202-1218,DR,1202,1218,General,DR1202-2285,false,false
+DR1220-1224,DR,1220,1224,Description and travel,DR1202-2285,false,false
+DR1227-1231,DR,1227,1231,Antiquities. Social life and customs. Ethnography,DR1202-2285,false,false
+DR1232-1321,DR,1232,1321,History,DR1202-2285,false,false
+DR1232-1249,DR,1232,1249,General,DR1232-1321,false,false
+DR1250-1258,DR,1250,1258,Military. naval. and political history. Foreign relations,DR1232-1321,false,false
+DR1259-1321,DR,1259,1321,By period,DR1232-1321,false,false
+DR1259-1265,DR,1259,1265,Early and medieval to 1500,DR1259-1321,false,false
+DR1266-1272,DR,1266,1272,1500-1800,DR1259-1321,false,false
+DR1273-1280,DR,1273,1280,1800-1918,DR1259-1321,false,false
+DR1281-1321,DR,1281,1321,1918-,DR1259-1321,false,false
+DR1313-1313.8,DR,1313,1313.8,Yugoslav War. 1991-1995,DR1281-1321,false,false
+DR1350-2285,DR,1350,2285,Local history and description,DR1202-2285,false,false
+DR1352-1485,DR,1352,1485,Slovenia,DR1350-2285,false,false
+DR1502-1645,DR,1502,1645,Croatia,DR1350-2285,false,false
+DR1620-1630.5,DR,1620,1630.5,Dalmatia,DR1502-1645,false,false
+DR1633-1636.5,DR,1633,1636.5,Slavonia,DR1502-1645,false,false
+DR1652-1785,DR,1652,1785,Bosnia and Hercegovina,DR1350-2285,false,false
+DR1802-1928,DR,1802,1928,Montenegro,DR1350-2285,false,false
+DR1932-2125,DR,1932,2125,Serbia,DR1350-2285,false,false
+DR2075-2087.7,DR,2075,2087.7,Kosovo,DR1932-2125,false,false
+DR2090-2101.5,DR,2090,2101.5,Vojvodina,DR1932-2125,false,false
+DR2106-2124.5,DR,2106,2124.5,Belgrade,DR1932-2125,false,false
+DR2152-2285,DR,2152,2285,Macedonia,DR1350-2285,false,false
 DS1-937,DS,1,937,History of Asia,D,false,false
+DS5.95-10,DS,5.95,10,Description and travel,DS1-937,false,false
+DS11,DS,11,11,Antiquities,DS1-937,false,false
+DS13-28,DS,13,28,Ethnography,DS1-937,false,false
+DS31-35.2,DS,31,35.2,History,DS1-937,false,false
+DS35.3-35.77,DS,35.3,35.77,The Islamic World,DS1-937,false,false
+DS36-39.2,DS,36,39.2,Arab countries,DS1-937,false,false
+DS36.9,DS,36.9,36.9,Ethnography,DS36-39.2,false,false
+DS37-39.2,DS,37,39.2,History,DS36-39.2,false,false
+DS41-66,DS,41,66,Middle East. Southwestern Asia. Ancient Orient. Arab East. Near East,DS1-937,false,false
+DS51-54.95,DS,51,54.95,Local history and description,DS41-66,false,false
+DS54-54.95,DS,54,54.95,Cyprus,DS51-54.95,false,false
+DS58-59,DS,58,59,Ethnography,DS41-66,false,false
+DS61-66,DS,61,66,History,DS41-66,false,false
+DS67-79.9,DS,67,79.9,Iraq (Assyria. Babylonia. Mesopotamia),DS1-937,false,false
+DS69-70.5,DS,69,70.5,Antiquities,DS67-79.9,false,false
+DS70.8,DS,70.8,70.8,Ethnography,DS67-79.9,false,false
+DS70.82-79.9,DS,70.82,79.9,History,DS67-79.9,false,false
+DS80-90,DS,80,90,Lebanon (Phenicia),DS1-937,false,false
+DS80.5-80.55,DS,80.5,80.55,Ethnography,DS80-90,false,false
+DS80.7-87.6,DS,80.7,87.6,History,DS80-90,false,false
+DS92-99,DS,92,99,Syria,DS1-937,false,false
+DS94.7-94.8,DS,94.7,94.8,Ethnography,DS92-99,false,false
+DS94.9-98.3,DS,94.9,98.3,History,DS92-99,false,false
+DS99,DS,99,99,Provinces. regions. cities. etc.,DS92-99,false,false
+DS101-151,DS,101,151,Israel (Palestine). The Jews,DS1-937,false,false
+DS109-109.94,DS,109,109.94,Jerusalem,DS101-151,false,false
+DS111-111.9,DS,111,111.9,Antiquities,DS101-151,false,false
+DS113.2-113.8,DS,113.2,113.8,Ethnography. Tribes of Israel,DS101-151,false,false
+DS114-128.2,DS,114,128.2,History,DS101-151,false,false
+DS133-151,DS,133,151,Jews outside of Palestine,DS101-151,false,false
+DS153-154.9,DS,153,154.9,Jordan. Transjordan,DS1-937,false,false
+DS153.5-153.55,DS,153.5,153.55,Ethnography,DS153-154.9,false,false
+DS153.7-154.55,DS,153.7,154.55,History,DS153-154.9,false,false
+DS155-156,DS,155,156,Asia Minor,DS1-937,false,false
+DS161-195.5,DS,161,195.5,Armenia,DS1-937,false,false
+DS173-195.5,DS,173,195.5,History,DS161-195.5,false,false
+DS201-248,DS,201,248,Arabian Peninsula. Saudi Arabia,DS1-937,false,false
+DS218-219,DS,218,219,Ethnography,DS201-248,false,false
+DS221-244.63,DS,221,244.63,History,DS201-248,false,false
+DS247-248,DS,247,248,Local history and description,DS201-248,false,false
+DS251-326,DS,251,326,Iran (Persia),DS1-937,false,false
+DS260.7-262,DS,260.7,262,Antiquities,DS251-326,false,false
+DS268-269,DS,268,269,Ethnography,DS251-326,false,false
+DS270-318.85,DS,270,318.85,History,DS251-326,false,false
+DS324-326,DS,324,326,Local history and description,DS251-326,false,false
+DS327-329.4,DS,327,329.4,Central Asia,DS1-937,false,false
+DS331-349.9,DS,331,349.9,Southern Asia. Indian Ocean Region,DS1-937,false,false
+DS349.8-349.9,DS,349.8,349.9,Islands of the Indian Ocean,DS331-349.9,false,false
+DS350-375,DS,350,375,Afghanistan,DS1-937,false,false
+DS354.5-354.6,DS,354.5,354.6,Ethnography,DS350-375,false,false
+DS355-371.3,DS,355,371.3,History,DS350-375,false,false
+DS374-375,DS,374,375,Local history and description,DS350-375,false,false
+DS376-392.2,DS,376,392.2,Pakistan,DS1-937,false,false
+DS380,DS,380,380,Ethnography,DS376-392.2,false,false
+DS381-389.22,DS,381,389.22,History,DS376-392.2,false,false
+DS392-392.2,DS,392,392.2,Local history and description,DS376-392.2,false,false
+DS393-396.9,DS,393,396.9,Bangladesh. East Pakistan,DS1-937,false,false
+DS393.82-393.83,DS,393.82,393.83,Ethnography,DS393-396.9,false,false
+DS394.5-395.7,DS,394.5,395.7,History,DS393-396.9,false,false
+DS396.8-396.9,DS,396.8,396.9,Local history and description,DS393-396.9,false,false
+DS401-(486.8),DS,401,486.8,India (Bharat),DS1-937,false,true
+DS430-432,DS,430,432,Ethnography. Sects,DS401-(486.8),false,false
+DS433-481,DS,433,481,History,DS401-(486.8),false,false
+DS483-(486.8),DS,483,486.8,Local history and description,DS401-(486.8),false,true
+DS488-490,DS,488,490,Sri Lanka,DS1-937,false,false
+DS489.2-489.25,DS,489.2,489.25,Ethnography,DS488-490,false,false
+DS489.5-489.86,DS,489.5,489.86,History,DS488-490,false,false
+DS491-492.9,DS,491,492.9,Bhutan,DS1-937,false,false
+DS493-495.8,DS,493,495.8,Nepal,DS1-937,false,false
+DS498-498.8,DS,498,498.8,Goa. Portuguese in India,DS1-937,false,false
+DS501-518.9,DS,501,518.9,East Asia. The Far East,DS1-937,false,false
+DS518.15-518.9,DS,518.15,518.9,Relation of individual countries to East Asia,DS501-518.9,false,false
+DS520-560.72,DS,520,560.72,Southeast Asia,DS1-937,false,false
+DS524-526.7,DS,524,526.7,History,DS520-560.72,false,false
+DS527-530.9,DS,527,530.9,Burma,DS520-560.72,false,false
+DS531-560.72,DS,531,560.72,French Indochina,DS520-560.72,false,false
+DS541-553.7,DS,541,553.7,History,DS531-560.72,false,false
+DS554-554.98,DS,554,554.98,Cambodia,DS531-560.72,false,false
+DS555-555.98,DS,555,555.98,Laos,DS531-560.72,false,false
+DS556-559.93,DS,556,559.93,Vietnam. Annam,DS531-560.72,false,false
+DS557-559.9,DS,557,559.9,Vietnamese Conflict,DS556-559.93,false,false
+DS560-560.72,DS,560,560.72,Democratic Republic (North Vietnam). 1945-,DS531-560.72,false,false
+DS561-589,DS,561,589,Thailand (Siam),DS520-560.72,false,false
+DS569-570,DS,569,570,Ethnography,DS561-589,false,false
+DS570.95-586,DS,570.95,586,History,DS561-589,false,false
+DS588-589,DS,588,589,Local history and description,DS561-589,false,false
+DS591-599,DS,591,599,Malaysia. Malay Peninsula. Straits Settlements,DS520-560.72,false,false
+DS595-595.2,DS,595,595.2,Ethnography,DS591-599,false,false
+DS595.8-597.215,DS,595.8,597.215,History,DS591-599,false,false
+DS597.22-599,DS,597.22,599,Local history and description,DS591-599,false,false
+DS597.33-597.34,DS,597.33,597.34,Sabah. British North Borneo,DS597.22-599,false,false
+DS597.36-597.39,DS,597.36,597.39,Sarawak,DS597.22-599,false,false
+DS600-605,DS,600,605,Malay Archipelago,DS520-560.72,false,false
+DS608-610.9,DS,608,610.9,Singapore,DS520-560.72,false,false
+DS611-649,DS,611,649,Indonesia (Dutch East Indies),DS520-560.72,false,false
+DS631-632,DS,631,632,Ethnography,DS611-649,false,false
+DS633-644.46,DS,633,644.46,History,DS611-649,false,false
+DS646.1-646.15,DS,646.1,646.15,Sumatra,DS611-649,false,false
+DS646.17-646.29,DS,646.17,646.29,Java,DS611-649,false,false
+DS646.3-646.34,DS,646.3,646.34,Borneo. Kalimantan. Indonesia,DS611-649,false,false
+DS646.4-646.49,DS,646.4,646.49,Celebes. Sulawesi,DS611-649,false,false
+DS646.5-646.59,DS,646.5,646.59,Timor,DS611-649,false,false
+DS646.6-646.69,DS,646.6,646.69,Moluccas. Maluku,DS611-649,false,false
+DS650-650.99,DS,650,650.99,Brunei,DS520-560.72,false,false
+DS651-689,DS,651,689,Philippines,DS520-560.72,false,false
+DS665-666,DS,665,666,Ethnography,DS651-689,false,false
+DS667-686.62,DS,667,686.62,History,DS651-689,false,false
+DS688-689,DS,688,689,Local history and description,DS651-689,false,false
+DS701-799.9,DS,701,799.9,China,DS1-937,false,false
+DS730-731,DS,730,731,Ethnography,DS701-799.9,false,false
+DS733-779.32,DS,733,779.32,History,DS701-799.9,false,false
+DS781-796,DS,781,796,Local history and description,DS701-799.9,false,false
+DS781-784.2,DS,781,784.2,Manchuria,DS781-796,false,false
+DS785-786,DS,785,786,Tibet,DS781-796,false,false
+DS796.H7,DS,796,796,Hong Kong,DS781-796,false,false
+DS798,DS,798,798,Outer Mongolia. Mongolian People's Republic,DS701-799.9,false,false
+DS798.92-799.9,DS,798.92,799.9,Taiwan,DS701-799.9,false,false
+DS801-897,DS,801,897,Japan,DS1-937,false,false
+DS833-891.5,DS,833,891.5,History,DS801-897,false,false
+DS894.215-897,DS,894.215,897,Local history and description,DS801-897,false,false
+DS901-937,DS,901,937,Korea,DS1-937,false,false
+DS904.8-922.4642,DS,904.8,922.4642,History,DS901-937,false,false
+DS918-921.8,DS,918,921.8,War and intervention. 1950-1953,DS904.8-922.4642,false,false
+DS924-925,DS,924,925,Local history and description,DS901-937,false,false
+DS930-937,DS,930,937,Democratic People's Republic. 1948-,DS901-937,false,false
 DT1-3415,DT,1,3415,History of Africa,D,false,false
+DT7-12.25,DT,7,12.25,Description and travel,DT1-3415,false,false
+DT15-16,DT,15,16,Ethnography,DT1-3415,false,false
+DT17-39,DT,17,39,History,DT1-3415,false,false
+DT43-154,DT,43,154,Egypt,DT1-3415,false,false
+DT56.8-69.5,DT,56.8,69.5,Antiquities,DT43-154,false,false
+DT63-63.5,DT,63,63.5,Pyramids,DT56.8-69.5,false,false
+DT68-68.8,DT,68,68.8,Religious antiquities,DT56.8-69.5,false,false
+DT71-72,DT,71,72,Ethnography,DT43-154,false,false
+DT73,DT,73,73,Local antiquities,DT43-154,false,false
+DT74-107.87,DT,74,107.87,History,DT43-154,false,false
+DT115-154,DT,115,154,Local history and description,DT43-154,false,false
+DT139-153.5,DT,139,153.5,Cairo,DT115-154,false,false
+DT154.1-159.9,DT,154.1,159.9,Sudan. Anglo-Egyptian Sudan,DT1-3415,false,false
+DT154.8,DT,154.8,154.8,Antiquities,DT154.1-159.9,false,false
+DT155-155.2,DT,155,155.2,Ethnography,DT154.1-159.9,false,false
+DT155.3-157.67,DT,155.3,157.67,History,DT154.1-159.9,false,false
+DT159.6-159.9,DT,159.6,159.9,Local history and description,DT154.1-159.9,false,false
+DT160-177,DT,160,177,North Africa,DT1-3415,false,false
+DT167-176,DT,167,176,History,DT160-177,false,false
+DT168-169.5,DT,168,169.5,Carthaginian period,DT167-176,false,false
+DT179.2-179.9,DT,179.2,179.9,Northwest Africa,DT1-3415,false,false
+DT181-346,DT,181,346,Maghrib. Barbary States,DT1-3415,false,false
+DT211-239,DT,211,239,Libya,DT181-346,false,false
+DT223-223.2,DT,223,223.2,Ethnography,DT211-239,false,false
+DT223.3-236,DT,223.3,236,History,DT211-239,false,false
+DT238-239,DT,238,239,Local history and description,DT211-239,false,false
+DT241-269,DT,241,269,Tunisia (Tunis),DT181-346,false,false
+DT253-253.2,DT,253,253.2,Ethnography,DT241-269,false,false
+DT253.4-264.49,DT,253.4,264.49,History,DT241-269,false,false
+DT268-269,DT,268,269,Local history and description,DT241-269,false,false
+DT271-299,DT,271,299,Algeria,DT181-346,false,false
+DT283-283.6,DT,283,283.6,Ethnography,DT271-299,false,false
+DT283.7-295.55,DT,283.7,295.55,History,DT271-299,false,false
+DT298-299,DT,298,299,Local history and description,DT271-299,false,false
+DT301-330,DT,301,330,Morocco,DT181-346,false,false
+DT313-313.6,DT,313,313.6,Ethnography,DT301-330,false,false
+DT313.7-325.92,DT,313.7,325.92,History,DT301-330,false,false
+DT328-329,DT,328,329,Local history and description,DT301-330,false,false
+DT330,DT,330,330,Spanish Morocco,DT301-330,false,false
+DT331-346,DT,331,346,Sahara,DT181-346,false,false
+DT348-363.3,DT,348,363.3,Central Sub-Saharan Africa,DT1-3415,false,false
+DT365-469,DT,365,469,Eastern Africa,DT1-3415,false,false
+DT365.5-365.78,DT,365.5,365.78,History,DT365-469,false,false
+DT367-367.8,DT,367,367.8,Northeast Africa,DT365-469,false,false
+DT371-390,DT,371,390,Ethiopia (Abyssinia),DT365-469,false,false
+DT380-380.4,DT,380,380.4,Ethnography,DT371-390,false,false
+DT380.5-390,DT,380.5,390,History,DT371-390,false,false
+DT391-398,DT,391,398,Eritrea,DT365-469,false,false
+DT401-409,DT,401,409,Somalia. Somaliland and adjacent territory,DT365-469,false,false
+DT402.3-402.45,DT,402.3,402.45,Ethnography,DT401-409,false,false
+DT402.5-407.3,DT,402.5,407.3,History,DT401-409,false,false
+DT409,DT,409,409,Local history and description,DT401-409,false,false
+DT411-411.9,DT,411,411.9,Djibouti. French Territory of the Afars and Issas. French Somaliland,DT365-469,false,false
+DT411.42-411.45,DT,411.42,411.45,Ethnography,DT411-411.9,false,false
+DT411.5-411.83,DT,411.5,411.83,History,DT411-411.9,false,false
+DT411.9,DT,411.9,411.9,Local history and description,DT411-411.9,false,false
+DT421-432.5,DT,421,432.5,East Africa. British East Africa,DT365-469,false,false
+DT433.2-433.29,DT,433.2,433.29,Uganda,DT365-469,false,false
+DT433.242-433.245,DT,433.242,433.245,Ethnography,DT433.2-433.29,false,false
+DT433.252-433.287,DT,433.252,433.287,History,DT433.2-433.29,false,false
+DT433.29,DT,433.29,433.29,Local history and description,DT433.2-433.29,false,false
+DT433.5-434,DT,433.5,434,Kenya,DT365-469,false,false
+DT433.542-433.545,DT,433.542,433.545,Ethnography,DT433.5-434,false,false
+DT433.552-433.584,DT,433.552,433.584,History,DT433.5-434,false,false
+DT436-449,DT,436,449,Tanzania. Tanganyika. German East Africa,DT365-469,false,false
+DT443-443.3,DT,443,443.3,Ethnography,DT436-449,false,false
+DT443.5-448.25,DT,443.5,448.25,History,DT436-449,false,false
+DT449.Z2,DT,449,449,Zanzibar,DT436-449,false,false
+DT450-450.49,DT,450,450.49,Rwanda. Ruanda-Urundi,DT365-469,false,false
+DT450.24-450.25,DT,450.24,450.25,Ethnography,DT450-450.49,false,false
+DT450.26-450.437,DT,450.26,450.437,History,DT450-450.49,false,false
+DT450.49,DT,450.49,450.49,Local history and description,DT450-450.49,false,false
+DT450.5-450.95,DT,450.5,450.95,Burundi,DT365-469,false,false
+DT450.64-450.65,DT,450.64,450.65,Ethnography,DT450.5-450.95,false,false
+DT450.66-450.855,DT,450.66,450.855,History,DT450.5-450.95,false,false
+DT450.95,DT,450.95,450.95,Local history and description,DT450.5-450.95,false,false
+DT468-469,DT,468,469,Islands (East African coast),DT365-469,false,false
+DT469.M21-.M38,DT,469,469,Madagascar,DT468-469,false,false
+DT469.M39,DT,469,469,Mascarene Islands,DT468-469,false,false
+DT469.M4-.M495,DT,469,469,Mautitius (Ile de France),DT468-469,false,false
+DT469.M4975,DT,469,469,Mayotte,DT468-469,false,false
+DT469.R3-.R5,DT,469,469,Reunion,DT468-469,false,false
+DT469.S4-.S49,DT,469,469,Seychelles,DT468-469,false,false
+DT470-671,DT,470,671,West Africa. West Coast,DT1-3415,false,false
+DT477,DT,477,477,Upper Guinea,DT470-671,false,false
+DT479,DT,479,479,Lower Guinea,DT470-671,false,false
+DT491-516.9,DT,491,516.9,British West Africa,DT470-671,false,false
+DT507,DT,507,507,Ashanti Empire,DT491-516.9,false,false
+DT509-509.9,DT,509,509.9,Gambia,DT491-516.9,false,false
+DT509.42-509.45,DT,509.42,509.45,Ethnography,DT509-509.9,false,false
+DT509.5-509.83,DT,509.5,509.83,History,DT509-509.9,false,false
+DT509.9,DT,509.9,509.9,Local history and description,DT509-509.9,false,false
+DT509.97-512.9,DT,509.97,512.9,Ghana (Gold Coast),DT491-516.9,false,false
+DT510.42-510.43,DT,510.42,510.43,Ethnography,DT509.97-512.9,false,false
+DT510.5-512.34,DT,510.5,512.34,History,DT509.97-512.9,false,false
+DT512.9,DT,512.9,512.9,Local history and description,DT509.97-512.9,false,false
+DT515-515.9,DT,515,515.9,Nigeria,DT491-516.9,false,false
+DT515.42-515.45,DT,515.42,515.45,Ethnography,DT515-515.9,false,false
+DT515.53-515.842,DT,515.53,515.842,History,DT515-515.9,false,false
+DT515.9,DT,515.9,515.9,Local history and description,DT515-515.9,false,false
+DT516-516.9,DT,516,516.9,Sierra Leone,DT491-516.9,false,false
+DT516.42-516.45,DT,516.42,516.45,Ethnography,DT516-516.9,false,false
+DT516.5-516.82,DT,516.5,516.82,History,DT516-516.9,false,false
+DT516.9,DT,516.9,516.9,Local history and description,DT516-516.9,false,false
+DT521-555.9,DT,521,555.9,French West Africa. French Sahara. West Sahara. Sahel,DT470-671,false,false
+DT541-541.9,DT,541,541.9,Benin. Dahomey,DT521-555.9,false,false
+DT541.42-541.45,DT,541.42,541.45,Ethnography,DT541-541.9,false,false
+DT541.5-541.845,DT,541.5,541.845,History,DT541-541.9,false,false
+DT541.9,DT,541.9,541.9,Local history and description,DT541-541.9,false,false
+DT543-543.9,DT,543,543.9,Guinea,DT521-555.9,false,false
+DT543.42-543.45,DT,543.42,543.45,Ethnography,DT543-543.9,false,false
+DT543.5-543.827,DT,543.5,543.827,History,DT543-543.9,false,false
+DT543.9,DT,543.9,543.9,Local history and description,DT543-543.9,false,false
+DT545-545.9,DT,545,545.9,Côte d'Ivoire. Ivory Coast,DT521-555.9,false,false
+DT545.42-545.45,DT,545.42,545.45,Ethnography,DT545-545.9,false,false
+DT545.52-545.83,DT,545.52,545.83,History,DT545-545.9,false,false
+DT545.9,DT,545.9,545.9,Local history and description,DT545-545.9,false,false
+DT546.1-546.49,DT,546.1,546.49,French-speaking Equatorial Africa,DT521-555.9,false,false
+DT546.1-546.19,DT,546.1,546.19,Gabon (Gaboon. Gabun),DT546.1-546.49,false,false
+DT546.142-546.145,DT,546.142,546.145,Ethnography,DT546.1-546.19,false,false
+DT546.15-546.183,DT,546.15,546.183,History,DT546.1-546.19,false,false
+DT546.19,DT,546.19,546.19,Local history and description,DT546.1-546.19,false,false
+DT546.2-546.29,DT,546.2,546.29,Congo (Brazzaville). Middle Congo,DT546.1-546.49,false,false
+DT546.242-546.245,DT,546.242,546.245,Ethnography,DT546.2-546.29,false,false
+DT546.25-546.283,DT,546.25,546.283,History,DT546.2-546.29,false,false
+DT546.29,DT,546.29,546.29,Local history and description,DT546.2-546.29,false,false
+DT546.3-546.39,DT,546.3,546.39,Central African Republic. Central African Empire. Ubangi-Shari,DT546.1-546.49,false,false
+DT546.342-546.345,DT,546.342,546.345,Ethnography,DT546.3-546.39,false,false
+DT546.348-546.3852,DT,546.348,546.3852,History,DT546.3-546.39,false,false
+DT546.39,DT,546.39,546.39,Local history and description,DT546.3-546.39,false,false
+DT546.4-546.49,DT,546.4,546.49,Chad (Tchad),DT546.1-546.49,false,false
+DT546.442-546.445,DT,546.442,546.445,Ethnography,DT546.4-546.49,false,false
+DT546.449-546.483,DT,546.449,546.483,History,DT546.4-546.49,false,false
+DT546.49,DT,546.49,546.49,Local history and description,DT546.4-546.49,false,false
+DT547-547.9,DT,547,547.9,Niger,DT521-555.9,false,false
+DT547.42-547.45,DT,547.42,547.45,Ethnography,DT547-547.9,false,false
+DT547.5-547.83,DT,547.5,547.83,History,DT547-547.9,false,false
+DT547.9,DT,547.9,547.9,Local history and description,DT547-547.9,false,false
+DT548,DT,548,548,West Sahara,DT521-555.9,false,false
+DT549-549.9,DT,549,549.9,Senegal,DT521-555.9,false,false
+DT549.42-549.45,DT,549.42,549.45,Ethnography,DT549-549.9,false,false
+DT549.47-549.83,DT,549.47,549.83,History,DT549-549.9,false,false
+DT549.9,DT,549.9,549.9,Local history and description,DT549-549.9,false,false
+DT551-551.9,DT,551,551.9,Mali. Mali Federation. Sudanese Republic. French Sudan,DT521-555.9,false,false
+DT551.42-551.45,DT,551.42,551.45,Ethnography,DT551-551.9,false,false
+DT551.5-551.82,DT,551.5,551.82,History,DT551-551.9,false,false
+DT551.9,DT,551.9,551.9,Local history and description,DT551-551.9,false,false
+DT554-554.9,DT,554,554.9,Mauritania,DT521-555.9,false,false
+DT554.42-554.45,DT,554.42,554.45,Ethnography,DT554-554.9,false,false
+DT554.52-554.83,DT,554.52,554.83,History,DT554-554.9,false,false
+DT554.9,DT,554.9,554.9,Local history and description,DT554-554.9,false,false
+DT555-555.9,DT,555,555.9,Burkina Faso. Upper Volta,DT521-555.9,false,false
+DT555.42-555.45,DT,555.42,555.45,Ethnography,DT555-555.9,false,false
+DT555.517-555.837,DT,555.517,555.837,History,DT555-555.9,false,false
+DT555.9,DT,555.9,555.9,Local history and description,DT555-555.9,false,false
+DT561-581,DT,561,581,Cameroon (Cameroun. Kamerun),DT470-671,false,false
+DT570-571,DT,570,571,Ethnography,DT561-581,false,false
+DT572-578.4,DT,572,578.4,History,DT561-581,false,false
+DT581,DT,581,581,Local history and description,DT561-581,false,false
+DT582-582.9,DT,582,582.9,Togo. Togoland,DT470-671,false,false
+DT582.42-582.45,DT,582.42,582.45,Ethnography,DT582-582.9,false,false
+DT582.5-582.82,DT,582.5,582.82,History,DT582-582.9,false,false
+DT582.9,DT,582.9,582.9,Local history and description,DT582-582.9,false,false
+DT591-615.9,DT,591,615.9,Portuguese-speaking West Africa,DT470-671,false,false
+DT613-613.9,DT,613,613.9,Guinea-Bissau. Portuguese Guinea,DT591-615.9,false,false
+DT613.42-613.45,DT,613.42,613.45,Ethnography,DT613-613.9,false,false
+DT613.5-613.83,DT,613.5,613.83,History,DT613-613.9,false,false
+DT613.9,DT,613.9,613.9,Local history and description,DT613-613.9,false,false
+DT615-615.9,DT,615,615.9,Sao Tome and Principe,DT591-615.9,false,false
+DT615.42-615.45,DT,615.42,615.45,Ethnography,DT615-615.9,false,false
+DT615.5-615.8,DT,615.5,615.8,History,DT615-615.9,false,false
+DT615.9,DT,615.9,615.9,Local history and description,DT615-615.9,false,false
+DT619-620.9,DT,619,620.9,Spanish West Africa,DT470-671,false,false
+DT620-620.9,DT,620,620.9,Equatorial Guinea (Spanish Guinea),DT619-620.9,false,false
+DT620.42-620.45,DT,620.42,620.45,Ethnography,DT620-620.9,false,false
+DT620.46-620.83,DT,620.46,620.83,History,DT620-620.9,false,false
+DT620.9,DT,620.9,620.9,Local history and description,DT620-620.9,false,false
+DT621-637,DT,621,637,Liberia,DT470-671,false,false
+DT630-630.5,DT,630,630.5,Ethnography,DT621-637,false,false
+DT630.8-636.53,DT,630.8,636.53,History,DT621-637,false,false
+DT639,DT,639,639,Congo (Kongo) River region,DT470-671,false,false
+DT641-665,DT,641,665,Zaire. Congo (Democratic Republic). Belgian Congo,DT470-671,false,false
+DT649.5-650,DT,649.5,650,Ethnography,DT641-665,false,false
+DT650.2-663,DT,650.2,663,History,DT641-665,false,false
+DT665,DT,665,665,Local history and description,DT641-665,false,false
+DT669-671,DT,669,671,Islands,DT470-671,false,false
+DT671.C2,DT,671,671,Cape Verde,DT669-671,false,false
+DT1001-1190,DT,1001,1190,Southern Africa,DT1-3415,false,false
+DT1054-1058,DT,1054,1058,Ethnography,DT1001-1190,false,false
+DT1062-1182,DT,1062,1182,History,DT1001-1190,false,false
+DT1190,DT,1190,1190,Local history and description,DT1001-1190,false,false
+DT1251-1465,DT,1251,1465,Angola,DT1-3415,false,false
+DT1304-1308,DT,1304,1308,Ethnography,DT1251-1465,false,false
+DT1314-1436,DT,1314,1436,History,DT1251-1465,false,false
+DT1450-1465,DT,1450,1465,Local history and description,DT1251-1465,false,false
+DT1501-1685,DT,1501,1685,Namibia. South-West Africa,DT1-3415,false,false
+DT1554-1558,DT,1554,1558,Ethnography,DT1501-1685,false,false
+DT1564-1651,DT,1564,1651,History,DT1501-1685,false,false
+DT1670-1685,DT,1670,1685,Local history and description,DT1501-1685,false,false
+DT1701-2405,DT,1701,2405,South Africa,DT1-3415,false,false
+DT1754-1770,DT,1754,1770,Ethnography,DT1701-2405,false,false
+DT1757,DT,1757,1757,Apartheid,DT1754-1770,false,false
+DT1758-1760,DT,1758,1760,Blacks,DT1754-1770,false,false
+DT1772-1974,DT,1772,1974,History,DT1701-2405,false,false
+DT1991-2054,DT,1991,2054,Cape Province. Cape of Good Hope,DT1701-2405,false,false
+DT2075-2145,DT,2075,2145,Orange Free State. Oranje Vrystaat,DT1701-2405,false,false
+DT2181-2278,DT,2181,2278,KwaZulu-Natal. Natal,DT1701-2405,false,false
+DT2291-2378,DT,2291,2378,Transvaal. South African Republic,DT1701-2405,false,false
+DT2421-2525,DT,2421,2525,Botswana. Bechuanaland,DT1-3415,false,false
+DT2454-2458,DT,2454,2458,Ethnography,DT2421-2525,false,false
+DT2464-2502,DT,2464,2502,History,DT2421-2525,false,false
+DT2541-2686,DT,2541,2686,Lesotho. Basutoland,DT1-3415,false,false
+DT2592-2596,DT,2592,2596,Ethnography,DT2541-2686,false,false
+DT2604-2660,DT,2604,2660,History,DT2541-2686,false,false
+DT2680-2686,DT,2680,2686,Local history and description,DT2541-2686,false,false
+DT2701-2825,DT,2701,2825,Swaziland,DT1-3415,false,false
+DT2744-2746,DT,2744,2746,Ethnography,DT2701-2825,false,false
+DT2754-2806,DT,2754,2806,History,DT2701-2825,false,false
+DT2820-2825,DT,2820,2825,Local history and description,DT2701-2825,false,false
+DT2831-2864,DT,2831,2864,British Central Africa. Federation of Rhodesia and Nyasaland,DT1-3415,false,false
+DT2871-3025,DT,2871,3025,Zimbabwe. Southern Rhodesia,DT1-3415,false,false
+DT2910-2913,DT,2910,2913,Ethnography,DT2871-3025,false,false
+DT2914-3000,DT,2914,3000,History,DT2871-3025,false,false
+DT3020-3025,DT,3020,3025,Local history and description,DT2871-3025,false,false
+DT3031-3145,DT,3031,3145,Zambia. Northern Rhodesia,DT1-3415,false,false
+DT3054-3058,DT,3054,3058,Ethnography,DT3031-3145,false,false
+DT3064-3119,DT,3064,3119,History,DT3031-3145,false,false
+DT3140-3145,DT,3140,3145,Local history and description,DT3031-3145,false,false
+DT3161-3257,DT,3161,3257,Malawi. Nyasaland,DT1-3415,false,false
+DT3189-3192,DT,3189,3192,Ethnography,DT3161-3257,false,false
+DT3194-3237,DT,3194,3237,History,DT3161-3257,false,false
+DT3252-3257,DT,3252,3257,Local history and description,DT3161-3257,false,false
+DT3291-3415,DT,3291,3415,Mozambique,DT1-3415,false,false
+DT3324-3328,DT,3324,3328,Ethnography,DT3291-3415,false,false
+DT3330-3398,DT,3330,3398,History,DT3291-3415,false,false
+DT3410-3415,DT,3410,3415,Local history and description,DT3291-3415,false,false
 DU1-950,DU,1,950,History of Oceania (South Seas),D,false,false
+DU28.11-68,DU,28.11,68,History,DU1-950,false,false
+DU80-398,DU,80,398,Australia,DU1-950,false,false
+DU108-117.2,DU,108,117.2,History,DU80-398,false,false
+DU120-125,DU,120,125,Ethnography,DU80-398,false,false
+DU125,DU,125,125,Australian aborigines,DU120-125,false,false
+DU145,DU,145,145,Australian Capital Territory. Canberra,DU80-398,false,false
+DU150-180,DU,150,180,New South Wales,DU80-398,false,false
+DU170-172,DU,170,172,History,DU150-180,false,false
+DU178-180,DU,178,180,Local history and description,DU150-180,false,false
+DU182-198,DU,182,198,Tasmania. Van Diemen's Land,DU80-398,false,false
+DU190-195.3,DU,190,195.3,History,DU182-198,false,false
+DU200-230,DU,200,230,Victoria,DU80-398,false,false
+DU220-222,DU,220,222,History,DU200-230,false,false
+DU228-230,DU,228,230,Local history and description,DU200-230,false,false
+DU250-280,DU,250,280,Queensland,DU80-398,false,false
+DU270-272,DU,270,272,History,DU250-280,false,false
+DU278-280,DU,278,280,Local history and description,DU250-280,false,false
+DU300-330,DU,300,330,South Australia,DU80-398,false,false
+DU320-322,DU,320,322,History,DU300-330,false,false
+DU328-330,DU,328,330,Local history and description,DU300-330,false,false
+DU350-380,DU,350,380,Western Australia,DU80-398,false,false
+DU370-372,DU,370,372,History,DU350-380,false,false
+DU378-380,DU,378,380,Local history and description,DU350-380,false,false
+DU390,DU,390,390,Central Australia,DU80-398,false,false
+DU391,DU,391,391,Northern Australia,DU80-398,false,false
+DU392-398,DU,392,398,Northern Territory of Australia,DU80-398,false,false
+DU400-430,DU,400,430,New Zealand,DU1-950,false,false
+DU419-422,DU,419,422,History,DU400-430,false,false
+DU422.5-424.5,DU,422.5,424.5,Ethnography,DU400-430,false,false
+DU422.8-424,DU,422.8,424,Maoris,DU422.5-424.5,false,false
+DU428-430,DU,428,430,Local history and description,DU400-430,false,false
+DU490,DU,490,490,Melanesia (General),DU1-950,false,false
+DU500,DU,500,500,Micronesia (General),DU1-950,false,false
+DU510,DU,510,510,Polynesia (General),DU1-950,false,false
+DU520-950,DU,520,950,Smaller island groups,DU1-950,false,false
+DU620-629,DU,620,629,Hawaiian Islands. Hawaii,DU520-950,false,false
+DU739-747,DU,739,747,New Guinea,DU520-950,false,false
+DU810-819,DU,810,819,Samoan Islands,DU520-950,false,false
 DX101-301,DX,101,301,History of Romanies,D,false,false
 E,E,,,History of America,,false,false
 E11-143,E,11,143,America,E,false,false
