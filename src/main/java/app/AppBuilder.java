@@ -3,12 +3,18 @@ package app;
 import data_access.FileReadingListDataAccessObject;
 import interface_adapter.ViewManagerModel;
 import interface_adapter.reading_list.ReadingListViewModel;
+import interface_adapter.load_reading_list.LoadReadingListController;
+import interface_adapter.load_reading_list.LoadReadingListPresenter;
 import interface_adapter.save_book.SaveBookController;
 import interface_adapter.save_book.SaveBookPresenter;
 import interface_adapter.search.SearchController;
 import interface_adapter.search.SearchPresenter;
 import interface_adapter.search.SearchViewModel;
 import use_case.APIInterface;
+import use_case.load_reading_list.LoadReadingListDataAccessInterface;
+import use_case.load_reading_list.LoadReadingListInputBoundary;
+import use_case.load_reading_list.LoadReadingListInteractor;
+import use_case.load_reading_list.LoadReadingListOutputBoundary;
 import use_case.search.SearchInputBoundary;
 import use_case.search.SearchInteractor;
 import use_case.search.SearchOutputBoundary;
@@ -29,10 +35,14 @@ public class AppBuilder {
     final ViewManagerModel viewManagerModel = new ViewManagerModel();
     ViewManager viewManager = new ViewManager(cardPanel, cardLayout, viewManagerModel);
 
-    private ReadingListView readingListView;
-    private ReadingListViewModel readingListViewModel;
     private SearchView searchView;
     private SearchViewModel searchViewModel;
+    private ReadingListView readingListView;
+    private ReadingListViewModel readingListViewModel;
+
+    // Shared between reading list use cases to access same persistent JSON file.
+    private final FileReadingListDataAccessObject readingListDataAccessObject =
+            new FileReadingListDataAccessObject("reading_list.json");
 
 
     public AppBuilder() {
@@ -81,10 +91,9 @@ public class AppBuilder {
      * controller into SearchView.
      */
     public AppBuilder addSaveBookUseCase() {
-        // Persist saved books in local JSON file so
-        // it may be retrieved across different sessions.
-        final SaveBookDataAccessInterface dataAccessObject =
-                new FileReadingListDataAccessObject("reading_list.json");
+        // Reuse shared reading list DAO.
+        final SaveBookDataAccessInterface dataAccessObject = readingListDataAccessObject;
+
         final SaveBookOutputBoundary saveBookOutputBoundary =
                 new SaveBookPresenter(readingListViewModel);
         final SaveBookInputBoundary saveBookInteractor =
@@ -95,6 +104,26 @@ public class AppBuilder {
 
         SaveBookController saveBookController = new SaveBookController(saveBookInteractor);
         searchView.setSaveBookController(saveBookController);
+
+        return this;
+    }
+
+    public AppBuilder addLoadReadingListUseCase() {
+        final LoadReadingListDataAccessInterface dataAccessObject = readingListDataAccessObject;
+
+        final LoadReadingListOutputBoundary loadReadingListOutputBoundary =
+                new LoadReadingListPresenter(readingListViewModel);
+        final LoadReadingListInputBoundary loadReadingListInteractor =
+                new LoadReadingListInteractor(
+                        dataAccessObject,
+                        loadReadingListOutputBoundary
+                );
+
+        LoadReadingListController loadReadingListController =
+                new LoadReadingListController(loadReadingListInteractor);
+
+        // Restore saved books before app is displayed
+        loadReadingListController.execute();
 
         return this;
     }
@@ -122,6 +151,14 @@ public class AppBuilder {
 
         viewManagerModel.setState(SearchViewModel.VIEW_NAME);
         viewManagerModel.notifyViewChanged();
+
+        // Inform user if saved reading list could not be restored
+        String errorMessage =
+                readingListViewModel.getReadingListState().getErrorMessage();
+
+        if (errorMessage != null) {
+            JOptionPane.showMessageDialog(application, errorMessage);
+        }
 
         return application;
     }
