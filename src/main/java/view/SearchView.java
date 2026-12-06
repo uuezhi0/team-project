@@ -5,6 +5,10 @@ import interface_adapter.search.SearchController;
 import interface_adapter.search.SearchViewModel;
 import interface_adapter.search.SearchViewModelListener;
 
+import interface_adapter.ViewManagerModel;
+import interface_adapter.reading_list.ReadingListViewModel;
+import interface_adapter.save_book.SaveBookController;
+
 import javax.swing.*;
 import javax.swing.border.CompoundBorder;
 import javax.swing.border.EmptyBorder;
@@ -17,28 +21,40 @@ public class SearchView extends JPanel implements ActionListener, SearchViewMode
 
     private final SearchViewModel searchViewModel;
 
+    // Share with ReadingListView to access save feedback and maintain consistent reading list.
+    private final ReadingListViewModel readingListViewModel;
+    private final ViewManagerModel viewManagerModel;
+
     private final Font BOOK_TITLE_FONT = new Font("Georgia", Font.BOLD, 16);
 
     private final JTextField searchTextField = new JTextField(20);
     private final JTextField numRecordsTextField = new JTextField("10", 4);
+    private final JButton readingListButton;
     private final JButton searchButton;
 
     // Results live in their own panel inside a scroll pane
     private final JPanel resultsPanel = new JPanel();
     private final JScrollPane scrollPane;
 
+    private SaveBookController saveBookController = null;
     private SearchController searchController = null;
 
-    public SearchView(SearchViewModel searchViewModel) {
+    public SearchView(SearchViewModel searchViewModel,
+                      ReadingListViewModel readingListViewModel,
+                      ViewManagerModel viewManagerModel) {
         this.searchViewModel = searchViewModel;
+        this.readingListViewModel = readingListViewModel;
+        this.viewManagerModel = viewManagerModel;
+
         searchViewModel.addListener(this);
 
         searchButton = new JButton(SearchViewModel.SEARCH_BUTTON_LABEL);
+        readingListButton = new JButton(ReadingListViewModel.VIEW_NAME);
 
         // Overall layout: controls on top, scrolling results in the middle
         this.setLayout(new BorderLayout(0, 10));
         this.setBorder(new EmptyBorder(12, 12, 12, 12));
-        this.setPreferredSize(new Dimension(720, 650));
+        this.setPreferredSize(new Dimension(900, 650));
 
         // ---- Top bar: everything on ONE row ----
         JPanel controls = new JPanel(new FlowLayout(FlowLayout.CENTER, 10, 5));
@@ -47,6 +63,7 @@ public class SearchView extends JPanel implements ActionListener, SearchViewMode
         controls.add(new JLabel(SearchViewModel.NUM_RECORDS_LABEL));
         controls.add(numRecordsTextField);
         controls.add(searchButton);
+        controls.add(readingListButton);
         this.add(controls, BorderLayout.NORTH);
 
         // ---- Results area ----
@@ -70,6 +87,18 @@ public class SearchView extends JPanel implements ActionListener, SearchViewMode
                             String numRecords = numRecordsTextField.getText();
 
                             searchController.execute(topic, numRecords);
+                        }
+                    }
+                }
+        );
+
+        // Navigate to reading list using existing ViewManager and CardLayout nav system.
+        readingListButton.addActionListener(
+                new ActionListener() {
+                    public void actionPerformed(ActionEvent evt) {
+                        if (evt.getSource().equals(readingListButton)) {
+                            viewManagerModel.setState(ReadingListViewModel.VIEW_NAME);
+                            viewManagerModel.notifyViewChanged();
                         }
                     }
                 }
@@ -123,12 +152,49 @@ public class SearchView extends JPanel implements ActionListener, SearchViewMode
         card.add(authorLabel);
         card.add(callNumber);
 
+        // Each search result has its own Save Book button,
+        // so user can save directly from card.
+        JButton saveBookButton = new JButton(
+                ReadingListViewModel.SAVE_BUTTON_LABEL
+        );
+        saveBookButton.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent evt) {
+                if (evt.getSource().equals(saveBookButton)) {
+                    saveBookController.execute(book);
+                    displaySaveBookMessage();
+                }
+            }
+        });
+
+        card.add(Box.createVerticalStrut(4));
+        card.add(saveBookButton);
+
         // Let the card stretch horizontally but not vertically
         card.setMaximumSize(new Dimension(Integer.MAX_VALUE, card.getPreferredSize().height));
         return card;
     }
 
+    /**
+     * Displays success/error message prepared by SaveBookPresenter
+     * after a save attempt.
+     */
+    private void displaySaveBookMessage() {
+        String errorMessage = readingListViewModel.getReadingListState().getErrorMessage();
+        String successMessage = readingListViewModel.getReadingListState().getSuccessMessage();
+
+        if (errorMessage != null) {
+            JOptionPane.showMessageDialog(this, errorMessage);
+        } else if (successMessage != null) {
+            JOptionPane.showMessageDialog(this, successMessage);
+        }
+    }
+
     public void setSearchController(SearchController searchController) {
         this.searchController = searchController;
+    }
+
+    public void setSaveBookController(SaveBookController saveBookController) {
+        this.saveBookController = saveBookController;
     }
 }

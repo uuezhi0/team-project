@@ -1,6 +1,10 @@
 package app;
 
+import data_access.FileReadingListDataAccessObject;
 import interface_adapter.ViewManagerModel;
+import interface_adapter.reading_list.ReadingListViewModel;
+import interface_adapter.save_book.SaveBookController;
+import interface_adapter.save_book.SaveBookPresenter;
 import interface_adapter.search.SearchController;
 import interface_adapter.search.SearchPresenter;
 import interface_adapter.search.SearchViewModel;
@@ -8,6 +12,11 @@ import use_case.APIInterface;
 import use_case.search.SearchInputBoundary;
 import use_case.search.SearchInteractor;
 import use_case.search.SearchOutputBoundary;
+import use_case.save_book.SaveBookDataAccessInterface;
+import use_case.save_book.SaveBookInputBoundary;
+import use_case.save_book.SaveBookInteractor;
+import use_case.save_book.SaveBookOutputBoundary;
+import view.ReadingListView;
 import view.SearchView;
 import view.ViewManager;
 
@@ -20,6 +29,8 @@ public class AppBuilder {
     final ViewManagerModel viewManagerModel = new ViewManagerModel();
     ViewManager viewManager = new ViewManager(cardPanel, cardLayout, viewManagerModel);
 
+    private ReadingListView readingListView;
+    private ReadingListViewModel readingListViewModel;
     private SearchView searchView;
     private SearchViewModel searchViewModel;
 
@@ -28,13 +39,67 @@ public class AppBuilder {
         cardPanel.setLayout(cardLayout);
     }
 
+    /**
+     * Creates reading list view and registers it with
+     * existing CardLayout nav system.
+     *
+     * Required to be called before addSearchView() as both
+     * views share same ReadingListViewModel.
+     */
+    public AppBuilder addReadingListView() {
+        readingListViewModel = new ReadingListViewModel();
+
+        readingListView = new ReadingListView(
+                readingListViewModel,
+                viewManagerModel
+        );
+
+        cardPanel.add(readingListView, ReadingListViewModel.VIEW_NAME);
+
+        return this;
+    }
+
 
     public AppBuilder addSearchView() {
         searchViewModel = new SearchViewModel();
-        searchView = new SearchView(searchViewModel);
+
+        // Share ReadingListViewModel with Search View to
+        // display feedback when books are saved from search results.
+        searchView = new SearchView(
+                searchViewModel,
+                readingListViewModel,
+                viewManagerModel);
+
         cardPanel.add(searchView, SearchViewModel.VIEW_NAME);
+
         return this;
     }
+
+
+    /**
+     * Connects components of Save Book use case and adds its
+     * controller into SearchView.
+     */
+    public AppBuilder addSaveBookUseCase() {
+        // Persist saved books in local JSON file so
+        // it may be retrieved across different sessions.
+        final SaveBookDataAccessInterface dataAccessObject =
+                new FileReadingListDataAccessObject("reading_list.json");
+        final SaveBookOutputBoundary saveBookOutputBoundary =
+                new SaveBookPresenter(readingListViewModel);
+        final SaveBookInputBoundary saveBookInteractor =
+                new SaveBookInteractor(
+                        dataAccessObject,
+                        saveBookOutputBoundary
+                );
+
+        SaveBookController saveBookController = new SaveBookController(saveBookInteractor);
+        searchView.setSaveBookController(saveBookController);
+
+        return this;
+    }
+
+
     public AppBuilder addSearchUseCase() {
         final SearchOutputBoundary searchOutputBoundary = new SearchPresenter(viewManagerModel, searchViewModel);
         final APIInterface api = new API();
