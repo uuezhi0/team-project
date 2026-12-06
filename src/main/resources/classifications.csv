@@ -5519,6 +5519,10 @@ PZ(1)-90,PZ,1,90,Fiction and juvenile belles lettres,P,true,false
 PZ(1)-(4),PZ,1,4,Fiction in English,PZ(1)-90,true,true
 PZ5-90,PZ,5,90,Juvenile belles lettres,PZ(1)-90,false,false
 Q,Q,,,Science,,false,false
+Q1-390,Q,1,390,Science (General),Q,false,false
+Q1-295,Q,1,295,General,Q1-390,false,false
+Q300-390,Q,300,390,Cybernetics,Q1-390,false,false
+Q350-390,Q,350,390,Information theory,Q300-390,false,false
 QA1-939,QA,1,939,Mathematics,Q,false,false
 QA1-43,QA,1,43,General,QA1-939,false,false
 QA47-59,QA,47,59,Tables,QA1-939,false,false
@@ -5533,68 +5537,912 @@ QA299.6-433,QA,299.6,433,Analysis,QA1-939,false,false
 QA440-699,QA,440,699,Geometry. Trigonometry. Topology,QA1-939,false,false
 QA801-939,QA,801,939,Analytic mechanics,QA1-939,false,false
 QB1-991,QB,1,991,Astronomy,Q,false,false
+QB1-139,QB,1,139,General,QB1-991,false,false
+QB140-237,QB,140,237,Practical and spherical astronomy,QB1-991,false,false
+QB275-343,QB,275,343,Geodesy,QB1-991,false,false
+QB349-421,QB,349,421,Theoretical astronomy and celestial mechanics,QB1-991,false,false
+QB455-456,QB,455,456,Astrogeology,QB1-991,false,false
+QB460-466,QB,460,466,Astrophysics,QB1-991,false,false
+QB468-480,QB,468,480,Non-optical methods of astronomy,QB1-991,false,false
+QB495-903,QB,495,903,Descriptive astronomy,QB1-991,false,false
+QB500.5-785,QB,500.5,785,Solar system,QB495-903,false,false
+QB799-903,QB,799,903,Stars,QB495-903,false,false
+QB980-991,QB,980,991,Cosmogony. Cosmology,QB1-991,false,false
 QC1-999,QC,1,999,Physics,Q,false,false
+QC1-75,QC,1,75,General,QC1-999,false,false
+QC81-114,QC,81,114,Weights and measures,QC1-999,false,false
+QC120-168.85,QC,120,168.85,Descriptive and experimental mechanics,QC1-999,false,false
+QC170-197,QC,170,197,Atomic physics. Constitution and properties of matter Including molecular physics. relativity. quantum theory. and solid state physics,QC1-999,false,false
+QC221-246,QC,221,246,Acoustics. Sound,QC1-999,false,false
+QC251-338.5,QC,251,338.5,Heat,QC1-999,false,false
+QC310.15-319,QC,310.15,319,Thermodynamics,QC251-338.5,false,false
+QC350-467,QC,350,467,Optics. Light,QC1-999,false,false
+QC450-467,QC,450,467,Spectroscopy,QC350-467,false,false
+QC474-496.9,QC,474,496.9,Radiation physics (General),QC1-999,false,false
+QC501-766,QC,501,766,Electricity and magnetism,QC1-999,false,false
+QC501-(721),QC,501,721,Electricity,QC501-766,false,true
+QC669-675.8,QC,669,675.8,Electromagnetic theory,QC501-(721),false,false
+QC676-678.6,QC,676,678.6,Radio waves (Theory),QC501-(721),false,false
+QC701-715.4,QC,701,715.4,Electric discharge,QC501-(721),false,false
+QC717.6-718.8,QC,717.6,718.8,Plasma physics. Ionized gases,QC501-(721),false,false
+QC750-766,QC,750,766,Magnetism,QC501-766,false,false
+QC770-798,QC,770,798,Nuclear and particle physics. Atomic energy. Radioactivity,QC1-999,false,false
+QC793-793.5,QC,793,793.5,Elementary particle physics,QC770-798,false,false
+QC794.95-798,QC,794.95,798,Radioactivity and radioactive substances,QC770-798,false,false
+QC801-809,QC,801,809,Geophysics. Cosmic physics,QC1-999,false,false
+QC811-849,QC,811,849,Geomagnetism,QC1-999,false,false
+QC851-999,QC,851,999,Meteorology. Climatology Including the earth's atmosphere,QC1-999,false,false
+QC974.5-976,QC,974.5,976,Meteorological optics,QC851-999,false,false
+QC980-999,QC,980,999,Climatology and weather,QC851-999,false,false
+QC994.95-999,QC,994.95,999,Weather forecasting,QC980-999,false,false
 QD1-999,QD,1,999,Chemistry,Q,false,false
+QD1-65,QD,1,65,General Including alchemy,QD1-999,false,false
+QD71-142,QD,71,142,Analytical chemistry,QD1-999,false,false
+QD146-197,QD,146,197,Inorganic chemistry,QD1-999,false,false
+QD241-441,QD,241,441,Organic chemistry,QD1-999,false,false
+QD415-436,QD,415,436,Biochemistry,QD241-441,false,false
+QD450-801,QD,450,801,Physical and theoretical chemistry,QD1-999,false,false
+QD625-655,QD,625,655,Radiation chemistry,QD450-801,false,false
+QD701-731,QD,701,731,Photochemistry,QD450-801,false,false
+QD901-999,QD,901,999,Crystallography,QD1-999,false,false
 QE1-996.5,QE,1,996.5,Geology,Q,false,false
+QE1-350.62,QE,1,350.62,General Including geographical divisions,QE1-996.5,false,false
+QE351-399.2,QE,351,399.2,Mineralogy,QE1-996.5,false,false
+QE420-499,QE,420,499,Petrology,QE1-996.5,false,false
+QE500-639.5,QE,500,639.5,Dynamic and structural geology,QE1-996.5,false,false
+QE521-545,QE,521,545,Volcanoes and earthquakes,QE500-639.5,false,false
+QE601-613.5,QE,601,613.5,Structural geology,QE500-639.5,false,false
+QE640-699,QE,640,699,Stratigraphy,QE1-996.5,false,false
+QE701-760,QE,701,760,Paleontology,QE1-996.5,false,false
+QE760.8-899.2,QE,760.8,899.2,Paleozoology,QE1-996.5,false,false
+QE901-996.5,QE,901,996.5,Paleobotany,QE1-996.5,false,false
 QH1-705.5,QH,1,705.5,Natural history. Biology,Q,false,false
+QH1-278.5,QH,1,278.5,Natural history (General),QH1-705.5,false,false
+QH1-(199.5),QH,1,199.5,General Including nature conservation. geographical distribution,QH1-278.5,false,true
+QH201-278.5,QH,201,278.5,Microscopy,QH1-278.5,false,false
+QH301-705.5,QH,301,705.5,Biology (General),QH1-705.5,false,false
+QH359-425,QH,359,425,Evolution,QH301-705.5,false,false
+QH426-470,QH,426,470,Genetics,QH301-705.5,false,false
+QH471-489,QH,471,489,Reproduction,QH301-705.5,false,false
+QH501-531,QH,501,531,Life,QH301-705.5,false,false
+QH540-549.5,QH,540,549.5,Ecology,QH301-705.5,false,false
+QH573-671,QH,573,671,Cytology,QH301-705.5,false,false
+QH705-705.5,QH,705,705.5,Economic biology,QH301-705.5,false,false
 QK1-989,QK,1,989,Botany,Q,false,false
+QK1-474.5,QK,1,474.5,General Including geographical distribution,QK1-989,false,false
+QK474.8-495,QK,474.8,495,Spermatophyta. Phanerogams,QK1-989,false,false
+QK494-494.5,QK,494,494.5,Gymnosperms,QK474.8-495,false,false
+QK495,QK,495,495,Angiosperms,QK474.8-495,false,false
+QK504-(638),QK,504,638,Cryptogams,QK1-989,false,true
+QK640-(707),QK,640,707,Plant anatomy,QK1-989,false,true
+QK710-899,QK,710,899,Plant physiology,QK1-989,false,false
+QK900-989,QK,900,989,Plant ecology,QK1-989,false,false
 QL1-991,QL,1,991,Zoology,Q,false,false
+QL1-355,QL,1,355,General Including geographical distribution,QL1-991,false,false
+QL360-599.82,QL,360,599.82,Invertebrates,QL1-991,false,false
+QL461-599.82,QL,461,599.82,Insects,QL360-599.82,false,false
+QL605-739.8,QL,605,739.8,Chordates. Vertebrates,QL1-991,false,false
+QL614-639.8,QL,614,639.8,Fishes,QL605-739.8,false,false
+QL640-669.3,QL,640,669.3,Reptiles and amphibians,QL605-739.8,false,false
+QL671-699,QL,671,699,Birds,QL605-739.8,false,false
+QL700-739.8,QL,700,739.8,Mammals,QL605-739.8,false,false
+QL750-795,QL,750,795,Animal behavior,QL1-991,false,false
+QL791-795,QL,791,795,Stories and anecdotes,QL750-795,false,false
+QL799-799.5,QL,799,799.5,Morphology,QL1-991,false,false
+QL801-950.9,QL,801,950.9,Anatomy,QL1-991,false,false
+QL951-991,QL,951,991,Embryology,QL1-991,false,false
 QM1-695,QM,1,695,Human anatomy,Q,false,false
+QM1-511,QM,1,511,General,QM1-695,false,false
+QM531-549,QM,531,549,Regional anatomy,QM1-695,false,false
+QM550-577.8,QM,550,577.8,Human and comparative histology,QM1-695,false,false
+QM601-695,QM,601,695,Human embryology,QM1-695,false,false
 QP1-(981),QP,1,981,Physiology,Q,false,true
+QP1-345,QP,1,345,General Including influence of the environment,QP1-(981),false,false
+QP351-495,QP,351,495,Neurophysiology and neuropsychology,QP1-(981),false,false
+QP501-801,QP,501,801,Animal biochemistry,QP1-(981),false,false
+QP(901)-(981),QP,901,981,Experimental pharmacology,QP1-(981),true,true
 QR1-502,QR,1,502,Microbiology,Q,false,false
+QR1-74.5,QR,1,74.5,General,QR1-502,false,false
+QR75-99.5,QR,75,99.5,Bacteria,QR1-502,false,false
+QR99.6-99.8,QR,99.6,99.8,Cyanobacteria,QR1-502,false,false
+QR100-130,QR,100,130,Microbial ecology,QR1-502,false,false
+QR171,QR,171,171,Microorganisms in the animal body,QR1-502,false,false
+QR180-189.5,QR,180,189.5,Immunology,QR1-502,false,false
+QR355-502,QR,355,502,Virology,QR1-502,false,false
 R,R,,,Medicine,,false,false
 R5-920,R,5,920,Medicine (General),R,false,false
+R5-130.5,R,5,130.5,General works,R5-920,false,false
+R131-687,R,131,687,History of medicine. Medical expeditions,R5-920,false,false
+R690-697,R,690,697,Medicine as a profession. Physicians,R5-920,false,false
+R702-703,R,702,703,Medicine and the humanities. Medicine and disease in relation to history. literature. etc.,R5-920,false,false
+R711-713.97,R,711,713.97,Directories,R5-920,false,false
+R722-722.32,R,722,722.32,Missionary medicine. Medical missionaries,R5-920,false,false
+R723-726,R,723,726,Medical philosophy. Medical ethics,R5-920,false,false
+R726.5-726.8,R,726.5,726.8,Medicine and disease in relation to psychology. Terminal care. Dying,R5-920,false,false
+R727-727.5,R,727,727.5,Medical personnel and the public. Physician and the public,R5-920,false,false
+R728-733,R,728,733,Practice of medicine. Medical practice economics,R5-920,false,false
+R735-854,R,735,854,Medical education. Medical schools. Research,R5-920,false,false
+R855-855.5,R,855,855.5,Medical technology,R5-920,false,false
+R856-857,R,856,857,Biomedical engineering. Electronics. Instrumentation,R5-920,false,false
+R858-859.7,R,858,859.7,Computer applications to medicine. Medical informatics,R5-920,false,false
+R864,R,864,864,Medical records,R5-920,false,false
+R895-920,R,895,920,Medical physics. Medical radiology. Nuclear medicine,R5-920,false,false
 RA1-1270,RA,1,1270,Public aspects of medicine,R,false,false
+RA1-418.5,RA,1,418.5,Medicine and the state,RA1-1270,false,false
+RA396,RA,396,396,Regulation of medical education. Licensure,RA1-418.5,false,false
+RA398,RA,398,398,Registration of physicians. pharmacists. etc.,RA1-418.5,false,false
+RA399,RA,399,399,Regulation of medical practice. Evaluation and quality control of medical care. Medical audit,RA1-418.5,false,false
+RA405,RA,405,405,Death certification,RA1-418.5,false,false
+RA407-409.5,RA,407,409.5,Health status indicators. Medical statistics and surveys,RA1-418.5,false,false
+RA410-410.9,RA,410,410.9,Medical economics. Economics of medical care. Employment,RA1-418.5,false,false
+RA411-415,RA,411,415,Provisions for personal medical care. Medical care plans,RA1-418.5,false,false
+RA418-418.5,RA,418,418.5,Medicine and society. Social medicine. Medical sociology,RA1-418.5,false,false
+RA421-790.95,RA,421,790.95,Public health. Hygiene. Preventive medicine,RA1-1270,false,false
+RA428-428.5,RA,428,428.5,Public health laboratories. institutes. etc.,RA421-790.95,false,false
+RA440-440.87,RA,440,440.87,Study and teaching. Research,RA421-790.95,false,false
+RA565-600,RA,565,600,Environmental health Including sewage disposal. air pollution. nuisances. water supply,RA421-790.95,false,false
+RA601-602,RA,601,602,Food and food supply in relation to public health,RA421-790.95,false,false
+RA604-618,RA,604,618,Parks. public baths. public carriers. buildings. etc.,RA421-790.95,false,false
+RA619-637,RA,619,637,Disposal of the dead. Undertaking. Burial. Cremation. Cemeteries,RA421-790.95,false,false
+RA638,RA,638,638,Immunity and immunization in relation to public health,RA421-790.95,false,false
+RA639-642,RA,639,642,Transmission of disease,RA421-790.95,false,false
+RA643-645,RA,643,645,Disease (Communicable and noninfectious) and public health,RA421-790.95,false,false
+RA645.3-645.37,RA,645.3,645.37,Home health care services,RA421-790.95,false,false
+RA645.5-645.9,RA,645.5,645.9,Emergency medical services,RA421-790.95,false,false
+RA646-648.3,RA,646,648.3,War and public health,RA421-790.95,false,false
+RA648.5-767,RA,648.5,767,Epidemics. Epidemiology. Quarantine. Disinfection,RA421-790.95,false,false
+RA771-771.7,RA,771,771.7,Rural health and hygiene. Rural health services,RA421-790.95,false,false
+RA773-788,RA,773,788,Personal health and hygiene Including clothing. bathing. exercise. travel. nutrition. sleep. sex hygiene,RA421-790.95,false,false
+RA790-790.95,RA,790,790.95,Mental health. Mental illness prevention,RA421-790.95,false,false
+RA791-954,RA,791,954,Medical geography. Climatology. Meteorology,RA1-1270,false,false
+RA960-1000.5,RA,960,1000.5,Medical centers. Hospitals. Dispensaries. Clinics Including ambulance service. nursing homes. hospices,RA1-1270,false,false
+RA1001-1171,RA,1001,1171,Forensic medicine. Medical jurisprudence. Legal medicine,RA1-1270,false,false
+RA1190-1270,RA,1190,1270,Toxicology. Poisons,RA1-1270,false,false
 RB1-214,RB,1,214,Pathology,R,false,false
+RB1-17,RB,1,17,General works,RB1-214,false,false
+RB24-33,RB,24,33,Pathological anatomy and histology,RB1-214,false,false
+RB37-56.5,RB,37,56.5,Clinical pathology. Laboratory technique,RB1-214,false,false
+RB57,RB,57,57,Post-mortem examination. Autopsies,RB1-214,false,false
+RB127-150,RB,127,150,Manifestations of disease,RB1-214,false,false
+RB151-214,RB,151,214,Theories of disease. Etiology. Pathogenesis,RB1-214,false,false
 RC31-1245,RC,31,1245,Internal medicine,R,false,false
+RC49-52,RC,49,52,Psychosomatic medicine,RC31-1245,false,false
+RC71-78.7,RC,71,78.7,Examination. Diagnosis Including radiography,RC31-1245,false,false
+RC81-82,RC,81,82,Popular medicine,RC31-1245,false,false
+RC86-88.9,RC,86,88.9,Medical emergencies. Critical care. Intensive care. First aid,RC31-1245,false,false
+RC91-103,RC,91,103,Disease due to physical and chemical agents,RC31-1245,false,false
+RC109-216,RC,109,216,Infectious and parasitic diseases,RC31-1245,false,false
+RC251,RC,251,251,Constitutional diseases (General),RC31-1245,false,false
+RC254-282,RC,254,282,Neoplasms. Tumors. Oncology Including cancer and carcinogens,RC31-1245,false,false
+RC306-320.5,RC,306,320.5,Tuberculosis,RC31-1245,false,false
+RC321-571,RC,321,571,Neurosciences. Biological psychiatry. Neuropsychiatry,RC31-1245,false,false
+RC346-429,RC,346,429,Neurology. Diseases of the nervous system Including speech disorders,RC321-571,false,false
+RC435-571,RC,435,571,Psychiatry,RC321-571,false,false
+RC475-489,RC,475,489,Therapeutics. Psychotherapy,RC435-571,false,false
+RC490-499,RC,490,499,Hypnotism and hypnosis. Suggestion therapy,RC435-571,false,false
+RC500-510,RC,500,510,Psychoanalysis,RC435-571,false,false
+RC512-569.5,RC,512,569.5,Psychopathology,RC435-571,false,false
+RC512-528,RC,512,528,Psychoses,RC512-569.5,false,false
+RC530-552,RC,530,552,Neuroses,RC512-569.5,false,false
+RC554-569.5,RC,554,569.5,Personality disorders. Behavior problems Including sexual problems. drug abuse. suicide. child abuse,RC512-569.5,false,false
+RC569.7-571,RC,569.7,571,Mental retardation. Developmental disabilities,RC435-571,false,false
+RC581-951,RC,581,951,Specialties of internal medicine,RC31-1245,false,false
+RC581-607,RC,581,607,Immunologic diseases. Allergy,RC581-951,false,false
+RC620-627,RC,620,627,Nutritional diseases. Deficiency diseases,RC581-951,false,false
+RC627.5-632,RC,627.5,632,Metabolic diseases,RC581-951,false,false
+RC633-647.5,RC,633,647.5,Diseases of the blood and blood-forming organs,RC581-951,false,false
+RC648-665,RC,648,665,Diseases of the endocrine glands. Clinical endocrinology,RC581-951,false,false
+RC666-701,RC,666,701,Diseases of the circulatory (Cardiovascular) system,RC581-951,false,false
+RC705-779,RC,705,779,Diseases of the respiratory system,RC581-951,false,false
+RC799-869,RC,799,869,Diseases of the digestive system. Gastroenterology,RC581-951,false,false
+RC870-923,RC,870,923,Diseases of the genitourinary system. Urology,RC581-951,false,false
+RC924-924.5,RC,924,924.5,Diseases of the connective tissues,RC581-951,false,false
+RC925-935,RC,925,935,Diseases of the musculoskeletal system,RC581-951,false,false
+RC952-1245,RC,952,1245,Special situations and conditions,RC31-1245,false,false
+RC952-954.6,RC,952,954.6,Geriatrics,RC952-1245,false,false
+RC955-962,RC,955,962,Arctic medicine. Tropical medicine,RC952-1245,false,false
+RC963-969,RC,963,969,Industrial medicine. Industrial hygiene,RC952-1245,false,false
+RC970-986,RC,970,986,Military medicine. Naval medicine,RC952-1245,false,false
+RC1000-1020,RC,1000,1020,Submarine medicine,RC952-1245,false,false
+RC1030-1160,RC,1030,1160,Transportation medicine Including automotive. aviation. and space medicine,RC952-1245,false,false
+RC1200-1245,RC,1200,1245,Sports medicine,RC952-1245,false,false
 RD1-811,RD,1,811,Surgery,R,false,false
+RD1-31.7,RD,1,31.7,General works,RD1-811,false,false
+RD32-33.9,RD,32,33.9,Operative surgery. Technique of surgical operations,RD1-811,false,false
+RD49-52,RD,49,52,Surgical therapeutics. Preoperative and postoperative care,RD1-811,false,false
+RD57,RD,57,57,Surgical pathology,RD1-811,false,false
+RD58,RD,58,58,Reparative processes after operations (Physiological),RD1-811,false,false
+RD59,RD,59,59,Surgical shock. Traumatic shock,RD1-811,false,false
+RD63-76,RD,63,76,Operating rooms and theaters. Instruments. apparatus. and appliances,RD1-811,false,false
+RD78.3-87.3,RD,78.3,87.3,Anesthesiology,RD1-811,false,false
+RD91-91.5,RD,91,91.5,Asepsis and antisepsis. Sterilization (Operative),RD1-811,false,false
+RD92-97.8,RD,92,97.8,Emergency surgery. Wounds and injuries,RD1-811,false,false
+RD98-98.4,RD,98,98.4,Surgical complications,RD1-811,false,false
+RD99-99.35,RD,99,99.35,Surgical nursing,RD1-811,false,false
+RD101-104,RD,101,104,Fractures (General),RD1-811,false,false
+RD118-120.5,RD,118,120.5,Plastic surgery. Reparative surgery,RD1-811,false,false
+RD120.6-129.8,RD,120.6,129.8,Transplantation of organs. tissues. etc.,RD1-811,false,false
+RD130,RD,130,130,Prosthesis. Artificial organs,RD1-811,false,false
+RD137-145,RD,137,145,Surgery in childhood. adolescence. pregnancy. old age,RD1-811,false,false
+RD151-498,RD,151,498,Military and naval surgery,RD1-811,false,false
+RD520-599.5,RD,520,599.5,Surgery by region. system. or organ,RD1-811,false,false
+RD651-678,RD,651,678,Neoplasms. Tumors. Oncology,RD1-811,false,false
+RD680-688,RD,680,688,Diseases of the locomotor system (Surgical treatment),RD1-811,false,false
+RD701-811,RD,701,811,Orthopedic surgery,RD1-811,false,false
+RD792-811,RD,792,811,Physical rehabilitation,RD701-811,false,false
 RE1-994,RE,1,994,Ophthalmology,R,false,false
+RE75-79,RE,75,79,Examination. Diagnosis,RE1-994,false,false
+RE80-87,RE,80,87,Eye surgery,RE1-994,false,false
+RE88,RE,88,88,Ophthalmic nursing,RE1-994,false,false
+RE89,RE,89,89,Eye banks,RE1-994,false,false
+RE91-912,RE,91,912,Particular diseases of the eye,RE1-994,false,false
+RE918-921,RE,918,921,Color vision tests. charts. etc.,RE1-994,false,false
+RE925-939,RE,925,939,Refraction and errors of refraction and accommodation,RE1-994,false,false
+RE939.2-981,RE,939.2,981,Optometry. Opticians. Eyeglasses,RE1-994,false,false
+RE986-988,RE,986,988,Artificial eyes and other prostheses,RE1-994,false,false
+RE991-992,RE,991,992,Ocular therapeutics,RE1-994,false,false
 RF1-547,RF,1,547,Otorhinolaryngology,R,false,false
+RF110-320,RF,110,320,Otology. Diseases of the ear,RF1-547,false,false
+RF341-437,RF,341,437,Rhinology. Diseases of the nose. accessory sinuses. and nasopharynx,RF1-547,false,false
+RF460-547,RF,460,547,Laryngology. Diseases of the throat,RF1-547,false,false
 RG1-991,RG,1,991,Gynecology and obstetrics,R,false,false
+RG104-104.7,RG,104,104.7,Operative gynecology,RG1-991,false,false
+RG133-137.6,RG,133,137.6,Conception. Artificial insemination. Contraception,RG1-991,false,false
+RG138,RG,138,138,Sterilization of women,RG1-991,false,false
+RG159-208,RG,159,208,Functional and systemic disorders. Endocrine gynecology,RG1-991,false,false
+RG211-483,RG,211,483,Abnormalities and diseases of the female genital organs,RG1-991,false,false
+RG484-485,RG,484,485,Urogynecology and obstetric urology. Urogynecologic surgery,RG1-991,false,false
+RG491-499,RG,491,499,Diseases of the breast,RG1-991,false,false
+RG500-991,RG,500,991,Obstetrics,RG1-991,false,false
+RG551-591,RG,551,591,Pregnancy,RG500-991,false,false
+RG600-650,RG,600,650,The embryo and fetus,RG500-991,false,false
+RG648,RG,648,648,Spontaneous abortion. Miscarriage,RG600-650,false,false
+RG651-721,RG,651,721,Labor. Parturition,RG500-991,false,false
+RG725-791,RG,725,791,Obstetric operations. Operative obstetrics,RG500-991,false,false
+RG801-871,RG,801,871,Puerperal state,RG500-991,false,false
+RG940-991,RG,940,991,Maternal care. Prenatal care services,RG500-991,false,false
 RJ1-570,RJ,1,570,Pediatrics,R,false,false
+RJ47.3-47.4,RJ,47.3,47.4,Genetic aspects,RJ1-570,false,false
+RJ50-51,RJ,50,51,Examination. Diagnosis,RJ1-570,false,false
+RJ52-53,RJ,52,53,Therapeutics,RJ1-570,false,false
+RJ59-60,RJ,59,60,Infant and neonatal morbidity and mortality,RJ1-570,false,false
+RJ91,RJ,91,91,Supposed prenatal influence. Prenatal culture. Stirpiculture,RJ1-570,false,false
+RJ101-103,RJ,101,103,Child health. Child health services,RJ1-570,false,false
+RJ125-145,RJ,125,145,Physiology of children and adolescents,RJ1-570,false,false
+RJ206-235,RJ,206,235,Nutrition and feeding of children and adolescents,RJ1-570,false,false
+RJ240,RJ,240,240,Immunization of children (General),RJ1-570,false,false
+RJ242-243,RJ,242,243,Hospital care,RJ1-570,false,false
+RJ245-247,RJ,245,247,Nursing of children. Pediatric nursing,RJ1-570,false,false
+RJ250-250.3,RJ,250,250.3,Premature infants,RJ1-570,false,false
+RJ251-325,RJ,251,325,Newborn infants Including physiology. care. treatment. diseases,RJ1-570,false,false
+RJ370-550,RJ,370,550,Diseases of children and adolescents,RJ1-570,false,false
+RJ499-507,RJ,499,507,Mental disorders. Child psychiatry,RJ370-550,false,false
 RK1-715,RK,1,715,Dentistry,R,false,false
+RK58-59.3,RK,58,59.3,Practice of dentistry. Dental economics,RK1-715,false,false
+RK60.7-60.8,RK,60.7,60.8,Preventive dentistry,RK1-715,false,false
+RK280,RK,280,280,Oral and dental anatomy and physiology,RK1-715,false,false
+RK301-493,RK,301,493,Oral and dental medicine. Pathology. Diseases,RK1-715,false,false
+RK501-519,RK,501,519,Operative dentistry. Restorative dentistry,RK1-715,false,false
+RK520-528,RK,520,528,Orthodontics,RK1-715,false,false
+RK529-535,RK,529,535,Oral surgery,RK1-715,false,false
+RK641-667,RK,641,667,Prosthetic dentistry. Prosthodontics,RK1-715,false,false
 RL1-803,RL,1,803,Dermatology,R,false,false
+RL87-94,RL,87,94,Care and hygiene,RL1-803,false,false
+RL95,RL,95,95,Pathological anatomy,RL1-803,false,false
+RL110-120,RL,110,120,Therapeutics,RL1-803,false,false
+RL130-169,RL,130,169,Diseases of the glands. hair. nails,RL1-803,false,false
+RL201-331,RL,201,331,Hyperemias. inflammations. and infections of the skin,RL1-803,false,false
+RL391-489,RL,391,489,Atrophies. Hypertrophies,RL1-803,false,false
+RL675,RL,675,675,Chronic ulcer of the skin. Bedsores,RL1-803,false,false
+RL701-751,RL,701,751,Diseases due to psychosomatic and nerve disorders. Dermatoneuroses,RL1-803,false,false
+RL760-785,RL,760,785,Diseases due to parasites,RL1-803,false,false
+RL790,RL,790,790,Pigmentations. Albinism,RL1-803,false,false
+RL793,RL,793,793,Congenital disorders of the skin. Nevi. Moles,RL1-803,false,false
 RM1-950,RM,1,950,Therapeutics. Pharmacology,R,false,false
+RM138,RM,138,138,Drug prescribing,RM1-950,false,false
+RM139,RM,139,139,Prescription writing,RM1-950,false,false
+RM146-146.7,RM,146,146.7,Misuse of therapeutic drugs. Medication errors,RM1-950,false,false
+RM147-180,RM,147,180,Administration of drugs and other therapeutic agents,RM1-950,false,false
+RM182-190,RM,182,190,Other therapeutic procedures Including acupuncture. pneumatic aspiration. spinal puncture. pericardial puncture,RM1-950,false,false
+RM214-258,RM,214,258,Diet therapy. Dietary cookbooks,RM1-950,false,false
+RM259,RM,259,259,Vitamin therapy,RM1-950,false,false
+RM260-263,RM,260,263,Chemotherapy,RM1-950,false,false
+RM265-267,RM,265,267,Antibiotic therapy. Antibiotics,RM1-950,false,false
+RM270-282,RM,270,282,Immunotherapy. Serotherapy,RM1-950,false,false
+RM283-298,RM,283,298,Endocrinotherapy. Organotherapy,RM1-950,false,false
+RM300-666,RM,300,666,Drugs and their actions,RM1-950,false,false
+RM671-671.5,RM,671,671.5,Nonprescription drugs. Patent medicines,RM1-950,false,false
+RM695-893,RM,695,893,Physical medicine. Physical therapy Including massage. exercise. occupational therapy. hydrotherapy. phototherapy. radiotherapy. thermotherapy. electrotherapy,RM1-950,false,false
+RM930-931,RM,930,931,Rehabilitation therapy,RM1-950,false,false
+RM950,RM,950,950,Rehabilitation technology,RM1-950,false,false
 RS1-441,RS,1,441,Pharmacy and materia medica,R,false,false
+RS125-131.9,RS,125,131.9,Formularies. Collected prescriptions,RS1-441,false,false
+RS139-141.9,RS,139,141.9,Pharmacopoeias,RS1-441,false,false
+RS151.2-151.9,RS,151.2,151.9,Dispensatories,RS1-441,false,false
+RS153-441,RS,153,441,Materia medica,RS1-441,false,false
+RS160-167,RS,160,167,Pharmacognosy. Pharmaceutical substances (Plant. animal. and inorganic),RS153-441,false,false
+RS189-190,RS,189,190,Assay methods. Standardization. Analysis,RS153-441,false,false
+RS192-199,RS,192,199,Pharmaceutical technology,RS153-441,false,false
+RS200-201,RS,200,201,Pharmaceutical dosage forms,RS153-441,false,false
+RS250-252,RS,250,252,Commercial preparations. Patent medicines,RS153-441,false,false
+RS355-356,RS,355,356,Pharmaceutical supplies,RS153-441,false,false
+RS400-431,RS,400,431,Pharmaceutical chemistry,RS153-441,false,false
+RS441,RS,441,441,Microscopical examination of drugs,RS153-441,false,false
 RT1-120,RT,1,120,Nursing,R,false,false
+RT89-120,RT,89,120,Specialties in nursing,RT1-120,false,false
 RV1-431,RV,1,431,Botanic. Thomsonian and eclectic medicine,R,false,false
 RX1-681,RX,1,681,Homeopathy,R,false,false
+RX211-581,RX,211,581,Diseases. treatment. etc.,RX1-681,false,false
+RX601-675,RX,601,675,Materia medica and therapeutics,RX1-681,false,false
 RZ201-999,RZ,201,999,Other systems of medicine,R,false,false
+RZ201-275,RZ,201,275,Chiropractic,RZ201-999,false,false
+RZ301-397.5,RZ,301,397.5,Osteopathy,RZ201-999,false,false
+RZ399,RZ,399,399,Osteo-magnetics. neuropathy. etc.. A-Z,RZ201-999,false,false
+RZ400-408,RZ,400,408,Mental healing,RZ201-999,false,false
+RZ409.7-999,RZ,409.7,999,Miscellaneous systems and treatments Including magnetotherapy. mesmerism. naturopathy. organomic medicine. phrenology. radiesthesia,RZ201-999,false,false
 S,S,,,Agriculture,,false,false
 S1-(972),S,1,972,Agriculture (General),S,false,true
+S21-400.5,S,21,400.5,Documents and other collections,S1-(972),false,false
+S403,S,403,403,Agricultural missions. voyages. etc.,S1-(972),false,false
+S419-482,S,419,482,History,S1-(972),false,false
+S530-559,S,530,559,Agricultural education,S1-(972),false,false
+S539.5-542.3,S,539.5,542.3,Research. Experimentation,S530-559,false,false
+S544-545.53,S,544,545.53,Agricultural extension work,S530-559,false,false
+S548-548.6,S,548,548.6,Historic farms,S530-559,false,false
+S550-559,S,550,559,Exhibitions. Fairs,S530-559,false,false
+S560-571.5,S,560,571.5,Farm economics. Farm management. Agricultural mathematics Including production standards. record keeping. farmwork rates. marketing,S1-(972),false,false
+S583-587.73,S,583,587.73,Agricultural chemistry. Agricultural chemicals,S1-(972),false,false
+S588.4-589.6,S,588.4,589.6,Agricultural physics Including radioisotopes in agriculture,S1-(972),false,false
+S589.7,S,589.7,589.7,Agricultural ecology (General),S1-(972),false,false
+S589.75-589.76,S,589.75,589.76,Agriculture and the environment,S1-(972),false,false
+S589.8-589.87,S,589.8,589.87,Plant growing media. Potting soils,S1-(972),false,false
+S590-599.9,S,590,599.9,Soils. Soil science Including soil surveys. soil chemistry. soil structure. soil-plant relationships,S1-(972),false,false
+S600-600.7,S,600,600.7,Agricultural meteorology. Crops and climate,S1-(972),false,false
+S602.5-604.37,S,602.5,604.37,Methods and systems of culture. Cropping systems Including fallowing. rotation of crops. plowing,S1-(972),false,false
+S604.5-604.64,S,604.5,604.64,Agricultural conservation,S1-(972),false,false
+S604.8-621.5,S,604.8,621.5,Melioration: Improvement. reclamation. fertilization. irrigation. etc.. of lands,S1-(972),false,false
+S605.5,S,605.5,605.5,Organic farming. Organiculture,S604.8-621.5,false,false
+S606-621.5,S,606,621.5,Special classes of lands and reclamation methods Including woodlands. burning of lands. deserts. saline environments. moors,S604.8-621.5,false,false
+S622-627,S,622,627,Soil conservation and protection,S1-(972),false,false
+S631-667,S,631,667,Fertilizers and improvement of the soil,S1-(972),false,false
+S671-760.5,S,671,760.5,Farm machinery and farm engineering,S1-(972),false,false
+S770-790.3,S,770,790.3,Agricultural structures. Farm buildings,S1-(972),false,false
+S900-(972),S,900,972,Conservation of natural resources Including land conservation,S1-(972),false,true
 SB1-1110,SB,1,1110,Plant culture,S,false,false
+SB39,SB,39,39,Horticultural voyages. etc.,SB1-1110,false,false
+SB71-87,SB,71,87,History,SB1-1110,false,false
+SB107-109,SB,107,109,Economic botany,SB1-1110,false,false
+SB109.7-111,SB,109.7,111,Methods for special areas Including cold regions. dry farming. tropical agriculture,SB1-1110,false,false
+SB112,SB,112,112,Irrigation farming,SB1-1110,false,false
+SB113.2-118.46,SB,113.2,118.46,Seeds. Seed technology,SB1-1110,false,false
+SB118.48-118.75,SB,118.48,118.75,Nurseries. Nursery industry,SB1-1110,false,false
+SB119-124,SB,119,124,Propagation Including breeding. selection. grafting. air layering,SB1-1110,false,false
+SB125,SB,125,125,Training and pruning,SB1-1110,false,false
+SB126,SB,126,126,Artificial light gardening,SB1-1110,false,false
+SB126.5-126.57,SB,126.5,126.57,Hydroponics. Soilless agriculture,SB1-1110,false,false
+SB127,SB,127,127,Forcing,SB1-1110,false,false
+SB128,SB,128,128,Growth regulators,SB1-1110,false,false
+SB129-130,SB,129,130,Harvesting. curing. storage,SB1-1110,false,false
+SB169-172.5,SB,169,172.5,Tree crops,SB1-1110,false,false
+SB175-177,SB,175,177,Food crops,SB1-1110,false,false
+SB183-317,SB,183,317,Field crops Including cereals. forage crops. grasses. legumes. root crops. sugar plants. textile plants. alkaloidal plants. medicinal plants,SB1-1110,false,false
+SB317.5-319.864,SB,317.5,319.864,Horticulture. Horticultural crops,SB1-1110,false,false
+SB320-353.5,SB,320,353.5,Vegetables,SB1-1110,false,false
+SB354-402,SB,354,402,Fruit and fruit culture,SB1-1110,false,false
+SB381-386,SB,381,386,Berries and small fruits,SB354-402,false,false
+SB387-399,SB,387,399,Grape culture. Viticulture,SB354-402,false,false
+SB401,SB,401,401,Nuts,SB354-402,false,false
+SB403-450.87,SB,403,450.87,Flowers and flower culture. Ornamental plants,SB1-1110,false,false
+SB406.7-406.83,SB,406.7,406.83,Plant propagation,SB403-450.87,false,false
+SB409-413,SB,409,413,Culture of individual plants,SB403-450.87,false,false
+SB414,SB,414,414,Forcing,SB403-450.87,false,false
+SB414.6-417,SB,414.6,417,Greenhouses and greenhouse culture,SB403-450.87,false,false
+SB418-418.4,SB,418,418.4,Container gardening,SB403-450.87,false,false
+SB419-419.3,SB,419,419.3,Indoor gardening and houseplants,SB403-450.87,false,false
+SB419.5,SB,419.5,419.5,Roof gardening. Balcony gardening,SB403-450.87,false,false
+SB421-439.8,SB,421,439.8,Classes of plants Including annuals. climbers. ferns. lawns. perennials. shrubs,SB403-450.87,false,false
+SB441-441.75,SB,441,441.75,Flower shows. Exhibitions,SB403-450.87,false,false
+SB442.5,SB,442.5,442.5,Care and preparation of cut flowers and ornamental plants for market,SB403-450.87,false,false
+SB442.8-443.4,SB,442.8,443.4,Marketing. Cut flower industry. Florists,SB403-450.87,false,false
+SB446-446.6,SB,446,446.6,Horticultural service industry,SB403-450.87,false,false
+SB447,SB,447,447,Preservation and reproduction of flowers. fruits. etc.,SB403-450.87,false,false
+SB447.5,SB,447.5,447.5,Bonkei. Tray landscapes,SB403-450.87,false,false
+SB449-450.87,SB,449,450.87,Flower arrangement and decoration,SB403-450.87,false,false
+SB450.9-467.8,SB,450.9,467.8,Gardens and gardening,SB1-1110,false,false
+SB469-(476.4),SB,469,476.4,Landscape gardening. Landscape architecture,SB1-1110,false,true
+SB481-486,SB,481,486,Parks and public reservations Including theory. management. history,SB1-1110,false,false
+SB599-990.5,SB,599,990.5,Pests and diseases,SB1-1110,false,false
+SB608,SB,608,608,Individual or types of plants or trees,SB599-990.5,false,false
+SB610-615,SB,610,615,Weeds. parasitic plants. etc.,SB599-990.5,false,false
+SB617-618,SB,617,618,Poisonous plants,SB599-990.5,false,false
+SB621-795,SB,621,795,Plant pathology,SB599-990.5,false,false
+SB818-945,SB,818,945,Economic entomology,SB599-990.5,false,false
+SB950-990.5,SB,950,990.5,Pest control and treatment of diseases. Plant protection,SB599-990.5,false,false
+SB950.9-970.4,SB,950.9,970.4,Pesticides,SB950-990.5,false,false
+SB973-973.5,SB,973,973.5,Soil disinfection,SB950-990.5,false,false
+SB974-978,SB,974,978,Organic plant protection. Biological control,SB950-990.5,false,false
+SB979.5-985,SB,979.5,985,Inspection. Quarantine,SB950-990.5,false,false
+SB992-998,SB,992,998,Economic zoology applied to crops. Agricultural zoology Including animals injurious and beneficial to plants,SB1-1110,false,false
 SD1-669.5,SD,1,669.5,Forestry,S,false,false
+SD11-115,SD,11,115,Documents,SD1-669.5,false,false
+SD119,SD,119,119,Voyages. etc.,SD1-669.5,false,false
+SD131-247.5,SD,131,247.5,History of forestry. Forest conditions,SD1-669.5,false,false
+SD250-363.3,SD,250,363.3,Forestry education,SD1-669.5,false,false
+SD388,SD,388,388,Forestry machinery and engineering,SD1-669.5,false,false
+SD388.5,SD,388.5,388.5,Tools and implements,SD1-669.5,false,false
+SD389,SD,389,389,Forest roads,SD1-669.5,false,false
+SD390-390.43,SD,390,390.43,Forest soils,SD1-669.5,false,false
+SD390.5-390.7,SD,390.5,390.7,Forest meteorology. Forest microclimatology,SD1-669.5,false,false
+SD391-410.9,SD,391,410.9,Sylviculture,SD1-669.5,false,false
+SD411-428,SD,411,428,Conservation and protection Including forest influences. damage by elements. fires. forest reserves,SD1-669.5,false,false
+SD430-(559),SD,430,559,Exploitation and utilization Including timber trees. fuelwood. logging. transportation. valuation,SD1-669.5,false,true
+SD561-669.5,SD,561,669.5,Administration. Policy,SD1-669.5,false,false
 SF1-1100,SF,1,1100,Animal culture,S,false,false
+SF41-55,SF,41,55,History,SF1-1100,false,false
+SF84-84.64,SF,84,84.64,Economic zoology,SF1-1100,false,false
+SF84.82-85.6,SF,84.82,85.6,Rangelands. Range management. Grazing,SF1-1100,false,false
+SF87,SF,87,87,Acclimatization,SF1-1100,false,false
+SF89,SF,89,89,Transportation,SF1-1100,false,false
+SF91,SF,91,91,Housing and environmental control,SF1-1100,false,false
+SF92,SF,92,92,Equipment and supplies,SF1-1100,false,false
+SF94.5-99,SF,94.5,99,Feeds and feeding. Animal nutrition,SF1-1100,false,false
+SF101-103.5,SF,101,103.5,Brands and branding. and other means of identifying,SF1-1100,false,false
+SF105-109,SF,105,109,Breeding and breeds,SF1-1100,false,false
+SF111-113,SF,111,113,Cost. yield. and profit. Accounting,SF1-1100,false,false
+SF114-121,SF,114,121,Exhibitions,SF1-1100,false,false
+SF170-180,SF,170,180,Working animals,SF1-1100,false,false
+SF191-275,SF,191,275,Cattle,SF1-1100,false,false
+SF221-250,SF,221,250,Dairying,SF191-275,false,false
+SF250.5-275,SF,250.5,275,Dairy processing. Dairy products,SF191-275,false,false
+SF277-360.4,SF,277,360.4,Horses,SF1-1100,false,false
+SF294.2-297,SF,294.2,297,Horse sports. Horse shows,SF277-360.4,false,false
+SF304.5-307,SF,304.5,307,Driving,SF277-360.4,false,false
+SF308.5-310.5,SF,308.5,310.5,Horsemanship. Riding,SF277-360.4,false,false
+SF311-312,SF,311,312,Draft horses,SF277-360.4,false,false
+SF315-315.5,SF,315,315.5,Ponies,SF277-360.4,false,false
+SF321-359.7,SF,321,359.7,Racing,SF277-360.4,false,false
+SF360-360.4,SF,360,360.4,Feral horses. Wild horses,SF277-360.4,false,false
+SF361-361.73,SF,361,361.73,Donkeys,SF1-1100,false,false
+SF362,SF,362,362,Mules,SF1-1100,false,false
+SF371-379,SF,371,379,Sheep. Wool,SF1-1100,false,false
+SF380-388,SF,380,388,Goats,SF1-1100,false,false
+SF391-397.83,SF,391,397.83,Swine,SF1-1100,false,false
+SF402-405,SF,402,405,Fur-bearing animals,SF1-1100,false,false
+SF405.5-407,SF,405.5,407,Laboratory animals,SF1-1100,false,false
+SF408-408.6,SF,408,408.6,Zoo animals,SF1-1100,false,false
+SF409,SF,409,409,Small animal culture,SF1-1100,false,false
+SF411-459,SF,411,459,Pets,SF1-1100,false,false
+SF421-440.2,SF,421,440.2,Dogs. Dog racing,SF411-459,false,false
+SF441-450,SF,441,450,Cats,SF411-459,false,false
+SF451-455,SF,451,455,Rabbits and hares,SF411-459,false,false
+SF456-458.83,SF,456,458.83,Fishes. Aquariums,SF411-459,false,false
+SF459,SF,459,459,Other animals,SF411-459,false,false
+SF461-473,SF,461,473,Birds. Cage birds,SF1-1100,false,false
+SF481-507,SF,481,507,Poultry. Eggs,SF1-1100,false,false
+SF508-(510.6),SF,508,510.6,Game birds,SF1-1100,false,true
+SF511-511.5,SF,511,511.5,Ostrich,SF1-1100,false,false
+SF512-513,SF,512,513,Ornamental birds,SF1-1100,false,false
+SF515-515.5,SF,515,515.5,Reptiles,SF1-1100,false,false
+SF518,SF,518,518,Insect rearing,SF1-1100,false,false
+SF521-539.8,SF,521,539.8,Bee culture,SF1-1100,false,false
+SF541-560,SF,541,560,Sericulture. Silk culture,SF1-1100,false,false
+SF561,SF,561,561,Lac-insects,SF1-1100,false,false
+SF600-1100,SF,600,1100,Veterinary medicine,SF1-1100,false,false
+SF756.5-769.5,SF,756.5,769.5,Special preclinical sciences Including veterinary genetics. ethology. anatomy. physiology. embryology. pathology,SF600-1100,false,false
+SF780.2-780.7,SF,780.2,780.7,Veterinary microbiology. bacteriology. virology. mycology,SF600-1100,false,false
+SF780.9,SF,780.9,780.9,Veterinary epidemiology. Epizootiology,SF600-1100,false,false
+SF781-809,SF,781,809,Communicable diseases of animals (General),SF600-1100,false,false
+SF810,SF,810,810,Veterinary parasitology,SF600-1100,false,false
+SF810.5-810.7,SF,810.5,810.7,Predatory animals and their control,SF600-1100,false,false
+SF811-909,SF,811,909,Veterinary medicine of special organs. regions. and systems,SF600-1100,false,false
+SF910,SF,910,910,Other diseases and conditions,SF600-1100,false,false
+SF910.5,SF,910.5,910.5,Veterinary orthopedics,SF600-1100,false,false
+SF911-914.4,SF,911,914.4,Veterinary surgery,SF600-1100,false,false
+SF914.3-914.4,SF,914.3,914.4,Veterinary traumatology. Veterinary emergencies,SF911-914.4,false,false
+SF914.5,SF,914.5,914.5,Veterinary acupuncture,SF600-1100,false,false
+SF915-919.5,SF,915,919.5,Veterinary pharmacology,SF600-1100,false,false
+SF925,SF,925,925,Veterinary physical medicine,SF600-1100,false,false
+SF951-997.5,SF,951,997.5,Diseases of special classes of animals,SF600-1100,false,false
 SH1-691,SH,1,691,Aquaculture. Fisheries. Angling,S,false,false
+SH20.3-191,SH,20.3,191,Aquaculture,SH1-691,false,false
+SH33-134.6,SH,33,134.6,By region or country,SH20.3-191,false,false
+SH138,SH,138,138,Mariculture,SH20.3-191,false,false
+SH151-179,SH,151,179,Fish culture,SH20.3-191,false,false
+SH171-179,SH,171,179,Diseases and adverse factors,SH151-179,false,false
+SH185-191,SH,185,191,Frogs. leeches. etc.,SH20.3-191,false,false
+SH201-399,SH,201,399,Fisheries,SH1-691,false,false
+SH213-216.55,SH,213,216.55,By oceans and seas,SH201-399,false,false
+SH219-321,SH,219,321,By region or country,SH201-399,false,false
+SH327.5-327.7,SH,327.5,327.7,Fishery resources. Fishery conservation,SH201-399,false,false
+SH328-329,SH,328,329,Fishery management. Fishery policy,SH201-399,false,false
+SH334,SH,334,334,Economic aspects. Finance,SH201-399,false,false
+SH334.5-334.7,SH,334.5,334.7,Fishery technology,SH201-399,false,false
+SH334.9-336.5,SH,334.9,336.5,Fishery processing,SH201-399,false,false
+SH337,SH,337,337,Packing. transportation. and storage,SH201-399,false,false
+SH337.5,SH,337.5,337.5,Fishing port facilities,SH201-399,false,false
+SH343.2-343.3,SH,343.2,343.3,Fishery oceanography. Fishery meteorology,SH201-399,false,false
+SH343.4,SH,343.4,343.4,Fishery research vessels,SH201-399,false,false
+SH343.5,SH,343.5,343.5,Exploratory fishing,SH201-399,false,false
+SH343.8,SH,343.8,343.8,Navigation,SH201-399,false,false
+SH343.9,SH,343.9,343.9,Safety measures,SH201-399,false,false
+SH344-344.8,SH,344,344.8,Methods and gear. Catching of fish,SH201-399,false,false
+SH346-351,SH,346,351,Fishery for individual species,SH201-399,false,false
+SH360-363,SH,360,363,Seal fisheries. Fur sealing,SH201-399,false,false
+SH364,SH,364,364,Sea otter,SH201-399,false,false
+SH365-380.92,SH,365,380.92,Shellfish fisheries. Shellfish culture,SH201-399,false,false
+SH381-385,SH,381,385,Whaling,SH201-399,false,false
+SH387,SH,387,387,Porpoises. Dolphins,SH201-399,false,false
+SH388.7-391.5,SH,388.7,391.5,Algae culture,SH201-399,false,false
+SH393,SH,393,393,Seagrasses,SH201-399,false,false
+SH396,SH,396,396,Sponge fisheries,SH201-399,false,false
+SH400-400.8,SH,400,400.8,Seafood gathering,SH1-691,false,false
+SH401-691,SH,401,691,Angling Including tackle. casting. methods of angling. angling for special kinds of fish,SH1-691,false,false
 SK1-664,SK,1,664,Hunting sports,S,false,false
+SK37-39.5,SK,37,39.5,Shooting,SK1-664,false,false
+SK40-268,SK,40,268,By country,SK1-664,false,false
+SK281-293,SK,281,293,Special methods and types of hunting Including bolos. game calling. tracking. trapping. dressing,SK1-664,false,false
+SK284-287,SK,284,287,Fox hunting,SK281-293,false,false
+SK291-292,SK,291,292,Coursing,SK281-293,false,false
+SK293,SK,293,293,Ferreting,SK281-293,false,false
+SK295-305,SK,295,305,Big game,SK1-664,false,false
+SK311-335,SK,311,335,Bird hunting. Fowling,SK1-664,false,false
+SK336,SK,336,336,Varmint hunting (General),SK1-664,false,false
+SK337,SK,337,337,Predator hunting,SK1-664,false,false
+SK341,SK,341,341,Other game,SK1-664,false,false
+SK351-579,SK,351,579,Wildlife management. Game protection Including annual reports of game commissioners,SK1-664,false,false
+SK590-593,SK,590,593,Wild animal trade,SK1-664,false,false
+SK650-664,SK,650,664,Wildlife-related recreation,SK1-664,false,false
 T,T,,,Technology,,false,false
 T1-995,T,1,995,Technology (General),T,false,false
+T10.5-11.9,T,10.5,11.9,Communication of technical information,T1-995,false,false
+T11.95-12.5,T,11.95,12.5,Industrial directories,T1-995,false,false
+T55-55.3,T,55,55.3,Industrial safety. Industrial accident prevention,T1-995,false,false
+T55.4-60.8,T,55.4,60.8,Industrial engineering. Management engineering,T1-995,false,false
+T57-57.97,T,57,57.97,Applied mathematics. Quantitative methods,T55.4-60.8,false,false
+T57.6-57.97,T,57.6,57.97,Operations research. Systems analysis,T57-57.97,false,false
+T58.4,T,58.4,58.4,Managerial control systems,T55.4-60.8,false,false
+T58.5-58.64,T,58.5,58.64,Information technology,T55.4-60.8,false,false
+T58.6-58.62,T,58.6,58.62,Management information systems,T55.4-60.8,false,false
+T58.7-58.8,T,58.7,58.8,Production capacity. Manufacturing capacity,T55.4-60.8,false,false
+T59-59.2,T,59,59.2,Standardization,T55.4-60.8,false,false
+T59.5,T,59.5,59.5,Automation,T55.4-60.8,false,false
+T59.7-59.77,T,59.7,59.77,Human engineering in industry. Man-machine systems,T55.4-60.8,false,false
+T60-60.8,T,60,60.8,Work measurement. Methods engineering,T55.4-60.8,false,false
+T61-173,T,61,173,Technical education. Technical schools,T1-995,false,false
+T173.2-174.5,T,173.2,174.5,Technological change,T1-995,false,false
+T175-178,T,175,178,Industrial research. Research and development,T1-995,false,false
+T201-342,T,201,342,Patents. Trademarks,T1-995,false,false
+T351-385,T,351,385,Mechanical drawing. Engineering graphics,T1-995,false,false
+T391-995,T,391,995,Exhibitions. Trade shows. World's fairs,T1-995,false,false
 TA1-2040,TA,1,2040,Engineering (General). Civil engineering,T,false,false
+TA164,TA,164,164,Bioengineering,TA1-2040,false,false
+TA165,TA,165,165,Engineering instruments. meters. etc. Industrial instrumentation,TA1-2040,false,false
+TA166-167,TA,166,167,Human engineering,TA1-2040,false,false
+TA168,TA,168,168,Systems engineering,TA1-2040,false,false
+TA170-171,TA,170,171,Environmental engineering,TA1-2040,false,false
+TA174,TA,174,174,Engineering design,TA1-2040,false,false
+TA177.4-185,TA,177.4,185,Engineering economy,TA1-2040,false,false
+TA190-194,TA,190,194,Management of engineering works,TA1-2040,false,false
+TA197-198,TA,197,198,Engineering meteorology,TA1-2040,false,false
+TA213-215,TA,213,215,Engineering machinery. tools. and implements,TA1-2040,false,false
+TA329-348,TA,329,348,Engineering mathematics. Engineering analysis,TA1-2040,false,false
+TA349-359,TA,349,359,Mechanics of engineering. Applied mechanics,TA1-2040,false,false
+TA365-367,TA,365,367,Acoustics in engineering. Acoustical engineering,TA1-2040,false,false
+TA401-492,TA,401,492,Materials of engineering and construction. Mechanics of materials,TA1-2040,false,false
+TA495,TA,495,495,Disasters and engineering,TA1-2040,false,false
+TA501-625,TA,501,625,Surveying,TA1-2040,false,false
+TA630-695,TA,630,695,Structural engineering (General),TA1-2040,false,false
+TA703-712,TA,703,712,Engineering geology. Rock mechanics. Soil mechanics. Underground construction,TA1-2040,false,false
+TA715-787,TA,715,787,Earthwork. Foundations,TA1-2040,false,false
+TA800-820,TA,800,820,Tunneling. Tunnels,TA1-2040,false,false
+TA1001-1280,TA,1001,1280,Transportation engineering,TA1-2040,false,false
+TA1501-1820,TA,1501,1820,Applied optics. Photonics,TA1-2040,false,false
+TA2001-2040,TA,2001,2040,Plasma engineering. Applied plasma dynamics,TA1-2040,false,false
 TC1-1800,TC,1,1800,Hydraulic engineering. Ocean engineering,T,false,false
+TC1-978,TC,1,978,Hydraulic engineering,TC1-1800,false,false
+TC160-181,TC,160,181,Technical hydraulics,TC1-978,false,false
+TC183-201,TC,183,201,General preliminary operations. Dredging. Submarine building,TC1-978,false,false
+TC203-380,TC,203,380,Harbors and coast protective works. Coastal engineering. Lighthouses,TC1-978,false,false
+TC401-506,TC,401,506,River. lake. and water-supply engineering (General),TC1-978,false,false
+TC530-537,TC,530,537,River protective works. Regulation. Flood control,TC1-978,false,false
+TC540-558,TC,540,558,Dams. Barrages,TC1-978,false,false
+TC601-791,TC,601,791,Canals and inland navigation. Waterways,TC1-978,false,false
+TC801-978,TC,801,978,Irrigation engineering. Reclamation of wasteland. Drainage,TC1-978,false,false
+TC1501-1800,TC,1501,1800,Ocean engineering,TC1-1800,false,false
 TD1-1066,TD,1,1066,Environmental technology. Sanitary engineering,T,false,false
+TD159-168,TD,159,168,Municipal engineering,TD1-1066,false,false
+TD169-171.8,TD,169,171.8,Environmental protection,TD1-1066,false,false
+TD172-193.5,TD,172,193.5,Environmental pollution,TD1-1066,false,false
+TD194-195,TD,194,195,Environmental effects of industries and plants,TD1-1066,false,false
+TD201-500,TD,201,500,Water supply for domestic and industrial purposes,TD1-1066,false,false
+TD419-428,TD,419,428,Water pollution,TD201-500,false,false
+TD429.5-480.7,TD,429.5,480.7,Water purification. Water treatment and conditioning. Saline water conversion,TD201-500,false,false
+TD481-493,TD,481,493,Water distribution systems,TD201-500,false,false
+TD511-780,TD,511,780,Sewage collection and disposal systems. Sewerage,TD1-1066,false,false
+TD783-812.5,TD,783,812.5,Municipal refuse. Solid wastes,TD1-1066,false,false
+TD813-870,TD,813,870,Street cleaning. Litter and its removal,TD1-1066,false,false
+TD878-894,TD,878,894,Special types of environment Including soil pollution. air pollution. noise pollution,TD1-1066,false,false
+TD895-899,TD,895,899,Industrial and factory sanitation,TD1-1066,false,false
+TD896-899,TD,896,899,Industrial and factory wastes,TD895-899,false,false
+TD920-934,TD,920,934,Rural and farm sanitary engineering,TD1-1066,false,false
+TD940-949,TD,940,949,Low temperature sanitary engineering,TD1-1066,false,false
+TD1020-1066,TD,1020,1066,Hazardous substances and their disposal,TD1-1066,false,false
 TE1-450,TE,1,450,Highway engineering. Roads and pavements,T,false,false
+TE175-176.5,TE,175,176.5,Highway design. Interchanges and intersections,TE1-450,false,false
+TE177-178.8,TE,177,178.8,Roadside development. Landscaping,TE1-450,false,false
+TE200-205,TE,200,205,Materials for roadmaking,TE1-450,false,false
+TE206-209.5,TE,206,209.5,Location engineering,TE1-450,false,false
+TE210-228.3,TE,210,228.3,Construction details Including foundations. maintenance. equipment,TE1-450,false,false
+TE250-278.8,TE,250,278.8,Pavements and paved roads,TE1-450,false,false
+TE279,TE,279,279,Streets,TE1-450,false,false
+TE279.5-298,TE,279.5,298,Pedestrian facilities,TE1-450,false,false
+TE280-295,TE,280,295,Sidewalks. Footpaths. Flagging,TE279.5-298,false,false
+TE298,TE,298,298,Curbs. Curbstones,TE279.5-298,false,false
 TF1-1620,TF,1,1620,Railroad engineering and operation,T,false,false
+TF200-320,TF,200,320,Railway construction,TF1-1620,false,false
+TF340-499,TF,340,499,Railway equipment and supplies,TF1-1620,false,false
+TF501-668,TF,501,668,Railway operation and management,TF1-1620,false,false
+TF670-851,TF,670,851,Local and light railways,TF1-1620,false,false
+TF840-851,TF,840,851,Elevated railways and subways,TF670-851,false,false
+TF855-1127,TF,855,1127,Electric railways,TF1-1620,false,false
+TF1300-1620,TF,1300,1620,High speed ground transporation,TF1-1620,false,false
 TG1-470,TG,1,470,Bridge engineering,T,false,false
 TH1-9745,TH,1,9745,Building construction,T,false,false
+TH845-895,TH,845,895,Architectural engineering. Structural engineering of buildings,TH1-9745,false,false
+TH900-915,TH,900,915,Construction equipment in building,TH1-9745,false,false
+TH1000-1725,TH,1000,1725,Systems of building construction Including fireproof construction. concrete construction,TH1-9745,false,false
+TH2025-3000,TH,2025,3000,Details in building design and construction Including walls. roofs,TH1-9745,false,false
+TH3301-3411,TH,3301,3411,Maintenance and repair,TH1-9745,false,false
+TH4021-4977,TH,4021,4977,Buildings: Construction with reference to use Including public buildings. dwellings,TH1-9745,false,false
+TH5011-5701,TH,5011,5701,Construction by phase of the work (Building trades),TH1-9745,false,false
+TH6014-6081,TH,6014,6081,Environmental engineering of buildings. Sanitary engineering of buildings,TH1-9745,false,false
+TH6101-6887,TH,6101,6887,Plumbing and pipefitting,TH1-9745,false,false
+TH7005-7699,TH,7005,7699,Heating and ventilation. Air conditioning,TH1-9745,false,false
+TH7700-7975,TH,7700,7975,Illumination. Lighting,TH1-9745,false,false
+TH8001-8581,TH,8001,8581,Decoration and decorative furnishings,TH1-9745,false,false
+TH9025-9745,TH,9025,9745,Protection of buildings Including protection from dampness. fire. burglary,TH1-9745,false,false
 TJ1-1570,TJ,1,1570,Mechanical engineering and machinery,T,false,false
+TJ163.13-163.25,TJ,163.13,163.25,Power resources,TJ1-1570,false,false
+TJ163.26-163.5,TJ,163.26,163.5,Energy conservation,TJ1-1570,false,false
+TJ170-179,TJ,170,179,Mechanics applied to machinery. Dynamics,TJ1-1570,false,false
+TJ181-210,TJ,181,210,Mechanical movements,TJ1-1570,false,false
+TJ210.2-211.47,TJ,210.2,211.47,Mechanical devices and figures. Automata. Ingenious mechanisms. Robots (General),TJ1-1570,false,false
+TJ212-225,TJ,212,225,Control engineering systems. Automatic machinery (General),TJ1-1570,false,false
+TJ227-240,TJ,227,240,Machine design and drawing,TJ1-1570,false,false
+TJ241-254.7,TJ,241,254.7,Machine construction (General),TJ1-1570,false,false
+TJ255-265,TJ,255,265,Heat engines,TJ1-1570,false,false
+TJ266-267.5,TJ,266,267.5,Turbines. Turbomachines (General),TJ1-1570,false,false
+TJ268-740,TJ,268,740,Steam engineering,TJ1-1570,false,false
+TJ603-695,TJ,603,695,Locomotives,TJ268-740,false,false
+TJ751-805,TJ,751,805,Miscellaneous motors and engines Including gas. gasoline. diesel engines,TJ1-1570,false,false
+TJ807-830,TJ,807,830,Renewable energy sources,TJ1-1570,false,false
+TJ836-927,TJ,836,927,Hydraulic machinery,TJ1-1570,false,false
+TJ940-940.5,TJ,940,940.5,Vacuum technology,TJ1-1570,false,false
+TJ950-1030,TJ,950,1030,Pneumatic machinery,TJ1-1570,false,false
+TJ1040-1119,TJ,1040,1119,Machinery exclusive of prime movers,TJ1-1570,false,false
+TJ1125-1345,TJ,1125,1345,Machine shops and machine shop practice,TJ1-1570,false,false
+TJ1350-1418,TJ,1350,1418,Hoisting and conveying machinery,TJ1-1570,false,false
+TJ1425-1475,TJ,1425,1475,Lifting and pressing machinery,TJ1-1570,false,false
+TJ1480-1496,TJ,1480,1496,Agricultural machinery. Farm machinery,TJ1-1570,false,false
+TJ1501-1519,TJ,1501,1519,Sewing machines,TJ1-1570,false,false
 TK1-9971,TK,1,9971,Electrical engineering. Electronics. Nuclear engineering,T,false,false
+TK301-399,TK,301,399,Electric meters,TK1-9971,false,false
+TK452-454.4,TK,452,454.4,Electric apparatus and materials. Electric circuits. Electric networks,TK1-9971,false,false
+TK1001-1841,TK,1001,1841,Production of electric energy or power. Powerplants. Central stations,TK1-9971,false,false
+TK2000-2891,TK,2000,2891,Dynamoelectric machinery and auxiliaries Including generators. motors. transformers,TK1-9971,false,false
+TK2896-2985,TK,2896,2985,Production of electricity by direct energy conversion,TK1-9971,false,false
+TK3001-3521,TK,3001,3521,Distribution or transmission of electric power,TK1-9971,false,false
+TK4001-4102,TK,4001,4102,Applications of electric power,TK1-9971,false,false
+TK4125-4399,TK,4125,4399,Electric lighting,TK1-9971,false,false
+TK4601-4661,TK,4601,4661,Electric heating,TK1-9971,false,false
+TK5101-6720,TK,5101,6720,Telecommunication Including telegraphy. telephone. radio. radar. television,TK1-9971,false,false
+TK7800-8360,TK,7800,8360,Electronics,TK1-9971,false,false
+TK7885-7895,TK,7885,7895,Computer engineering. Computer hardware,TK7800-8360,false,false
+TK8300-8360,TK,8300,8360,Photoelectronic devices (General),TK7800-8360,false,false
+TK9001-9401,TK,9001,9401,Nuclear engineering. Atomic power,TK1-9971,false,false
+TK9900-9971,TK,9900,9971,Electricity for amateurs. Amateur constructors' manuals,TK1-9971,false,false
 TL1-4050,TL,1,4050,Motor vehicles. Aeronautics. Astronautics,T,false,false
+TL1-484,TL,1,484,Motor vehicles. Cycles,TL1-4050,false,false
+TL500-777,TL,500,777,Aeronautics. Aeronautical engineering,TL1-4050,false,false
+TL780-785.8,TL,780,785.8,Rocket propulsion. Rockets,TL1-4050,false,false
+TL787-4050,TL,787,4050,Astronautics. Space travel,TL1-4050,false,false
 TN1-997,TN,1,997,Mining engineering. Metallurgy,T,false,false
+TN263-271,TN,263,271,Mineral deposits. Metallic ore deposits. Prospecting,TN1-997,false,false
+TN275-325,TN,275,325,Practical mining operations. Safety measures,TN1-997,false,false
+TN331-347,TN,331,347,Mine transportation. haulage and hoisting. Mining machinery,TN1-997,false,false
+TN400-580,TN,400,580,Ore deposits and mining of particular metals,TN1-997,false,false
+TN600-799,TN,600,799,Metallurgy,TN1-997,false,false
+TN799.5-948,TN,799.5,948,Nonmetallic minerals,TN1-997,false,false
+TN950-997,TN,950,997,Building and ornamental stones,TN1-997,false,false
 TP1-1185,TP,1,1185,Chemical technology,T,false,false
+TP155-156,TP,155,156,Chemical engineering,TP1-1185,false,false
+TP200-248,TP,200,248,Chemicals: Manufacture. use. etc.,TP1-1185,false,false
+TP248.13-248.65,TP,248.13,248.65,Biotechnology,TP1-1185,false,false
+TP250-261,TP,250,261,Industrial electrochemistry,TP1-1185,false,false
+TP267.5-301,TP,267.5,301,Explosives and pyrotechnics,TP1-1185,false,false
+TP315-360,TP,315,360,Fuel,TP1-1185,false,false
+TP368-456,TP,368,456,Food processing and manufacture,TP1-1185,false,false
+TP480-498,TP,480,498,Low temperature engineering. Cryogenic engineering. Refrigeration,TP1-1185,false,false
+TP500-660,TP,500,660,Fermentation industries. Beverages. Alcohol,TP1-1185,false,false
+TP670-699,TP,670,699,Oils. fats. and waxes,TP1-1185,false,false
+TP690-692.5,TP,690,692.5,Petroleum refining. Petroleum products,TP670-699,false,false
+TP700-746,TP,700,746,Illuminating industries (Nonelectric),TP1-1185,false,false
+TP751-762,TP,751,762,Gas industry,TP1-1185,false,false
+TP785-869,TP,785,869,Clay industries. Ceramics. Glass,TP1-1185,false,false
+TP875-888,TP,875,888,Cement industries,TP1-1185,false,false
+TP890-933,TP,890,933,Textile bleaching. dyeing. printing. etc.,TP1-1185,false,false
+TP934-945,TP,934,945,Paints. pigments. varnishes. etc.,TP1-1185,false,false
+TP1080-1185,TP,1080,1185,Polymers and polymer manufacture,TP1-1185,false,false
 TR1-1050,TR,1,1050,Photography,T,false,false
+TR250-265,TR,250,265,Cameras,TR1-1050,false,false
+TR287-500,TR,287,500,Photographic processing. Darkroom technique,TR1-1050,false,false
+TR504-508,TR,504,508,Transparencies. Diapositives,TR1-1050,false,false
+TR510-545,TR,510,545,Color photography,TR1-1050,false,false
+TR550-581,TR,550,581,Studio and laboratory,TR1-1050,false,false
+TR590-620,TR,590,620,Lighting,TR1-1050,false,false
+TR624-835,TR,624,835,Applied photography Including artistic. commercial. medical photography. photocopying processes,TR1-1050,false,false
+TR845-899,TR,845,899,Cinematography. Motion pictures,TR1-1050,false,false
+TR925-1050,TR,925,1050,Photomechanical processes,TR1-1050,false,false
 TS1-2301,TS,1,2301,Manufactures,T,false,false
+TS155-194,TS,155,194,Production management. Operations management,TS1-2301,false,false
+TS195-198.8,TS,195,198.8,Packaging,TS1-2301,false,false
+TS200-770,TS,200,770,Metal manufactures. Metalworking,TS1-2301,false,false
+TS780-788,TS,780,788,Stonework,TS1-2301,false,false
+TS800-937,TS,800,937,Wood technology. Lumber,TS1-2301,false,false
+TS840-915,TS,840,915,Wood products. Furniture,TS800-937,false,false
+TS920-937,TS,920,937,Chemical processing of wood,TS800-937,false,false
+TS940-1047,TS,940,1047,Leather industries. Tanning,TS1-2301,false,false
+TS1060-1070,TS,1060,1070,Furs,TS1-2301,false,false
+TS1080-1268,TS,1080,1268,Paper manufacture and trade,TS1-2301,false,false
+TS1300-1865,TS,1300,1865,Textile industries,TS1-2301,false,false
+TS1870-1935,TS,1870,1935,Rubber industry,TS1-2301,false,false
+TS1950-1982,TS,1950,1982,Animal products,TS1-2301,false,false
+TS2120-2159,TS,2120,2159,Cereals and grain. Milling industry,TS1-2301,false,false
+TS2220-2283,TS,2220,2283,Tobacco industry,TS1-2301,false,false
+TS2284-2288,TS,2284,2288,Animal feeds and feed mills. Pet food industry,TS1-2301,false,false
 TT1-999,TT,1,999,Handicrafts. Arts and crafts,T,false,false
+TT161-170.7,TT,161,170.7,Manual training. School shops,TT1-999,false,false
+TT174-176,TT,174,176,Articles for children,TT1-999,false,false
+TT180-200,TT,180,200,Woodworking. Furniture making. Upholstering,TT1-999,false,false
+TT201-203,TT,201,203,Lathework. Turning,TT1-999,false,false
+TT205-267,TT,205,267,Metalworking,TT1-999,false,false
+TT300-382.8,TT,300,382.8,Painting. Wood finishing,TT1-999,false,false
+TT387-410,TT,387,410,Soft home furnishings,TT1-999,false,false
+TT490-695,TT,490,695,Clothing manufacture. Dressmaking. Tailoring,TT1-999,false,false
+TT697-927,TT,697,927,Home arts. Homecrafts Including sewing. embroidery. decorative crafts,TT1-999,false,false
+TT950-979,TT,950,979,Hairdressing. Beauty culture. Barbers' work,TT1-999,false,false
+TT980-999,TT,980,999,Laundry work,TT1-999,false,false
 TX1-1110,TX,1,1110,Home economics,T,false,false
+TX301-339,TX,301,339,The house Including arrangement. care. servants,TX1-1110,false,false
+TX341-641,TX,341,641,Nutrition. Foods and food supply,TX1-1110,false,false
+TX642-840,TX,642,840,Cooking,TX1-1110,false,false
+TX851-885,TX,851,885,Dining-room service,TX1-1110,false,false
+TX901-946.5,TX,901,946.5,Hospitality industry. Hotels. clubs. restaurants. etc. Food service,TX1-1110,false,false
+TX950-953,TX,950,953,Taverns. barrooms. saloons,TX1-1110,false,false
+TX955-985,TX,955,985,Building operation and housekeeping,TX1-1110,false,false
+TX1100-1105,TX,1100,1105,Mobile home living,TX1-1110,false,false
+TX1110,TX,1110,1110,Recreational vehicle living,TX1-1110,false,false
 U,U,,,Military science,,false,false
 U1-900,U,1,900,Military science (General),U,false,false
+U21-22.3,U,21,22.3,War. Philosophy. Military sociology,U1-900,false,false
+U27-43,U,27,43,History of military science,U1-900,false,false
+U45,U,45,45,Historiography,U1-900,false,false
+U56-59,U,56,59,Army clubs,U1-900,false,false
+U150-155,U,150,155,Military planning,U1-900,false,false
+U161-163,U,161,163,Strategy,U1-900,false,false
+U164-167.5,U,164,167.5,Tactics,U1-900,false,false
+U168,U,168,168,Logistics,U1-900,false,false
+U250-255,U,250,255,Maneuvers (combined arms),U1-900,false,false
+U260,U,260,260,Joint operations. Combined operations,U1-900,false,false
+U261,U,261,261,Amphibious warfare,U1-900,false,false
+U262,U,262,262,Commando tactics,U1-900,false,false
+U263-264.5,U,263,264.5,Atomic warfare. Atomic weapons,U1-900,false,false
+U300-305,U,300,305,Artillery and rifle ranges,U1-900,false,false
+U310-310.2,U,310,310.2,War games,U1-900,false,false
+U320-325,U,320,325,Physical training of soldiers,U1-900,false,false
+U400-714,U,400,714,Military education and training,U1-900,false,false
+U750-773,U,750,773,Military life. manners and customs. antiquities. etc.,U1-900,false,false
+U799-897,U,799,897,History of arms and armor,U1-900,false,false
 UA10-997,UA,10,997,Armies: Organization. Distribution. Military situation,U,false,false
+UA21-885,UA,21,885,By region or country,UA10-997,false,false
+UA910-915,UA,910,915,Mobilization,UA10-997,false,false
+UA920-925,UA,920,925,Plans for attack and defense,UA10-997,false,false
+UA926-929,UA,926,929,Civil defense,UA10-997,false,false
+UA929.5-929.95,UA,929.5,929.95,War damage in industry. Industrial defense,UA10-997,false,false
+UA940-945,UA,940,945,Military communication,UA10-997,false,false
+UA950-979,UA,950,979,Routes of travel. Distances,UA10-997,false,false
+UA985-997,UA,985,997,Military geography,UA10-997,false,false
 UB1-900,UB,1,900,Military administration,U,false,false
+UB160-165,UB,160,165,Records. returns. muster rolls. etc.,UB1-900,false,false
+UB170-175,UB,170,175,Adjutant generals' offices,UB1-900,false,false
+UB180-197,UB,180,197,Civilian personnel departments,UB1-900,false,false
+UB250-271,UB,250,271,Intelligence,UB1-900,false,false
+UB273-274,UB,273,274,Sabotage,UB1-900,false,false
+UB275-277,UB,275,277,Psychological warfare. Propaganda,UB1-900,false,false
+UB320-338,UB,320,338,Enlistment. recruiting. etc.,UB1-900,false,false
+UB340-345,UB,340,345,Compulsory service. Conscription and exemption,UB1-900,false,false
+UB356-369.5,UB,356,369.5,Provision for veterans,UB1-900,false,false
+UB370-375,UB,370,375,Military pensions. etc.,UB1-900,false,false
+UB380-385,UB,380,385,Soldiers' and sailors' homes,UB1-900,false,false
+UB407-409,UB,407,409,Warrant officers. Noncommissioned officers,UB1-900,false,false
+UB410-415,UB,410,415,Officers,UB1-900,false,false
+UB416-419,UB,416,419,Minorities. women. etc. in armed forces,UB1-900,false,false
+UB420-425,UB,420,425,Furloughs,UB1-900,false,false
+UB440-449.5,UB,440,449.5,Retired military personnel,UB1-900,false,false
 UC10-780,UC,10,780,Maintenance and transportation,U,false,false
+UC20-258,UC,20,258,Organization of the service. By region or country,UC10-780,false,false
+UC260-267,UC,260,267,Supplies and stores,UC10-780,false,false
+UC270-360,UC,270,360,Transportation,UC10-780,false,false
+UC400-440,UC,400,440,Barracks. Quarters. Camps,UC10-780,false,false
+UC460-535,UC,460,535,Clothing and equipment,UC10-780,false,false
+UC540-585,UC,540,585,Equipage. Field kits,UC10-780,false,false
+UC600-695,UC,600,695,Horses. Mules. Remount service,UC10-780,false,false
+UC700-780,UC,700,780,Subsistence,UC10-780,false,false
 UD1-495,UD,1,495,Infantry,U,false,false
+UD157-302,UD,157,302,Tactics. Maneuvers. Drill regulations,UD1-495,false,false
+UD320-325,UD,320,325,Manual of arms,UD1-495,false,false
+UD330-335,UD,330,335,Firing. Military sharpshooting,UD1-495,false,false
+UD340-345,UD,340,345,Bayonet drill,UD1-495,false,false
+UD380-425,UD,380,425,Small arms. Swords. etc.,UD1-495,false,false
+UD450-455,UD,450,455,Mounted infantry,UD1-495,false,false
+UD460-464,UD,460,464,Mountain troops,UD1-495,false,false
+UD470-475,UD,470,475,Ski troops,UD1-495,false,false
+UD480-485,UD,480,485,Airborne troops. Parachute troops,UD1-495,false,false
+UD490-495,UD,490,495,Airmobile operations,UD1-495,false,false
 UE1-500,UE,1,500,Cavalry. Armor,U,false,false
+UE144-145,UE,144,145,Horse cavalry,UE1-500,false,false
+UE147,UE,147,147,Armored cavalry,UE1-500,false,false
+UE157-302,UE,157,302,Tactics. Maneuvers. Drill regulations,UE1-500,false,false
+UE420-425,UE,420,425,Cavalry sword exercises,UE1-500,false,false
+UE460-475,UE,460,475,Horses,UE1-500,false,false
 UF1-910,UF,1,910,Artillery,U,false,false
+UF157-302,UF,157,302,Tactics. Maneuvers. Drill regulations,UF1-910,false,false
+UF400-405,UF,400,405,Field artillery,UF1-910,false,false
+UF450-455,UF,450,455,Seacoast artillery,UF1-910,false,false
+UF460-465,UF,460,465,Siege artillery,UF1-910,false,false
+UF470-475,UF,470,475,Howitzer artillery. Mortar batteries,UF1-910,false,false
+UF480-485,UF,480,485,Garrison artillery,UF1-910,false,false
+UF500-515,UF,500,515,Weapons systems,UF1-910,false,false
+UF520-537,UF,520,537,Ordnance and small arms,UF1-910,false,false
+UF540-545,UF,540,545,Arsenals. magazines. armories. etc.,UF1-910,false,false
+UF560-780,UF,560,780,Ordnance material (Ordnance proper),UF1-910,false,false
+UF820-830,UF,820,830,Ballistics. Velocities and motions of projectiles,UF1-910,false,false
+UF848-856,UF,848,856,Artillery instruments. Fire control. etc.,UF1-910,false,false
 UG1-1530,UG,1,1530,Military engineering. Air forces,U,false,false
+UG1-620,UG,1,620,Military engineering,UG1-1530,false,false
+UG160-302,UG,160,302,Tactics and regulations,UG1-620,false,false
+UG335,UG,335,335,Bridges,UG1-620,false,false
+UG340,UG,340,340,Tunnels,UG1-620,false,false
+UG360-390,UG,360,390,Field engineering,UG1-620,false,false
+UG400-442,UG,400,442,Fortification,UG1-620,false,false
+UG443-449,UG,443,449,Attack and defense. Siege warfare,UG1-620,false,false
+UG470-474,UG,470,474,Military surveying. topography. and mapping,UG1-620,false,false
+UG490,UG,490,490,Land mines. etc.,UG1-620,false,false
+UG500-565,UG,500,565,Technical troops and other special corps,UG1-620,false,false
+UG570-582,UG,570,582,Military signaling,UG1-620,false,false
+UG590-613.5,UG,590,613.5,Military telegraphy and telephony,UG1-620,false,false
+UG614-614.5,UG,614,614.5,Military electric lighting,UG1-620,false,false
+UG615-620,UG,615,620,Military motor vehicles,UG1-620,false,false
+UG622-1435,UG,622,1435,Air forces. Air warfare,UG1-1530,false,false
+UG633-635,UG,633,635,By region or country,UG622-1435,false,false
+UG637-639,UG,637,639,Education and training,UG622-1435,false,false
+UG640-645,UG,640,645,Military aeronautical research,UG622-1435,false,false
+UG700-705,UG,700,705,Tactics,UG622-1435,false,false
+UG730-735,UG,730,735,Air defenses,UG622-1435,false,false
+UG760-765,UG,760,765,Aerial reconnaissance,UG622-1435,false,false
+UG770-1045,UG,770,1045,Organization. Personnel management,UG622-1435,false,false
+UG1097,UG,1097,1097,Air bases,UG622-1435,false,false
+UG1100-1435,UG,1100,1435,Equipment and supplies,UG622-1435,false,false
+UG1500-1530,UG,1500,1530,Military astronautics. Space warfare. Space surveillance,UG1-1530,false,false
+UG1523-1525,UG,1523,1525,By region or country,UG1500-1530,false,false
 UH20-910,UH,20,910,Other services,U,false,false
+UH20-25,UH,20,25,Chaplains,UH20-910,false,false
+UH201-515,UH,201,515,Medical and sanitary services,UH20-910,false,false
+UH520-(560),UH,520,560,Care of sick and wounded. Relief societies,UH20-910,false,true
+UH600-629.5,UH,600,629.5,Military hygiene and sanitation,UH20-910,false,false
+UH700-705,UH,700,705,Public relations. Press. War correspondents,UH20-910,false,false
+UH750-769,UH,750,769,Military social work. Social welfare services,UH20-910,false,false
+UH800-910,UH,800,910,Recreation and information services,UH20-910,false,false
 V,V,,,Naval science,,false,false
 V1-995,V,1,995,Naval science (General),V,false,false
 VA10-750,VA,10,750,Navies: Organization. Distribution. Naval situation,V,false,false
