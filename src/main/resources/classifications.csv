@@ -2275,15 +2275,245 @@ F3701-3799,F,3701,3799,Ecuador,F2201-3799,false,false
 FC1-4350,FC,1,4350,History of Canada,F,false,false
 G,G,,,Geography. Anthropology. Recreation,,false,false
 G1-9980,G,1,9980,Geography (General). Atlases. Maps,G,false,false
+G1-922,G,1,922,Geography (General),G1-9980,false,false
+G65-69,G,65,69,Geographers,G1-922,false,false
+G70-70.6,G,70,70.6,Philosophy. Relation to other topics. Methodology,G1-922,false,false
+G80-99,G,80,99,History of geography,G1-922,false,false
+G100.5-108.5,G,100.5,108.5,Toponymy. Including gazetteers. geographic names and terms,G1-922,false,false
+G140,G,140,140,Great cities of the world,G1-922,false,false
+G141,G,141,141,Historical geography,G1-922,false,false
+G142,G,142,142,Aerial geography,G1-922,false,false
+G149-180,G,149,180,Travel. Voyages and travels (General),G1-922,false,false
+G154.9-155.8,G,154.9,155.8,Travel and state. Tourism,G149-180,false,false
+G200-336,G,200,336,History of discoveries. explorations. and travel,G1-922,false,false
+G369-503,G,369,503,Special voyages and travels,G1-922,false,false
+G521-539,G,521,539,Adventures. shipwrecks. buried treasure. etc.,G1-922,false,false
+G540-550,G,540,550,Seafaring life. ocean travel. etc.,G1-922,false,false
+G575-890,G,575,890,Arctic and Antarctic regions,G1-922,false,false
+G905-910,G,905,910,Tropics (General),G1-922,false,false
+G912-922,G,912,922,Northern and Southern Hemispheres,G1-922,false,false
+G1000-3122,G,1000,3122,Atlases,G1-9980,false,false
+G1000-1000.5,G,1000,1000.5,Atlases of the moon. planets. etc.,G1000-3122,false,false
+G1001-1046,G,1001,1046,World atlases. Atlases of the Earth,G1000-3122,false,false
+G1050-1052,G,1050,1052,Northern and Southern Hemispheres,G1000-3122,false,false
+G1053,G,1053,1053,Tropics. Torrid Zone,G1000-3122,false,false
+G1054-1055,G,1054,1055,Polar regions. Frigid Zone,G1000-3122,false,false
+G1059-1061,G,1059,1061,Maritime atlases (General),G1000-3122,false,false
+G1100-3102,G,1100,3102,By region or country,G1000-3122,false,false
+G1100-1779,G,1100,1779,America. Western Hemisphere,G1100-3102,false,false
+G1105-1692,G,1105,1692,North America,G1100-1779,false,false
+G1110-1114,G,1110,1114,Greenland,G1105-1692,false,false
+G1115-(1193),G,1115,1193,Canada,G1105-1692,false,true
+G1200-1534.24,G,1200,1534.24,United States,G1105-1692,false,false
+G1535-1537,G,1535,1537,Caribbean area,G1105-1692,false,false
+G1540-1542,G,1540,1542,Latin America (General),G1105-1692,false,false
+G1545-1549,G,1545,1549,Mexico,G1105-1692,false,false
+G1550-(1594),G,1550,1594,Central America,G1105-1692,false,true
+G1600-1692,G,1600,1692,West Indies,G1105-1692,false,false
+G1700-1779,G,1700,1779,South America,G1100-1779,false,false
+G1780-2799,G,1780,2799,Eastern Hemisphere. Eurasia. Africa. etc.,G1100-3102,false,false
+G1791-2196,G,1791,2196,Europe,G1780-2799,false,false
+G2110-2196,G,2110,2196,Former Soviet republics. Union of Soviet Socialist Republics (U.S.S.R.). Russia (Empire),G1791-2196,false,false
+G2200-2444.84,G,2200,2444.84,Asia,G1780-2799,false,false
+G2445-2739,G,2445,2739,Africa,G1780-2799,false,false
+G2740-2799,G,2740,2799,Australasia,G1100-3102,false,false
+G2800-3064,G,2800,3064,Oceans (General),G1100-3102,false,false
+G3100-3102,G,3100,3102,Antarctica,G1100-3102,false,false
+G3122,G,3122,3122,Atlases of imaginary. literary. and mythological regions. etc.. A-Z,G1000-3122,false,false
+G3160-3171,G,3160,3171,Globes,G1-9980,false,false
+G3180-9980,G,3180,9980,Maps,G1-9980,false,false
+G3180-3182,G,3180,3182,Universe. Solar system,G3180-9980,false,false
+G3190-3191,G,3190,3191,Celestial maps,G3180-9980,false,false
+G3195-3197,G,3195,3197,Moon,G3180-9980,false,false
+G3200-3202,G,3200,3202,World. Earth,G3180-9980,false,false
+G3210-3221,G,3210,3221,Northern and Southern Hemispheres,G3180-9980,false,false
+G3240-3241,G,3240,3241,Tropics. Torrid Zone,G3180-9980,false,false
+G3250-3251,G,3250,3251,Temperate Zone,G3180-9980,false,false
+G3260-3272,G,3260,3272,Polar regions. Frigid Zone,G3180-9980,false,false
+G3290-9880,G,3290,9880,By region or country,G3180-9980,false,false
+G3290-5667,G,3290,5667,America. Western Hemisphere,G3290-9880,false,false
+G3300-5184,G,3300,5184,North America,G3290-5667,false,false
+G3380-3384,G,3380,3384,Greenland,G3300-5184,false,false
+G3400-(3612),G,3400,3612,Canada,G3300-5184,false,true
+G3700-4384,G,3700,4384,United States,G3300-5184,false,false
+G4390-4392,G,4390,4392,Caribbean area,G3300-5184,false,false
+G4410-4763,G,4410,4763,Mexico,G3300-5184,false,false
+G4800-4874,G,4800,4874,Central America,G3300-5184,false,false
+G4900-5184,G,4900,5184,West Indies,G3300-5184,false,false
+G5200-5667,G,5200,5667,South America,G3290-5667,false,false
+G5670-8904,G,5670,8904,Eastern Hemisphere. Eurasia. Africa. etc.,G3290-9880,false,false
+G5700-7342,G,5700,7342,Europe,G5670-8904,false,false
+G7000-7342,G,7000,7342,Former Soviet republics. Union of Soviet Socialist Republics (U.S.S.R.). Russia (Empire),G5700-7342,false,false
+G7400-8198.54,G,7400,8198.54,Asia,G5670-8904,false,false
+G8200-8904,G,8200,8904,Africa,G5670-8904,false,false
+G8950-9084,G,8950,9084,Australasia,G3290-9880,false,false
+G9095-9794,G,9095,9794,Oceans (General),G3290-9880,false,false
+G9800-9804,G,9800,9804,Antarctica,G3290-9880,false,false
+G9900-9980,G,9900,9980,Unlocalized maps,G3180-9980,false,false
 GA1-1776,GA,1,1776,Mathematical geography. Cartography,G,false,false
+GA51-87,GA,51,87,Surveys (General),GA1-1776,false,false
+GA101-1776,GA,101,1776,Cartography,GA1-1776,false,false
+GA109,GA,109,109,Aerial cartography,GA101-1776,false,false
+GA109.5,GA,109.5,109.5,Cadastral mapping,GA101-1776,false,false
+GA109.8,GA,109.8,109.8,Statistical mapping,GA101-1776,false,false
+GA110-115,GA,110,115,Projection,GA101-1776,false,false
+GA125-155,GA,125,155,Map drawing. modeling. printing. reading. etc.,GA101-1776,false,false
+GA192-197.3,GA,192,197.3,Collections of maps. globes. etc. Map libraries,GA101-1776,false,false
+GA197.5-198,GA,197.5,198,Cartographers,GA101-1776,false,false
+GA260-288,GA,260,288,Globe making. Globes,GA101-1776,false,false
+GA300-325,GA,300,325,World maps. general atlases. etc.,GA101-1776,false,false
+GA341-1776,GA,341,1776,Maps. By region or country,GA101-1776,false,false
 GB3-5030,GB,3,5030,Physical geography,G,false,false
+GB400-649,GB,400,649,Geomorphology. Landforms. Terrain,GB3-5030,false,false
+GB447,GB,447,447,Climatic geomorphology,GB400-649,false,false
+GB448,GB,448,448,Slopes,GB400-649,false,false
+GB450-460,GB,450,460,Coasts,GB400-649,false,false
+GB461-468.995,GB,461,468.995,Reefs,GB400-649,false,false
+GB471-478.995,GB,471,478.995,Islands,GB400-649,false,false
+GB500-555,GB,500,555,Mountains. Orography,GB400-649,false,false
+GB561-649,GB,561,649,Other natural landforms: Floodplains. caves. deserts. dunes. etc.,GB400-649,false,false
+GB651-2998,GB,651,2998,Hydrology. Water,GB3-5030,false,false
+GB980-2998,GB,980,2998,Ground and surface waters,GB651-2998,false,false
+GB980-992,GB,980,992,Watersheds. Runoff. Drainage,GB980-2998,false,false
+GB1001-1199.8,GB,1001,1199.8,Groundwater. Hydrogeology,GB980-2998,false,false
+GB1201-1598,GB,1201,1598,Rivers. Stream measurements,GB980-2998,false,false
+GB1601-2398,GB,1601,2398,Lakes. Limnology. Ponds. Lagoons,GB980-2998,false,false
+GB2401-2598,GB,2401,2598,Ice. Glaciers. Ice sheets. Sea ice,GB980-2998,false,false
+GB2601-2798,GB,2601,2798,Snow. Snow surveys,GB980-2998,false,false
+GB2801-2998,GB,2801,2998,Hydrometeorology,GB980-2998,false,false
+GB5000-5030,GB,5000,5030,Natural disasters,GB3-5030,false,false
 GC1-1581,GC,1,1581,Oceanography,G,false,false
+GC63,GC,63,63,Oceanographic expeditions,GC1-1581,false,false
+GC65-78,GC,65,78,Underwater exploration,GC1-1581,false,false
+GC83-87.6,GC,83,87.6,Submarine topography,GC1-1581,false,false
+GC96-97.8,GC,96,97.8,Estuarine oceanography,GC1-1581,false,false
+GC100-103,GC,100,103,Seawater,GC1-1581,false,false
+GC109-149,GC,109,149,Chemical oceanography,GC1-1581,false,false
+GC150-182,GC,150,182,Physical oceanography,GC1-1581,false,false
+GC151-155,GC,151,155,Density,GC150-182,false,false
+GC160-177,GC,160,177,Temperature,GC150-182,false,false
+GC177.6-182,GC,177.6,182,Optical oceanography,GC150-182,false,false
+GC190-190.5,GC,190,190.5,Ocean-atmosphere interaction,GC1-1581,false,false
+GC200-376,GC,200,376,Dynamics of the ocean,GC1-1581,false,false
+GC205-227,GC,205,227,Waves,GC200-376,false,false
+GC228.5-228.6,GC,228.5,228.6,Ocean circulation,GC200-376,false,false
+GC229-296.8,GC,229,296.8,Currents,GC200-376,false,false
+GC297-299,GC,297,299,Water masses and oceanic mixing,GC200-376,false,false
+GC300-376,GC,300,376,Tides,GC200-376,false,false
+GC377-399,GC,377,399,Marine sediments,GC1-1581,false,false
+GC401-881,GC,401,881,Oceanography. By region,GC1-1581,false,false
+GC1000-1023,GC,1000,1023,Marine resources. Applied oceanography,GC1-1581,false,false
+GC1080-1581,GC,1080,1581,Marine pollution. Sea water pollution,GC1-1581,false,false
 GE1-350,GE,1,350,Environmental sciences,G,false,false
+GE70-90,GE,70,90,Environmental education,GE1-350,false,false
+GE170-190,GE,170,190,Environmental policy,GE1-350,false,false
+GE195-199,GE,195,199,Environmentalism. Green movement,GE1-350,false,false
+GE300-350,GE,300,350,Environmental management,GE1-350,false,false
 GF1-900,GF,1,900,Human ecology. Anthropogeography,G,false,false
+GF51,GF,51,51,Environmental influences on humans,GF1-900,false,false
+GF75,GF,75,75,Human influences on the environment,GF1-900,false,false
+GF101-127,GF,101,127,Settlements,GF1-900,false,false
+GF125,GF,125,125,Cities. Urban geography,GF101-127,false,false
+GF127,GF,127,127,Rural settlements. Rural geography,GF101-127,false,false
+GF500-900,GF,500,900,By region or country,GF1-900,false,false
 GN1-890,GN,1,890,Anthropology,G,false,false
+GN49-298,GN,49,298,Physical anthropology. Somatology,GN1-890,false,false
+GN51-59,GN,51,59,Anthropometry,GN49-298,false,false
+GN62.8-265,GN,62.8,265,Human variation. Including growth. physical form. skeleton. nervous system. skin. etc.,GN49-298,false,false
+GN269-279,GN,269,279,Race (General),GN49-298,false,false
+GN280.7,GN,280.7,280.7,Man as an animal. Simian traits versus human traits,GN49-298,false,false
+GN281-289,GN,281,289,Human evolution,GN49-298,false,false
+GN282-286.7,GN,282,286.7,Fossil man. Human paleontology,GN281-289,false,false
+GN296-296.5,GN,296,296.5,Medical anthropology,GN49-298,false,false
+GN301-674,GN,301,674,Ethnology. Social and cultural anthropology,GN1-890,false,false
+GN357-367,GN,357,367,Culture and cultural processes. Including social change. structuralism. diffusion. etc.,GN301-674,false,false
+GN378-396,GN,378,396,Collected ethnographies,GN301-674,false,false
+GN397-397.7,GN,397,397.7,Applied anthropology,GN301-674,false,false
+GN406-517,GN,406,517,Cultural traits. customs. and institutions,GN301-674,false,false
+GN406-442,GN,406,442,Technology. Material culture. Including food. shelter. fire. tools. etc.,GN406-517,false,false
+GN448-450.8,GN,448,450.8,Economic organization. Economic anthropology,GN406-517,false,false
+GN451-477.7,GN,451,477.7,Intellectual life. Including communication. recreation. philosophy. religion. knowledge. etc.,GN406-517,false,false
+GN478-491.7,GN,478,491.7,Social organization,GN406-517,false,false
+GN492-495.2,GN,492,495.2,Political organization. Political anthropology,GN406-517,false,false
+GN495.4-498,GN,495.4,498,Societal groups. ethnocentrism. diplomacy. warfare. etc.,GN406-517,false,false
+GN502-517,GN,502,517,Psychological anthropology,GN406-517,false,false
+GN537-674,GN,537,674,Ethnic groups and races,GN301-674,false,false
+GN550-674,GN,550,674,By region or country,GN537-674,false,false
+GN700-890,GN,700,890,Prehistoric archaeology,GN1-890,false,false
 GR1-950,GR,1,950,Folklore,G,false,false
+GR72-79,GR,72,79,Folk literature (General). Including folktales. legends,GR1-950,false,false
+GR81,GR,81,81,Folk beliefs. superstitions. etc. (General),GR1-950,false,false
+GR99.6-390,GR,99.6,390,By region or country,GR1-950,false,false
+GR420-950,GR,420,950,By subject,GR1-950,false,false
+GR420-426,GR,420,426,Costume. jewelry,GR420-950,false,false
+GR430-488,GR,430,488,Folklore relating to private life. Including dreams. love. children. nursery rhymes. etc.,GR420-950,false,false
+GR500-615,GR,500,615,Supernatural beings. demonology. fairies. ghosts. charms. etc.,GR420-950,false,false
+GR620-640,GR,620,640,Cosmic phenomena. weather lore,GR420-950,false,false
+GR650-690,GR,650,690,Geographical topics,GR420-950,false,false
+GR700-860,GR,700,860,Animals. plants. and minerals,GR420-950,false,false
+GR865-874,GR,865,874,Transportation. travel. commerce. etc.,GR420-950,false,false
+GR880,GR,880,880,Medicine. Folk medicine,GR420-950,false,false
+GR890-915,GR,890,915,Occupations,GR420-950,false,false
+GR931-935,GR,931,935,Signs and symbols,GR420-950,false,false
+GR940-941,GR,940,941,Mythical places,GR420-950,false,false
 GT1-7070,GT,1,7070,Manners and customs (General),G,false,false
+GT165-476,GT,165,476,Houses. Dwellings,GT1-7070,false,false
+GT485,GT,485,485,Churches and church going,GT1-7070,false,false
+GT495-499,GT,495,499,Human body and its parts. Personal beauty,GT1-7070,false,false
+GT500-2370,GT,500,2370,Costume. Dress. Fashion,GT1-7070,false,false
+GT2400-3390.5,GT,2400,3390.5,Customs relative to private life. Including children. marriage. eating and drinking. funeral customs. etc.,GT1-7070,false,false
+GT3400-5090,GT,3400,5090,Customs relative to public and social life. Including town life. court life. festivals. holidays. ceremonies of royalty. etc.,GT1-7070,false,false
+GT5220-5286,GT,5220,5286,Customs relative to transportation and travel,GT1-7070,false,false
+GT5320-6737,GT,5320,6737,Customs relative to special classes,GT1-7070,false,false
+GT5320-5690,GT,5320,5690,By birth. rank. etc.,GT5320-6737,false,false
+GT5750-6390,GT,5750,6390,By occupation,GT5320-6737,false,false
 GV1-1860,GV,1,1860,Recreation. Leisure,G,false,false
+GV181.35-181.6,GV,181.35,181.6,Recreation leadership. Administration of recreation services,GV1-1860,false,false
+GV182-182.5,GV,182,182.5,Recreational areas and facilities. Recreation centers,GV1-1860,false,false
+GV191.2-200.66,GV,191.2,200.66,Outdoor life. Outdoor recreation,GV1-1860,false,false
+GV191.68-198.975,GV,191.68,198.975,Camping,GV191.2-200.66,false,false
+GV198.945-198.975,GV,198.945,198.975,Farm vacations. dude ranches. etc.,GV191.68-198.975,false,false
+GV199-199.62,GV,199,199.62,Hiking. Pedestrian tours,GV191.2-200.66,false,false
+GV199.8-200.35,GV,199.8,200.35,Mountaineering,GV191.2-200.66,false,false
+GV200.4-200.56,GV,200.4,200.56,Orienteering. Wilderness survival,GV191.2-200.66,false,false
+GV200.6-200.66,GV,200.6,200.66,Caving. Spelunking,GV191.2-200.66,false,false
+GV201-555,GV,201,555,Physical education and training,GV1-1860,false,false
+GV346-351.5,GV,346,351.5,School and college athletics. Intramural and interscholastic athletics,GV201-555,false,false
+GV401-433,GV,401,433,Physical education facilities. Sports facilities. Including gymnasiums. athletic fields. playgrounds. etc.,GV201-555,false,false
+GV435-436.7,GV,435,436.7,Physical measurements. Physical tests. etc.,GV201-555,false,false
+GV450-451.4,GV,450,451.4,Nudism. Sunbathing,GV201-555,false,false
+GV460-555,GV,460,555,Gymnastics. Gymnastic exercises. Including calisthenics. heavy exercises. acrobatics. etc.,GV201-555,false,false
+GV557-1198.995,GV,557,1198.995,Sports,GV1-1860,false,false
+GV711,GV,711,711,Coaching,GV557-1198.995,false,false
+GV712-725,GV,712,725,Athletic contests. Sports events,GV557-1198.995,false,false
+GV733-734.5,GV,733,734.5,Professionalism in sports. Professional sports (General),GV557-1198.995,false,false
+GV735,GV,735,735,Umpires. Sports officiating,GV557-1198.995,false,false
+GV743-749,GV,743,749,Athletic and sporting goods. supplies. etc.,GV557-1198.995,false,false
+GV750-770.27,GV,750,770.27,Air sports: Airplane flying. kiteflying. bungee jumping. etc.,GV557-1198.995,false,false
+GV770.3-840,GV,770.3,840,Water sports: Canoeing. sailing. yachting. scuba diving. etc.,GV557-1198.995,false,false
+GV840.7-857,GV,840.7,857,Winter sports: Ice hockey. skiing. bobsledding. snowmobiling. etc.,GV557-1198.995,false,false
+GV861-1017,GV,861,1017,Ball games: Baseball. football. golf. etc.,GV557-1198.995,false,false
+GV1020-1034,GV,1020,1034,Automobile travel. Motoring. Automobile racing,GV557-1198.995,false,false
+GV1040-1060.4,GV,1040,1060.4,Cycling. Bicycling. Motorcycling,GV557-1198.995,false,false
+GV1060.5-1098,GV,1060.5,1098,Track and field athletics,GV557-1198.995,false,false
+GV1100-1150.9,GV,1100,1150.9,Fighting sports: Bullfighting. boxing. fencing. etc.,GV557-1198.995,false,false
+GV1151-1190,GV,1151,1190,Shooting. Archery,GV557-1198.995,false,false
+GV1195-1198.995,GV,1195,1198.995,Wrestling,GV557-1198.995,false,false
+GV1199-1570,GV,1199,1570,Games and amusements,GV1-1860,false,false
+GV1201.5,GV,1201.5,1201.5,Hobbies (General),GV1199-1570,false,false
+GV1203-1220.8,GV,1203,1220.8,Children's games and amusements,GV1199-1570,false,false
+GV1218.5-1220.8,GV,1218.5,1220.8,Toys,GV1203-1220.8,false,false
+GV1221-1469.63,GV,1221,1469.63,Indoor games and amusements,GV1199-1570,false,false
+GV1232-1299,GV,1232,1299,Card games: Poker. patience. whist. etc.,GV1221-1469.63,false,false
+GV1301-1311,GV,1301,1311,Gambling. Chance and banking games,GV1221-1469.63,false,false
+GV1312-1469,GV,1312,1469,Board games. Move games. Including chess. go. checkers. etc.,GV1221-1469.63,false,false
+GV1469.15-1469.62,GV,1469.15,1469.62,Computer games. Video games. Fantasy games,GV1221-1469.63,false,false
+GV1470-1511,GV,1470,1511,Parties. Party games and stunts,GV1199-1570,false,false
+GV1491-1507,GV,1491,1507,Puzzles,GV1470-1511,false,false
+GV1541-1561,GV,1541,1561,Parlor magic and tricks,GV1199-1570,false,false
+GV1564-1565,GV,1564,1565,Darts,GV1199-1570,false,false
+GV1580-1799.4,GV,1580,1799.4,Dancing,GV1-1860,false,false
+GV1800-1860,GV,1800,1860,Circuses. spectacles. etc. Including rodeos. waxworks. amusement parks. etc.,GV1-1860,false,false
 H,H,,,Social sciences,,false,false
 H1-99,H,1,99,Social sciences (General),H,false,false
 HA1-4737,HA,1,4737,Statistics,H,false,false
