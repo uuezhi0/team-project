@@ -53,6 +53,9 @@ public class AppBuilder {
     private ClassificationView classificationView;
     private ClassificationViewModel classificationViewModel;
 
+    // Read classifications.csv once and share it between Classification Explorer and Find in Robarts
+    private ClassificationCsvReader classificationReader;
+
     public AppBuilder() {
         cardPanel.setLayout(cardLayout);
     }
@@ -80,25 +83,16 @@ public class AppBuilder {
         classificationView = new ClassificationView(classificationViewModel);
 
         cardPanel.add(classificationView, ClassificationViewModel.VIEW_NAME);
-        navigationBar.addLink("Classification Explorer", ClassificationViewModel.VIEW_NAME);
-
+        navigationBar.addLink(ClassificationViewModel.VIEW_NAME, ClassificationViewModel.VIEW_NAME);
         return this;
     }
 
     public AppBuilder addClassificationUseCase() {
-        try {
-            ClassificationCsvReader reader = new ClassificationCsvReader();
-            CallNumberClassificationInteractor interactor = new CallNumberClassificationInteractor(reader);
-            ClassificationOutputBoundary presenter = new ClassificationPresenter(classificationViewModel);
-            ClassificationInputBoundary useCase = new ClassificationUseCase(interactor, presenter);
-            classificationView.setController(new ClassificationController(useCase));
-
-        } catch (IOException exception) {
-            throw new IllegalStateException(
-                    "Could not load classifications.csv", exception
-            );
-        }
-
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(getClassificationReader());
+        ClassificationOutputBoundary presenter = new ClassificationPresenter(classificationViewModel);
+        ClassificationInputBoundary useCase = new ClassificationUseCase(interactor, presenter);
+        classificationView.setController(new ClassificationController(useCase));
         return this;
     }
 
@@ -116,12 +110,7 @@ public class AppBuilder {
         final FindFloorDataAccessInterface floorDataAccess = new CsvFloorDataAccessObject();
 
         // The Library of Congress classes, so made-up classes like DY aren't placed on a floor
-        final ClassificationDataAccessInterface classifications;
-        try {
-            classifications = new ClassificationCsvReader();
-        } catch (IOException e) {
-            throw new RuntimeException("Couldn't load classifications.csv", e);
-        }
+        final ClassificationDataAccessInterface classifications = getClassificationReader();
 
         final FindFloorInputBoundary findFloorInteractor =
                 new FindFloorInteractor(floorDataAccess, classifications, findFloorOutputBoundary);
@@ -129,6 +118,20 @@ public class AppBuilder {
         final FindFloorController findFloorController = new FindFloorController(findFloorInteractor);
         findFloorView.setFindFloorController(findFloorController);
         return this;
+    }
+
+    /**
+     * Returns the classifications reader, loading classifications.csv the first time it's needed.
+     */
+    private ClassificationCsvReader getClassificationReader() {
+        if (classificationReader == null) {
+            try {
+                classificationReader = new ClassificationCsvReader();
+            } catch (IOException e) {
+                throw new IllegalStateException("Could not load classifications.csv", e);
+            }
+        }
+        return classificationReader;
     }
 
 
