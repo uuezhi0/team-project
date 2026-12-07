@@ -56,9 +56,12 @@ public class FindFloorState {
     }
 
     /**
-     * Records why no location could be shown and clears any old location
+     * Records why no location could be shown and clears any old location.
+     * The call number is cleared too, so the view keeps the student's input
+     * in the text field instead of putting back the last valid one.
      */
     public void setError(String errorMessage) {
+        this.callNumber = "";
         this.floor = null;
         this.colour = null;
         this.rangeStart = null;

@@ -10,6 +10,8 @@ import javax.swing.border.CompoundBorder;
 import javax.swing.border.EmptyBorder;
 import javax.swing.border.LineBorder;
 import java.awt.*;
+import java.awt.event.ComponentAdapter;
+import java.awt.event.ComponentEvent;
 
 /**
  * The Find it in Robarts screen: the student enters a call number and sees
@@ -31,7 +33,7 @@ public class FindFloorView extends JPanel implements FindFloorViewModelListener 
     private final JLabel floorLabel = new JLabel();
     private final JLabel sectionLabel = new JLabel();
     private final JLabel rangeLabel = new JLabel();
-    private final JLabel errorLabel = new JLabel();
+    private final JTextArea errorText = new JTextArea();
 
     private final FloorMapPanel floorMap = new FloorMapPanel();
 
@@ -65,14 +67,31 @@ public class FindFloorView extends JPanel implements FindFloorViewModelListener 
                 new LineBorder(BORDER_COLOUR, 1, true),
                 new EmptyBorder(12, 16, 12, 16)));
         floorLabel.setFont(FLOOR_FONT);
-        errorLabel.setForeground(ERROR_COLOUR);
+        // A read-only text area that looks like a label, so long errors wrap
+        errorText.setLineWrap(true);
+        errorText.setWrapStyleWord(true);
+        errorText.setEditable(false);
+        errorText.setFocusable(false);
+        errorText.setOpaque(false);
+        errorText.setBorder(null);
+        errorText.setFont(UIManager.getFont("Label.font"));
+        errorText.setForeground(ERROR_COLOUR);
+        errorText.setAlignmentX(Component.LEFT_ALIGNMENT);
+        // A text area works out its height from its current width, so lay the
+        // card out again when the width changes, or wrapped lines get cut off
+        errorText.addComponentListener(new ComponentAdapter() {
+            @Override
+            public void componentResized(ComponentEvent e) {
+                resultCard.revalidate();
+            }
+        });
         resultCard.add(floorLabel);
         resultCard.add(Box.createVerticalStrut(6));
         resultCard.add(sectionLabel);
         resultCard.add(Box.createVerticalStrut(10));
         resultCard.add(floorMap);
         resultCard.add(rangeLabel);
-        resultCard.add(errorLabel);
+        resultCard.add(errorText);
         resultCard.setVisible(false);
 
         final JPanel wrapper = new JPanel(new BorderLayout());
@@ -104,7 +123,7 @@ public class FindFloorView extends JPanel implements FindFloorViewModelListener 
         floorLabel.setVisible(found);
         sectionLabel.setVisible(found);
         rangeLabel.setVisible(found);
-        errorLabel.setVisible(!found);
+        errorText.setVisible(!found);
         floorMap.setSection(state.getColour());
 
         if (found) {
@@ -113,9 +132,7 @@ public class FindFloorView extends JPanel implements FindFloorViewModelListener 
             sectionLabel.setText(state.getColour() + " section");
             rangeLabel.setText("Shelves " + state.getRangeStart() + " to " + state.getRangeEnd());
         } else {
-            // HTML lets a long message wrap instead of running off the edge
-            errorLabel.setText("<html><body style='width: 520px'>"
-                    + escape(state.getErrorMessage()) + "</body></html>");
+            errorText.setText(state.getErrorMessage());
         }
 
         resultCard.setVisible(true);
@@ -141,13 +158,6 @@ public class FindFloorView extends JPanel implements FindFloorViewModelListener 
             default:
                 return Color.LIGHT_GRAY;
         }
-    }
-
-    private static String escape(String text) {
-        if (text == null) {
-            return "";
-        }
-        return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;");
     }
 
     /** A small filled square in the section's colour, shown next to its name. */
