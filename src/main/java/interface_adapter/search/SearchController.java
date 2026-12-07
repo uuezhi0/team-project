@@ -5,19 +5,15 @@ import use_case.search.SearchInputData;
 
 public class SearchController {
 
-    private final SearchInputBoundary searchInteractor;
+  private final SearchInputBoundary searchInteractor;
 
-    public SearchController(SearchInputBoundary searchInteractor) {
-        this.searchInteractor = searchInteractor;
-    }
+  public SearchController(SearchInputBoundary searchInteractor) {
+    this.searchInteractor = searchInteractor;
+  }
 
-    public void execute(String topic, String numRecords) {
-        SearchInputData searchInputData = new SearchInputData(topic, numRecords);
+  public void execute(String topic, String numRecords) {
+    SearchInputData searchInputData = new SearchInputData(topic, numRecords);
 
-        searchInteractor.execute(searchInputData);
-
-
-    }
-
-
+    searchInteractor.execute(searchInputData);
+  }
 }

@@ -144,7 +144,5 @@ E-books carry an `AVE` field instead of `AVA` and are skipped, since they aren't
 ### Sequence Diagrams
 ---
 ## How to Run
-[Instructions for running the program.]
+Run the main method in src/main/java/app/Main.java
 ---
-## Notes
-[Any additional project information.]
