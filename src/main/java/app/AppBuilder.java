@@ -40,6 +40,7 @@ import use_case.remove_book.RemoveBookOutputBoundary;
 import view.ClassificationView;
 import view.SearchView;
 import view.ViewManager;
+import view.ReadingListView;
 
 import data_access.CsvFloorDataAccessObject;
 import interface_adapter.find_floor.FindFloorController;
@@ -52,7 +53,6 @@ import use_case.find_floor.FindFloorInteractor;
 import use_case.find_floor.FindFloorOutputBoundary;
 import view.FindFloorView;
 import view.NavigationBar;
-import view.ReadingListView;
 
 import javax.swing.*;
 import java.awt.*;
