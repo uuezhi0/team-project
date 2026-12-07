@@ -123,6 +123,14 @@ public class FindFloorInteractorTest {
     }
 
     @Test
+    void callNumberBeforeFirstSectionIsUnknown() {
+        // Floor 11 starts at "G"; F comes before it
+        final RecordingPresenter presenter = run("F1001 .A1");
+        assertNull(presenter.success);
+        assertTrue(presenter.error.contains("ask at a library service desk"));
+    }
+
+    @Test
     void callNumberPastLastSignGoesToLastSectionOfItsClass() {
         // After the Yellow end (KZD 4326 S), still in class KZD. KZD5000 still goes to Yellow.
         assertEquals("Yellow", run("KZD5000 .A1").success.getColour());
