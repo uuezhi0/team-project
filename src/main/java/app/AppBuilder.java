@@ -1,6 +1,7 @@
 package app;
 
 import data_access.FileReadingListDataAccessObject;
+
 import interface_adapter.ViewManagerModel;
 import interface_adapter.reading_list.ReadingListViewModel;
 import interface_adapter.load_reading_list.LoadReadingListController;
@@ -10,6 +11,9 @@ import interface_adapter.save_book.SaveBookPresenter;
 import interface_adapter.search.SearchController;
 import interface_adapter.search.SearchPresenter;
 import interface_adapter.search.SearchViewModel;
+import interface_adapter.remove_book.RemoveBookController;
+import interface_adapter.remove_book.RemoveBookPresenter;
+
 import use_case.APIInterface;
 import use_case.load_reading_list.LoadReadingListDataAccessInterface;
 import use_case.load_reading_list.LoadReadingListInputBoundary;
@@ -22,6 +26,11 @@ import use_case.save_book.SaveBookDataAccessInterface;
 import use_case.save_book.SaveBookInputBoundary;
 import use_case.save_book.SaveBookInteractor;
 import use_case.save_book.SaveBookOutputBoundary;
+import use_case.remove_book.RemoveBookDataAccessInterface;
+import use_case.remove_book.RemoveBookInputBoundary;
+import use_case.remove_book.RemoveBookInteractor;
+import use_case.remove_book.RemoveBookOutputBoundary;
+
 import view.ReadingListView;
 import view.SearchView;
 import view.ViewManager;
@@ -104,6 +113,27 @@ public class AppBuilder {
 
         SaveBookController saveBookController = new SaveBookController(saveBookInteractor);
         searchView.setSaveBookController(saveBookController);
+
+        return this;
+    }
+
+    /**
+     * Connect components of Remove Book use case and adds its
+     * controller into ReadingListView.
+     */
+    public AppBuilder addRemoveBookUseCase() {
+        final RemoveBookDataAccessInterface dataAccessObject = readingListDataAccessObject;
+
+        final RemoveBookOutputBoundary removeBookOutputBoundary =
+                new RemoveBookPresenter(readingListViewModel);
+        final RemoveBookInputBoundary removeBookInteractor =
+                new RemoveBookInteractor(
+                        dataAccessObject,
+                        removeBookOutputBoundary
+                );
+
+        RemoveBookController removeBookController = new RemoveBookController(removeBookInteractor);
+        readingListView.setRemoveBookController(removeBookController);
 
         return this;
     }

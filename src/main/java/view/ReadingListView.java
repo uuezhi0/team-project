@@ -5,6 +5,7 @@ import interface_adapter.ViewManagerModel;
 import interface_adapter.reading_list.ReadingListViewModel;
 import interface_adapter.reading_list.ReadingListViewModelListener;
 import interface_adapter.search.SearchViewModel;
+import interface_adapter.remove_book.RemoveBookController;
 
 import javax.swing.*;
 import javax.swing.border.CompoundBorder;
@@ -17,6 +18,7 @@ import java.awt.event.ActionListener;
 public class ReadingListView extends JPanel implements ReadingListViewModelListener {
     private final ReadingListViewModel readingListViewModel;
     private final ViewManagerModel viewManagerModel;
+    private RemoveBookController removeBookController;
 
     private final Font BOOK_TITLE_FONT =
             new Font("Georgia", Font.BOLD, 16);
@@ -76,6 +78,10 @@ public class ReadingListView extends JPanel implements ReadingListViewModelListe
         stateChanged();
     }
 
+    public void setRemoveBookController(RemoveBookController removeBookController) {
+        this.removeBookController = removeBookController;
+    }
+
     // TODO: create shared GUI component with David?
     private JPanel createBookCard(int number, Book book) {
         JPanel card = new JPanel();
@@ -98,12 +104,41 @@ public class ReadingListView extends JPanel implements ReadingListViewModelListe
         card.add(authorLabel);
         card.add(callNumber);
 
+        JButton removeBookButton = new JButton(ReadingListViewModel.REMOVE_BUTTON_LABEL);
+        removeBookButton.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent event) {
+                if (event.getSource() == removeBookButton) {
+                    removeBookController.execute(book.getId());
+
+                    displayRemoveBookMessage();
+                }
+            }
+        });
+
+        card.add(Box.createVerticalStrut(4));
+        card.add(removeBookButton);
+
         // Let the card stretch horizontally but not vertically
         card.setMaximumSize(new Dimension(
                 Integer.MAX_VALUE, card.getPreferredSize().height)
         );
 
         return card;
+    }
+
+    /**
+     * Displays feedback from Remove Book use case.
+     */
+    private void displayRemoveBookMessage() {
+        String errorMessage = readingListViewModel.getReadingListState().getErrorMessage();
+        String successMessage = readingListViewModel.getReadingListState().getSuccessMessage();
+
+        if (errorMessage != null) {
+            JOptionPane.showMessageDialog(this, errorMessage);
+        } else if (successMessage != null) {
+            JOptionPane.showMessageDialog(this, successMessage);
+        }
     }
 
     @Override

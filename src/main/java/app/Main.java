@@ -13,6 +13,7 @@ public class Main {
                 .addSearchView()
                 .addSearchUseCase()
                 .addSaveBookUseCase()
+                .addRemoveBookUseCase()
                 .addLoadReadingListUseCase()
                 .build();
 
