@@ -69,9 +69,9 @@ public class FindFloorInteractor implements FindFloorInputBoundary {
 
     /**
      * Finds the section that shelves a call number. A call number on a shared
-     * boundary goes to the first section that contains it. A call number in a gap
-     * within one class (e.g. between "HT 151 C" and "HT 151 E") goes to the section
-     * just before the gap.
+     * boundary goes to the first section that contains it. A call number after
+     * a section's end but still in the same class (e.g. "HT 151 D4" after
+     * "HT 151 C", or "D 1051" after "D 1050 E") goes to that section.
      *
      * @param sections   the sections of the stacks
      * @param callNumber the call number to look for
@@ -85,27 +85,24 @@ public class FindFloorInteractor implements FindFloorInputBoundary {
             }
         }
 
-        // Step 2: otherwise it may be in a gap. Find the section with the latest
-        // start at or before it, and check that some section starts after it
+        // Step 2: otherwise it may be past the last sign of its class. Find the
+        // section with the latest start at or before it
         FloorSection before = null;
-        boolean sectionAfter = false;
         for (FloorSection section : sections) {
-            if (!section.startsAtOrBefore(callNumber)) {
-                sectionAfter = true;
-            } else if (before == null || section.getStart().compareTo(before.getStart()) > 0) {
+            if (section.startsAtOrBefore(callNumber)
+                    && (before == null || section.getStart().compareTo(before.getStart()) > 0)) {
                 before = section;
             }
         }
 
-        // Step 3: only fill a gap within the same class, e.g. "HT 151 D4" between
-        // "HT 151 C" and "HT 151 E". A gap between classes, like M between "LT" and "N",
-        // is a class Robarts doesn't have
-        if (sectionAfter && before != null
+        // Step 3: only use it if that section ends in the same class, e.g. "HT 151 D4"
+        // after "HT 151 C", or "D 2000" after "D 1050 E". A different class, like M
+        // after "LT", is a class Robarts doesn't have
+        if (before != null
                 && before.getEnd().getClassLetters().equals(callNumber.getClassLetters())) {
             return before;
         }
         return null;
-
 
     }
 

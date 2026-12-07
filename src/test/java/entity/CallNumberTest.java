@@ -203,4 +203,11 @@ public class CallNumberTest {
     set.add(new CallNumber("PN6728 .P4"));
     assertEquals(2, set.size());
   }
+
+  @Test
+  void doesNotTreatVolumeMarkerAsCutter() {
+    CallNumber cn = new CallNumber("HF5415 .K67 V 2");
+    assertEquals(List.of("K67"), cn.getCutters());
+    assertEquals("V 2", cn.getRemainder());
+  }
 }
