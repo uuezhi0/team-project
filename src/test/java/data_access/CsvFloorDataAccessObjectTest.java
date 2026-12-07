@@ -58,6 +58,22 @@ public class CsvFloorDataAccessObjectTest {
     }
 
     @Test
+    void realDataPlacesCallNumberPastLastSignOfEachFloor() {
+        // Each floor's last range-end sign (photographed Dec 2026),
+        // a call number on it, and one just after it
+        assertEquals("9 Blue", locate("D 1050 .E5"));     // D 1050 E
+        assertEquals("9 Blue", locate("D 1051"));
+        assertEquals("10 Yellow", locate("FC 4349 .A1"));  // FC 4349
+        assertEquals("10 Yellow", locate("FC 4350"));
+        assertEquals("11 Yellow", locate("KZD 4326 .S5")); // KZD 4326 S
+        assertEquals("11 Yellow", locate("KZD 4327"));
+        assertEquals("12 Yellow", locate("PM 9001 .M5"));  // PM 9001 M
+        assertEquals("12 Yellow", locate("PM 9002"));
+        assertEquals("13 Yellow", locate("ZA 5078 .G5"));  // ZA 5078 G
+        assertEquals("13 Yellow", locate("ZA 5079"));
+    }
+
+    @Test
     void realDataDoesNotPlaceClassesRobartsDoesNotHave() {
         // Classes missing from the floor directory, e.g. M (music) and Q (science)
         for (String callNumber : new String[]{

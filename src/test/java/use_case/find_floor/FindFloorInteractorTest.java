@@ -14,7 +14,7 @@ public class FindFloorInteractorTest {
     private static final FindFloorDataAccessInterface FLOOR_11 = () -> List.of(
             section(11, "Blue", "G", "HD 1445 B"),
             section(11, "Red", "HD 1445 B", "HT 151 C"),
-            section(11, "Yellow", "HT 151 E", "KZD 4326"));
+            section(11, "Yellow", "HT 151 E", "KZD 4326 S"));
 
     private static FloorSection section(int floor, String colour, String start, String end) {
         return new FloorSection(floor, colour, new CallNumber(start), new CallNumber(end));
@@ -102,7 +102,7 @@ public class FindFloorInteractorTest {
         assertTrue(run("hello").error.contains("not a valid"));
     }
 
-     @Test
+    @Test
     void callNumberInGapBetweenSectionsGoesToEarlierSection() {
         // Between the Red end (HT 151 C) and the Yellow start (HT 151 E)
         final RecordingPresenter presenter = run("HT151 .D4");
@@ -123,20 +123,19 @@ public class FindFloorInteractorTest {
     }
 
     @Test
-    void callNumberBeforeFirstSectionIsUnknown() {
-        // Floor 11 starts at "G"; F comes before it
-        final RecordingPresenter presenter = run("F1001 .A1");
+    void callNumberPastLastSignGoesToLastSectionOfItsClass() {
+        // After the Yellow end (KZD 4326 S), still in class KZD. KZD5000 still goes to Yellow.
+        assertEquals("Yellow", run("KZD5000 .A1").success.getColour());
+    }
+
+    @Test
+    void classAfterLastSectionIsUnknown() {
+        // L is not on floor 11
+        final RecordingPresenter presenter = run("L100 .A1");
         assertNull(presenter.success);
         assertTrue(presenter.error.contains("ask at a library service desk"));
     }
 
-    @Test
-    void callNumberPastLastSectionIsUnknown() {
-        // After the Yellow end (KZD 4326), with no section after it
-        final RecordingPresenter presenter = run("KZD5000 .A1");
-        assertNull(presenter.success);
-        assertTrue(presenter.error.contains("ask at a library service desk"));
-    }
 
     @Test
     void callNumberOutsideAllSectionsIsUnknown() {
