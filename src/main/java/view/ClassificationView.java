@@ -85,7 +85,7 @@ public class ClassificationView extends JPanel {
                 ? "Show classifications"
                 : "Show subjects");
 
-        searchField.setText(topicMode ? "Computer science" : "");
+        searchField.setText("");
 
         viewModel.update(new ArrayList<>(), topicMode
                 ? "Enter a topic to explore its classifications."
