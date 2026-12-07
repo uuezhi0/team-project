@@ -10,6 +10,8 @@ public class Main {
                 .addSearchUseCase()
                 .addClassificationView()
                 .addClassificationUseCase()
+                .addFindFloorView()
+                .addFindFloorUseCase()
                 .build();
 
         application.pack();
