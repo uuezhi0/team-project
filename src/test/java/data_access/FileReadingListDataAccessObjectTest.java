@@ -62,6 +62,43 @@ public class FileReadingListDataAccessObjectTest {
     }
 
     @Test
+    void testLoadBookMissingId() throws IOException {
+        // JSON syntax missing required ID attribute
+        Files.writeString(filePath, "[{\"title\":\"Test Book\"}]");
+
+        IOException exception = assertThrows(
+                IOException.class,
+                () -> dataAccessObject.load()
+        );
+
+        assertEquals("Invalid reading list JSON.", exception.getMessage());
+    }
+
+    @Test
+    void testLoadBookBlankId() throws IOException {
+        Files.writeString(filePath, "[{\"id\":\"\",\"title\":\"Test Book\"}]");
+
+        IOException exception = assertThrows(
+                IOException.class,
+                () -> dataAccessObject.load()
+        );
+
+        assertEquals("Invalid Book ID in reading list.", exception.getMessage());
+    }
+
+    @Test
+    void testLoadBookNullId() throws IOException {
+        Files.writeString(filePath, "[{\"id\":null,\"title\":\"Test Book\"}]");
+
+        IOException exception = assertThrows(
+                IOException.class,
+                () -> dataAccessObject.load()
+        );
+
+        assertEquals("Invalid reading list JSON.", exception.getMessage());
+    }
+
+    @Test
     void testSaveEmptyReadingList() throws IOException {
         ReadingList readingList = new ReadingList();
         readingList.addBook(book1);
@@ -105,6 +142,48 @@ public class FileReadingListDataAccessObjectTest {
         assertEquals(2, loadedReadingList.getBooks().size());
         assertEquals(book1.getId(), loadedReadingList.getBooks().get(0).getId());
         assertEquals(book2.getId(), loadedReadingList.getBooks().get(1).getId());
+    }
+
+    @Test
+    void testSaveBookNullId() {
+        Book book = new Book(
+                null,
+                book1.getTitle(),
+                book1.getAuthor(),
+                book1.getCallNumber()
+        );
+
+        ReadingList readingList = new ReadingList();
+        readingList.addBook(book);
+
+        IOException exception = assertThrows(
+                IOException.class,
+                () -> dataAccessObject.save(readingList)
+        );
+
+        assertEquals("Cannot save book without ID.", exception.getMessage());
+        assertFalse(Files.exists(filePath));
+    }
+
+    @Test
+    void testSaveBookBlankId() {
+        Book book = new Book(
+                "",
+                book1.getTitle(),
+                book1.getAuthor(),
+                book1.getCallNumber()
+        );
+
+        ReadingList readingList = new ReadingList();
+        readingList.addBook(book);
+
+        IOException exception = assertThrows(
+                IOException.class,
+                () -> dataAccessObject.save(readingList)
+        );
+
+        assertEquals("Cannot save book without ID.", exception.getMessage());
+        assertFalse(Files.exists(filePath));
     }
 
     @Test

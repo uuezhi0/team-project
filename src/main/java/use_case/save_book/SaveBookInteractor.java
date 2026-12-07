@@ -26,7 +26,7 @@ public class SaveBookInteractor implements SaveBookInputBoundary {
 
         // valid ID required for duplicate detection/removal
         if (book.getId() == null || book.getId().isBlank()) {
-            presenter.prepareFailView("Cannot save a book without an ID.");
+            presenter.prepareFailView("Cannot save book without ID.");
             return;
         }
 

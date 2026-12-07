@@ -13,6 +13,7 @@ public class SaveBookInteractorTest {
     private InMemoryReadingListDataAccessObject dataAccessObject;
     private Book book1;
     private Book book2;
+    private boolean presenterCalled;
 
     @BeforeEach
     void setUp() {
@@ -31,6 +32,8 @@ public class SaveBookInteractorTest {
                 "Salinger, J. D. (Jerome David), 1919-2010, author,",
                 "PS3537 .A426 C3 1951"
         );
+
+        presenterCalled = false;
     }
 
     @Test
@@ -40,6 +43,8 @@ public class SaveBookInteractorTest {
         SaveBookOutputBoundary presenter = new SaveBookOutputBoundary() {
             @Override
             public void prepareSuccessView(SaveBookOutputData outputData) {
+                presenterCalled = true;
+
                 assertEquals(book1, outputData.getSavedBook());
                 assertEquals(1, outputData.getBooks().size());
                 assertEquals(book1, outputData.getBooks().get(0));
@@ -54,6 +59,7 @@ public class SaveBookInteractorTest {
         SaveBookInputBoundary interactor = new SaveBookInteractor(dataAccessObject, presenter);
         interactor.execute(inputData);
 
+        assertTrue(presenterCalled);
         assertTrue(dataAccessObject.load().containsBook(book1.getId()));
     }
 
@@ -68,6 +74,8 @@ public class SaveBookInteractorTest {
         SaveBookOutputBoundary presenter = new SaveBookOutputBoundary() {
             @Override
             public void prepareSuccessView(SaveBookOutputData outputData) {
+                presenterCalled = true;
+
                 assertEquals(book2, outputData.getSavedBook());
                 assertEquals(2, outputData.getBooks().size());
                 assertEquals(book1, outputData.getBooks().get(0));
@@ -83,6 +91,7 @@ public class SaveBookInteractorTest {
         SaveBookInputBoundary interactor = new SaveBookInteractor(dataAccessObject, presenter);
         interactor.execute(inputData);
 
+        assertTrue(presenterCalled);
         assertEquals(2, dataAccessObject.load().getBooks().size());
         assertTrue(dataAccessObject.load().containsBook(book1.getId()));
         assertTrue(dataAccessObject.load().containsBook(book2.getId()));
@@ -104,6 +113,8 @@ public class SaveBookInteractorTest {
 
             @Override
             public void prepareFailView(String errorMessage) {
+                presenterCalled = true;
+
                 assertEquals("This book is already saved.", errorMessage);
             }
         };
@@ -111,6 +122,7 @@ public class SaveBookInteractorTest {
         SaveBookInputBoundary interactor = new SaveBookInteractor(dataAccessObject, presenter);
         interactor.execute(inputData);
 
+        assertTrue(presenterCalled);
         assertEquals(1, dataAccessObject.load().getBooks().size());
     }
 
@@ -121,11 +133,14 @@ public class SaveBookInteractorTest {
         SaveBookOutputBoundary presenter = new SaveBookOutputBoundary() {
             @Override
             public void prepareSuccessView(SaveBookOutputData outputData) {
+
                 fail("Unexpected use case success.");
             }
 
             @Override
             public void prepareFailView(String errorMessage) {
+                presenterCalled = true;
+
                 assertEquals("Please select a book.", errorMessage);
             }
         };
@@ -133,6 +148,67 @@ public class SaveBookInteractorTest {
         SaveBookInputBoundary interactor = new SaveBookInteractor(dataAccessObject, presenter);
         interactor.execute(inputData);
 
+        assertTrue(presenterCalled);
+        assertTrue(dataAccessObject.load().getBooks().isEmpty());
+    }
+
+    @Test
+    void testSaveBookNullId() {
+        Book book = new Book(
+                null,
+                book1.getTitle(),
+                book1.getAuthor(),
+                book1.getCallNumber()
+        );
+
+        SaveBookOutputBoundary presenter = new SaveBookOutputBoundary() {
+            @Override
+            public void prepareSuccessView(SaveBookOutputData outputData) {
+                fail("Unexpected use case success.");
+            }
+
+            @Override
+            public void prepareFailView(String errorMessage) {
+                presenterCalled = true;
+                assertEquals("Cannot save book without ID.", errorMessage);
+            }
+        };
+
+        SaveBookInputBoundary interactor = new SaveBookInteractor(dataAccessObject, presenter);
+        interactor.execute(new SaveBookInputData(book));
+
+        assertTrue(presenterCalled);
+        assertTrue(dataAccessObject.load().getBooks().isEmpty());
+    }
+
+    @Test
+    void testSaveBookBlankId() {
+        Book book = new Book(
+                "",
+                book1.getTitle(),
+                book1.getAuthor(),
+                book1.getCallNumber()
+        );
+
+        SaveBookOutputBoundary presenter = new SaveBookOutputBoundary() {
+            @Override
+            public void prepareSuccessView(SaveBookOutputData outputData) {
+                fail("Unexpected use case success.");
+            }
+
+            @Override
+            public void prepareFailView(String errorMessage) {
+                presenterCalled = true;
+                assertEquals("Cannot save book without ID.", errorMessage);
+            }
+        };
+
+        SaveBookInputBoundary interactor =
+                new SaveBookInteractor(dataAccessObject, presenter);
+
+        interactor.execute(new SaveBookInputData(book));
+
+        assertTrue(presenterCalled);
         assertTrue(dataAccessObject.load().getBooks().isEmpty());
     }
 
@@ -158,12 +234,16 @@ public class SaveBookInteractorTest {
 
             @Override
             public void prepareFailView(String errorMessage) {
+                presenterCalled = true;
+
                 assertEquals("Unable to access reading list.", errorMessage);
             }
         };
 
         SaveBookInputBoundary interactor = new SaveBookInteractor(failDataAccessObject, presenter);
         interactor.execute(new SaveBookInputData(book1));
+
+        assertTrue(presenterCalled);
     }
 
     @Test
@@ -188,6 +268,8 @@ public class SaveBookInteractorTest {
 
             @Override
             public void prepareFailView(String errorMessage) {
+                presenterCalled = true;
+
                 assertEquals("Unable to access reading list.", errorMessage);
             }
         };
@@ -195,6 +277,7 @@ public class SaveBookInteractorTest {
         SaveBookInputBoundary interactor = new SaveBookInteractor(failDataAccessObject, presenter);
         interactor.execute(new SaveBookInputData(book1));
 
+        assertTrue(presenterCalled);
         assertTrue(dataAccessObject.load().getBooks().isEmpty());
     }
 }
