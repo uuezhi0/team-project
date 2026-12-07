@@ -326,4 +326,33 @@ public class CallNumberClassificationInteractorTest {
         assertNotNull(findById(result.getClassifications(), "DA1-995"));
     }
 
+    @Test
+    void testFindTopicPaths() throws IOException {
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(
+                        new ClassificationCsvReader()
+                );
+
+        List<List<Classification>> paths =
+                interactor.findTopicPaths("Computer science");
+
+        assertFalse(paths.isEmpty());
+
+        boolean foundComputerScience = false;
+
+        for (List<Classification> path : paths) {
+            boolean hasComputerScience = path.stream()
+                    .anyMatch(c -> c.getId().equals("QA75.5-76.95"));
+
+            boolean hasScience = path.stream()
+                    .anyMatch(c -> c.getId().equals("Q"));
+
+            if (hasComputerScience && hasScience) {
+                foundComputerScience = true;
+            }
+        }
+
+        assertTrue(foundComputerScience);
+    }
+
 }
