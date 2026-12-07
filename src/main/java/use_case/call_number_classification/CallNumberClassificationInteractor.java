@@ -259,26 +259,4 @@ public class CallNumberClassificationInteractor {
         return false;
     }
 
-    /**
-     * Finds ancestors classifications based on topic
-     *
-     * @param topic the input
-     * @return list of classifications that are ancestors of topic, or an empty list if none are found
-     */
-    public List<Classification> findByTopic(String topic) {
-        List<Classification> matches = new ArrayList<>();
-
-        if (topic == null || topic.trim().isEmpty()) {
-            return matches;
-        }
-
-        for (Classification classification : classifications) {
-            if (classification.getSubject().toLowerCase()
-                    .contains(topic.trim().toLowerCase())) {
-                matches.add(classification);
-            }
-        }
-
-        return matches;
-    }
 }
