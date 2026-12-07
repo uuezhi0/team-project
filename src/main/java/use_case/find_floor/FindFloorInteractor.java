@@ -54,8 +54,8 @@ public class FindFloorInteractor implements FindFloorInputBoundary {
         final FloorSection section = findSection(floorDataAccess.getFloorSections(), callNumber);
         if (section == null) {
             //  Extension 3a: not in any section, or in a class Robarts doesn't have
-            presenter.prepareFailView("We don't know where " + callNumber.getCode()
-                    + " is shelved in Robarts. Please ask at a library service desk.");
+            presenter.prepareFailView("Robarts doesn't shelve " + callNumber.getCode()
+                    + " in its stacks. It may be in another U of T library; please ask at a library service desk.");
             return;
         }
         // Step 4: show the floor and its range
