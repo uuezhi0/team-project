@@ -12,7 +12,7 @@ By keeping this README up-to-date,
 your team will find it easier to prepare for the final presentation
 at the end of the term.
 
-# Project Name: Shelf Finder
+# Project Name: Robarts Shelf Finder
 ## Team Information
 ### Team Members
 - Emma Yuezhi Liu
@@ -75,7 +75,7 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 
 **Alternative Flows:**
 - The call number isn't a valid Library of Congress call number (e.g. a Dewey number) → The system says it can't place that call number and shows an example.
-- The call number comes before every section in the floor table → The system says the location is unknown and suggests asking at the service desk.
+- The call number isn't shelved in the Robarts stacks (e.g. it comes before every section, or is in a class Robarts doesn't shelve, like M for music) → The system says Robarts doesn't shelve it, that it may be in another U of T library, and suggests asking at a library service desk.
 ### Use Case 4: Save a Book to a Reading List
 **Lead:** Emma Yuezhi Liu
  
@@ -93,7 +93,16 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 ## Entities
 ### Entity 1: Book
 
-### Entity 2
+### Entity 2: CallNumber
+A Library of Congress call number split into its parts: class letters (`PN`), class number (`6728`), cutters (`P4`, `S245515`) and any remainder (`2013`). Call numbers can be compared, so they can be put in shelf order and checked against a range. Class-only values like `DA` are allowed.
+
+### Entity 3: 
+
+### Entity 4:
+
+### Entity 5: FloorSection
+One colour-coded section of the Robarts stacks: its floor, colour, and the first and last call numbers shelved there. Can tell whether a call number falls inside it.
+
 ---
 ## API Usage
 
