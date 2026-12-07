@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import entity.FloorSection;
 
+import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.util.List;
 
@@ -42,7 +43,7 @@ public class CsvFloorDataAccessObjectTest {
     }
 
     @Test
-    void realDataPlacesBooksOnExpectedFloors() {
+    void realDataPlacesBooksOnExpectedFloors() throws IOException {
         assertEquals("9 Red", locate("BF 698 .M3"));
         assertEquals("10 Yellow", locate("FC 3061 .B4"));
         assertEquals("11 Red", locate("HF5415 .K67 2019"));
@@ -58,7 +59,7 @@ public class CsvFloorDataAccessObjectTest {
     }
 
     @Test
-    void realDataPlacesCallNumberPastLastSignOfEachFloor() {
+    void realDataPlacesCallNumberPastLastSignOfEachFloor() throws IOException {
         // Each floor's last range-end sign (photographed Dec 2026),
         // a call number on it, and one just after it
         assertEquals("9 Blue", locate("D 1050 .E5"));     // D 1050 E
@@ -74,18 +75,27 @@ public class CsvFloorDataAccessObjectTest {
     }
 
     @Test
-    void realDataDoesNotPlaceClassesRobartsDoesNotHave() {
+    void realDataDoesNotPlaceClassesRobartsDoesNotHave() throws IOException {
         // Classes missing from the floor directory, e.g. M (music) and Q (science)
         for (String callNumber : new String[]{
-                "ML 410 .B4", "PZ 7 .A1", "QA76.73 .J38", "R 100 .A1", "TS 155 .A1", "UJ 1 .A1", "W 100 .A1"}) {
+                "ML 410 .B4", "PZ 7 .A1", "QA76.73 .J38", "R 100 .A1", "TS 155 .A1"}) {
             assertTrue(locate(callNumber).contains("ask at a library service desk"), callNumber);
+        }
+    }
+
+    @Test
+    void realDataRejectsClassesThatDontExist() throws IOException {
+        // UJ sorts just past Robarts' U–UH section, but U stops at UH;
+        // W is the National Library of Medicine's scheme, not LC
+        for (String callNumber : new String[]{"UJ 1 .A1", "W 100 .A1"}) {
+            assertTrue(locate(callNumber).contains("isn't a Library of Congress class"), callNumber);
         }
     }
 
     /**
      * Runs the whole use case on the real CSV and returns "floor colour", or the error.
      */
-    private static String locate(String callNumber) {
+    private static String locate(String callNumber) throws IOException {
         final String[] result = new String[1];
         final FindFloorOutputBoundary presenter = new FindFloorOutputBoundary() {
             @Override
@@ -98,7 +108,7 @@ public class CsvFloorDataAccessObjectTest {
                 result[0] = errorMessage;
             }
         };
-        new FindFloorInteractor(new CsvFloorDataAccessObject(), presenter)
+        new FindFloorInteractor(new CsvFloorDataAccessObject(), new ClassificationCsvReader(), presenter)
                 .execute(new FindFloorInputData(callNumber));
         assertNotNull(result[0]);
         return result[0];
