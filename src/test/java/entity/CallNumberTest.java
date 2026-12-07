@@ -83,6 +83,26 @@ public class CallNumberTest {
   }
 
   @Test
+  void parsesLetterOnlyCutterFromRangeSign() {
+    CallNumber cn = new CallNumber("HD 1445 B");
+    assertEquals(List.of("B"), cn.getCutters());
+    assertEquals("", cn.getRemainder());
+  }
+
+  @Test
+  void letterOnlyCutterSortsBeforeSameLetterWithDigits() {
+    CallNumber sign = new CallNumber("HD 1445 B");
+    assertTrue(new CallNumber("HD1445 .A3").compareTo(sign) < 0);
+    assertTrue(sign.compareTo(new CallNumber("HD1445 .B5")) < 0);
+  }
+
+  @Test
+  void doesNotTreatWordAfterCuttersAsCutter() {
+    CallNumber cn = new CallNumber("QA76 .J38 SUPPL");
+    assertEquals(List.of("J38"), cn.getCutters());
+    assertEquals("SUPPL", cn.getRemainder());
+  }
+  @Test
   void rejectsLettersWithoutClassNumberFollowedByText() {
     // "HELLO" would otherwise parse as class "HEL" with remainder "LO"
     assertThrows(IllegalArgumentException.class, () -> new CallNumber("HELLO"));
@@ -182,5 +202,12 @@ public class CallNumberTest {
     set.add(new CallNumber("qa 76.73  J38"));
     set.add(new CallNumber("PN6728 .P4"));
     assertEquals(2, set.size());
+  }
+
+  @Test
+  void doesNotTreatVolumeMarkerAsCutter() {
+    CallNumber cn = new CallNumber("HF5415 .K67 V 2");
+    assertEquals(List.of("K67"), cn.getCutters());
+    assertEquals("V 2", cn.getRemainder());
   }
 }
