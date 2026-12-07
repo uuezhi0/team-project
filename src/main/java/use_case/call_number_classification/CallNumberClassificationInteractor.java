@@ -43,6 +43,39 @@ public class CallNumberClassificationInteractor {
         return matches;
     }
 
+
+    /**
+     * Finds classifications related to a topic.
+     * Also finds the parents of each matching classification.
+     *
+     * @param topic the subject to search for
+     * @return a list of classification paths
+     */
+    public List<List<Classification>> findTopicPaths(String topic) {
+        List<List<Classification>> paths = new ArrayList<>();
+
+        if (topic == null || topic.trim().isEmpty()) {
+            return paths;
+        }
+
+        String searchText = topic.trim().toLowerCase(java.util.Locale.ROOT);
+
+        for (Classification classification : classifications) {
+            if (classification.getSubject().toLowerCase(java.util.Locale.ROOT)
+                    .contains(searchText)) {
+
+                List<Classification> path = new ArrayList<>();
+
+                addWithParents(classification, path, new HashSet<>());
+
+                paths.add(path);
+            }
+        }
+
+        return paths;
+    }
+
+
     /**
      * Finds the matching classification with the smallest numerical range.
      *
@@ -225,4 +258,5 @@ public class CallNumberClassificationInteractor {
         }
         return false;
     }
+
 }

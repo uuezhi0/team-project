@@ -1,17 +1,25 @@
 package app;
 
+import data_access.ClassificationCsvReader;
 import interface_adapter.ViewManagerModel;
+import interface_adapter.call_number_classification.ClassificationController;
+import interface_adapter.call_number_classification.ClassificationPresenter;
+import interface_adapter.call_number_classification.ClassificationViewModel;
 import interface_adapter.search.SearchController;
 import interface_adapter.search.SearchPresenter;
 import interface_adapter.search.SearchViewModel;
 import use_case.APIInterface;
+import use_case.call_number_classification.CallNumberClassificationInteractor;
+import use_case.call_number_classification.ClassificationInputBoundary;
+import use_case.call_number_classification.ClassificationOutputBoundary;
+import use_case.call_number_classification.ClassificationUseCase;
 import use_case.search.SearchInputBoundary;
 import use_case.search.SearchInteractor;
 import use_case.search.SearchOutputBoundary;
+import view.ClassificationView;
 import view.SearchView;
 import view.ViewManager;
 
-import data_access.ClassificationCsvReader;
 import data_access.CsvFloorDataAccessObject;
 import interface_adapter.find_floor.FindFloorController;
 import interface_adapter.find_floor.FindFloorPresenter;
@@ -31,20 +39,26 @@ import java.io.IOException;
 public class AppBuilder {
     private final JPanel cardPanel = new JPanel();
     private final CardLayout cardLayout = new CardLayout();
+
     final ViewManagerModel viewManagerModel = new ViewManagerModel();
     ViewManager viewManager = new ViewManager(cardPanel, cardLayout, viewManagerModel);
     private final NavigationBar navigationBar = new NavigationBar(viewManagerModel);
 
     private SearchView searchView;
     private SearchViewModel searchViewModel;
+
     private FindFloorView findFloorView;
     private FindFloorViewModel findFloorViewModel;
 
+    private ClassificationView classificationView;
+    private ClassificationViewModel classificationViewModel;
+
+    // Read classifications.csv once and share it between Classification Explorer and Find in Robarts
+    private ClassificationCsvReader classificationReader;
 
     public AppBuilder() {
         cardPanel.setLayout(cardLayout);
     }
-
 
     public AppBuilder addSearchView() {
         searchViewModel = new SearchViewModel();
@@ -53,6 +67,7 @@ public class AppBuilder {
         navigationBar.addLink(SearchViewModel.VIEW_NAME, SearchViewModel.VIEW_NAME);
         return this;
     }
+
     public AppBuilder addSearchUseCase() {
         final SearchOutputBoundary searchOutputBoundary = new SearchPresenter(viewManagerModel, searchViewModel);
         final APIInterface api = new API();
@@ -60,6 +75,24 @@ public class AppBuilder {
 
         SearchController searchController = new SearchController(searchInteractor);
         searchView.setSearchController(searchController);
+        return this;
+    }
+
+    public AppBuilder addClassificationView() {
+        classificationViewModel = new ClassificationViewModel();
+        classificationView = new ClassificationView(classificationViewModel);
+
+        cardPanel.add(classificationView, ClassificationViewModel.VIEW_NAME);
+        navigationBar.addLink(ClassificationViewModel.VIEW_NAME, ClassificationViewModel.VIEW_NAME);
+        return this;
+    }
+
+    public AppBuilder addClassificationUseCase() {
+        CallNumberClassificationInteractor interactor =
+                new CallNumberClassificationInteractor(getClassificationReader());
+        ClassificationOutputBoundary presenter = new ClassificationPresenter(classificationViewModel);
+        ClassificationInputBoundary useCase = new ClassificationUseCase(interactor, presenter);
+        classificationView.setController(new ClassificationController(useCase));
         return this;
     }
 
@@ -77,12 +110,7 @@ public class AppBuilder {
         final FindFloorDataAccessInterface floorDataAccess = new CsvFloorDataAccessObject();
 
         // The Library of Congress classes, so made-up classes like DY aren't placed on a floor
-        final ClassificationDataAccessInterface classifications;
-        try {
-            classifications = new ClassificationCsvReader();
-        } catch (IOException e) {
-            throw new RuntimeException("Couldn't load classifications.csv", e);
-        }
+        final ClassificationDataAccessInterface classifications = getClassificationReader();
 
         final FindFloorInputBoundary findFloorInteractor =
                 new FindFloorInteractor(floorDataAccess, classifications, findFloorOutputBoundary);
@@ -92,12 +120,27 @@ public class AppBuilder {
         return this;
     }
 
+    /**
+     * Returns the classifications reader, loading classifications.csv the first time it's needed.
+     */
+    private ClassificationCsvReader getClassificationReader() {
+        if (classificationReader == null) {
+            try {
+                classificationReader = new ClassificationCsvReader();
+            } catch (IOException e) {
+                throw new IllegalStateException("Could not load classifications.csv", e);
+            }
+        }
+        return classificationReader;
+    }
+
 
     public JFrame build() {
         final JFrame application = new JFrame("Shelf Finder");
-        application.setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
-        application.setSize(2000, 1500);
-        application.revalidate();
+
+        application.setDefaultCloseOperation(
+                WindowConstants.EXIT_ON_CLOSE
+        );
 
         application.add(navigationBar, BorderLayout.NORTH);
         application.add(cardPanel, BorderLayout.CENTER);
@@ -107,4 +150,5 @@ public class AppBuilder {
 
         return application;
     }
+
 }
