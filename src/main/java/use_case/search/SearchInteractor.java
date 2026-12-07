@@ -30,7 +30,9 @@ public class SearchInteractor implements SearchInputBoundary {
           return;
         }
 
-        List<Book> books = API.getByTopic((searchInputData.getTopic()), numRecords);
+        this.API.changeState(searchInputData.getSearchByTitle());
+
+        List<Book> books = API.get((searchInputData.getTopic()), numRecords);
         if (books == null) {
           searchPresenter.prepareFailView("Unable to retrieve books. Try again.");
           return;

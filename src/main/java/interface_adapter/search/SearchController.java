@@ -11,8 +11,8 @@ public class SearchController {
     this.searchInteractor = searchInteractor;
   }
 
-  public void execute(String topic, String numRecords) {
-    SearchInputData searchInputData = new SearchInputData(topic, numRecords);
+  public void execute(String topic, String numRecords, boolean searchByTitle) {
+    SearchInputData searchInputData = new SearchInputData(topic, numRecords, searchByTitle);
 
     searchInteractor.execute(searchInputData);
   }

@@ -12,6 +12,7 @@ public class SearchViewModel {
   public static final String SEARCH_LABEL = "Search:";
   public static final String SEARCH_BUTTON_LABEL = "Search";
   public static final String NUM_RECORDS_LABEL = "Number of Records (1-10):";
+  public static final String SEARCH_BY_TITLE_LABEL = "Search by title: ";
 
   private final List<SearchViewModelListener> listeners = new ArrayList<>();
 
