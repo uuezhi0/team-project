@@ -3,6 +3,7 @@ package data_access;
 import entity.Book;
 import entity.ReadingList;
 import use_case.save_book.SaveBookDataAccessInterface;
+import use_case.remove_book.RemoveBookDataAccessInterface;
 import use_case.load_reading_list.LoadReadingListDataAccessInterface;
 
 import org.json.JSONArray;
@@ -15,6 +16,7 @@ import java.nio.file.Files;
 
 public class FileReadingListDataAccessObject
         implements SaveBookDataAccessInterface,
+                   RemoveBookDataAccessInterface,
                    LoadReadingListDataAccessInterface {
     private final File file;
 
