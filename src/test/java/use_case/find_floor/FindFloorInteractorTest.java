@@ -6,6 +6,8 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import entity.CallNumber;
 import entity.FloorSection;
+import entity.Classification;
+import use_case.call_number_classification.ClassificationDataAccessInterface;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
@@ -18,6 +20,21 @@ public class FindFloorInteractorTest {
 
     private static FloorSection section(int floor, String colour, String start, String end) {
         return new FloorSection(floor, colour, new CallNumber(start), new CallNumber(end));
+    }
+
+    /** The classes these tests use, kept in memory so the test needs no file. DY is left out on purpose. */
+    private static final ClassificationDataAccessInterface CLASSES = () -> List.of(
+            cls("F", "History of the Americas"),
+            cls("G", "Geography"),
+            cls("HD", "Industries"),
+            cls("HF", "Commerce"),
+            cls("HT", "Communities"),
+            cls("KZD", "Space law"),
+            cls("L", "Education"),
+            cls("QA", "Mathematics"));
+
+    private static Classification cls(String prefix, String subject) {
+        return new Classification(prefix, prefix, 0, 0, subject, "", false, false);
     }
 
     /** Records what the interactor sends, so each test can check it. */
@@ -38,7 +55,7 @@ public class FindFloorInteractorTest {
 
     private static RecordingPresenter run(String callNumber) {
         final RecordingPresenter presenter = new RecordingPresenter();
-        new FindFloorInteractor(FLOOR_11, presenter).execute(new FindFloorInputData(callNumber));
+        new FindFloorInteractor(FLOOR_11, CLASSES, presenter).execute(new FindFloorInputData(callNumber));
         return presenter;
     }
 
@@ -144,11 +161,25 @@ public class FindFloorInteractorTest {
         assertTrue(presenter.error.contains("ask at a library service desk"));
     }
 
-
     @Test
     void callNumberOutsideAllSectionsIsUnknown() {
         final RecordingPresenter presenter = run("QA76.73 .J38");
         assertNull(presenter.success);
         assertTrue(presenter.error.contains("QA76.73 .J38"));
+    }
+
+    @Test
+    void classThatDoesNotExistIsRejectedNotPlaced() {
+        // DY isn't a real class, but it sorts between real signs, so without the class check it landed on a floor
+        final RecordingPresenter presenter = run("DY12 .A5");
+        assertNull(presenter.success);
+        assertTrue(presenter.error.contains("isn't a Library of Congress class"));
+    }
+
+    @Test
+    void realClassRobartsDoesNotShelveNamesTheSubject() {
+        final RecordingPresenter presenter = run("QA76.73 .J38");
+        assertNull(presenter.success);
+        assertTrue(presenter.error.contains("Mathematics"));
     }
 }

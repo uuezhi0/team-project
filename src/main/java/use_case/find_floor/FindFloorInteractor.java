@@ -2,6 +2,8 @@ package use_case.find_floor;
 
 import entity.CallNumber;
 import entity.FloorSection;
+import entity.Classification;
+import use_case.call_number_classification.ClassificationDataAccessInterface;
 import java.util.List;
 
 /**
@@ -11,17 +13,21 @@ public class FindFloorInteractor implements FindFloorInputBoundary {
     static final String EXAMPLE = "PN6728 .P4 S245515 2013";
 
     private final FindFloorDataAccessInterface floorDataAccess;
+    private final ClassificationDataAccessInterface classificationDataAccess;
     private final FindFloorOutputBoundary presenter;
 
     /**
      * Creates the interactor.
      *
      * @param floorDataAccess where the floor sections come from
+     * @param classificationDataAccess where the Library of Congress classes come from
      * @param presenter       where the result is sent
      */
     public FindFloorInteractor(FindFloorDataAccessInterface floorDataAccess,
+                               ClassificationDataAccessInterface classificationDataAccess,
                                FindFloorOutputBoundary presenter) {
         this.floorDataAccess = floorDataAccess;
+        this.classificationDataAccess = classificationDataAccess;
         this.presenter = presenter;
     }
 
@@ -50,12 +56,23 @@ public class FindFloorInteractor implements FindFloorInputBoundary {
             return;
         }
 
+        // Step 2b: check its class exists (extension 2b). This must come before
+        // the section search: a made-up class like DY sorts between real signs
+        // (DT ... FC) and would otherwise be placed on a floor
+        final String letters = callNumber.getClassLetters();
+        final String subject = findSubject(letters);
+        if (subject == null) {
+            presenter.prepareFailView(letters + " isn't a Library of Congress class, so "
+                    + callNumber.getCode() + " can't be a real call number. Check it for typos.");
+            return;
+        }
+
         // Step 3: find the section whose range includes it.
         final FloorSection section = findSection(floorDataAccess.getFloorSections(), callNumber);
         if (section == null) {
-            //  Extension 3a: not in any section, or in a class Robarts doesn't have
-            presenter.prepareFailView("Robarts doesn't shelve " + callNumber.getCode()
-                    + " in its stacks. It may be in another U of T library; please ask at a library service desk.");
+            // Extension 3a: a real class that Robarts doesn't shelve in its stacks
+            presenter.prepareFailView("Robarts doesn't shelve " + callNumber.getCode() + " (" + subject
+                    + ") in its stacks. It may be in another U of T library; please ask at a library service desk.");
             return;
         }
         // Step 4: show the floor and its range
@@ -65,6 +82,23 @@ public class FindFloorInteractor implements FindFloorInputBoundary {
                 section.getColour(),
                 section.getStart().getCode(),
                 section.getEnd().getCode()));
+    }
+
+    /**
+     * Finds the subject of the broadest class with the given letters.
+     * The classifications list broad classes before narrower ones, so the
+     * first match is the broadest, e.g. "Mathematics" for QA.
+     *
+     * @param classLetters the class letters of a call number, e.g. "QA"
+     * @return the subject, or null if no class has these letters
+     */
+    private String findSubject(String classLetters) {
+        for (Classification classification : classificationDataAccess.getAllClassifications()) {
+            if (classification.getPrefix().equals(classLetters)) {
+                return classification.getSubject();
+            }
+        }
+        return null;
     }
 
     /**

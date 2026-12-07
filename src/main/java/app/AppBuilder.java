@@ -11,10 +11,12 @@ import use_case.search.SearchOutputBoundary;
 import view.SearchView;
 import view.ViewManager;
 
+import data_access.ClassificationCsvReader;
 import data_access.CsvFloorDataAccessObject;
 import interface_adapter.find_floor.FindFloorController;
 import interface_adapter.find_floor.FindFloorPresenter;
 import interface_adapter.find_floor.FindFloorViewModel;
+import use_case.call_number_classification.ClassificationDataAccessInterface;
 import use_case.find_floor.FindFloorDataAccessInterface;
 import use_case.find_floor.FindFloorInputBoundary;
 import use_case.find_floor.FindFloorInteractor;
@@ -24,6 +26,7 @@ import view.NavigationBar;
 
 import javax.swing.*;
 import java.awt.*;
+import java.io.IOException;
 
 public class AppBuilder {
     private final JPanel cardPanel = new JPanel();
@@ -72,8 +75,17 @@ public class AppBuilder {
         final FindFloorOutputBoundary findFloorOutputBoundary =
                 new FindFloorPresenter(viewManagerModel, findFloorViewModel);
         final FindFloorDataAccessInterface floorDataAccess = new CsvFloorDataAccessObject();
+
+        // The Library of Congress classes, so made-up classes like DY aren't placed on a floor
+        final ClassificationDataAccessInterface classifications;
+        try {
+            classifications = new ClassificationCsvReader();
+        } catch (IOException e) {
+            throw new RuntimeException("Couldn't load classifications.csv", e);
+        }
+
         final FindFloorInputBoundary findFloorInteractor =
-                new FindFloorInteractor(floorDataAccess, findFloorOutputBoundary);
+                new FindFloorInteractor(floorDataAccess, classifications, findFloorOutputBoundary);
 
         final FindFloorController findFloorController = new FindFloorController(findFloorInteractor);
         findFloorView.setFindFloorController(findFloorController);
