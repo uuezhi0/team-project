@@ -33,6 +33,8 @@ public class FindFloorView extends JPanel implements FindFloorViewModelListener 
     private final JLabel rangeLabel = new JLabel();
     private final JLabel errorLabel = new JLabel();
 
+    private final FloorMapPanel floorMap = new FloorMapPanel();
+
     private FindFloorController findFloorController = null;
 
     public FindFloorView(FindFloorViewModel findFloorViewModel) {
@@ -67,6 +69,8 @@ public class FindFloorView extends JPanel implements FindFloorViewModelListener 
         resultCard.add(floorLabel);
         resultCard.add(Box.createVerticalStrut(6));
         resultCard.add(sectionLabel);
+        resultCard.add(Box.createVerticalStrut(10));
+        resultCard.add(floorMap);
         resultCard.add(rangeLabel);
         resultCard.add(errorLabel);
         resultCard.setVisible(false);
@@ -96,10 +100,12 @@ public class FindFloorView extends JPanel implements FindFloorViewModelListener 
         }
 
         final boolean found = state.getErrorMessage() == null && state.getFloor() != null;
+        floorMap.setVisible(found);
         floorLabel.setVisible(found);
         sectionLabel.setVisible(found);
         rangeLabel.setVisible(found);
         errorLabel.setVisible(!found);
+        floorMap.setSection(state.getColour());
 
         if (found) {
             floorLabel.setText("Floor " + state.getFloor());
@@ -121,7 +127,7 @@ public class FindFloorView extends JPanel implements FindFloorViewModelListener 
         this.findFloorController = findFloorController;
     }
 
-    private static Color swatchColour(String colour) {
+    static Color swatchColour(String colour) {
         if (colour == null) {
             return Color.LIGHT_GRAY;
         }
