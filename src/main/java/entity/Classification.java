@@ -46,7 +46,7 @@ public class Classification {
   }
 
   /**
-   * Getter function to get classification's ID
+   * Getter function to get classification's ID.
    *
    * @return ID as a string
    */
@@ -55,7 +55,7 @@ public class Classification {
   }
 
   /**
-   * Getter function to get classification's prefix
+   * Getter function to get classification's prefix.
    *
    * @return prefix as a string
    */
@@ -64,7 +64,7 @@ public class Classification {
   }
 
   /**
-   * Getter function to get classification's start numerical range
+   * Getter function to get classification's start numerical range.
    *
    * @return start range as a double
    */
@@ -73,7 +73,7 @@ public class Classification {
   }
 
   /**
-   * Getter function to get classification's end numerical range
+   * Getter function to get classification's end numerical range.
    *
    * @return end range as a double
    */
@@ -82,7 +82,7 @@ public class Classification {
   }
 
   /**
-   * Getter function to get classification's subject
+   * Getter function to get classification's subject.
    *
    * @return subject as a string
    */
@@ -91,7 +91,7 @@ public class Classification {
   }
 
   /**
-   * Getter function to get classification's parent ID
+   * Getter function to get classification's parent ID.
    *
    * @return parentID as a string
    */
@@ -128,7 +128,7 @@ public class Classification {
   }
 
   /**
-   * Checks whether both the prefix and range are the same as this classification
+   * Checks whether both the prefix and range are the same as this classification.
    *
    * @param prefix the class letters of the call number
    * @param number the numerical part of the call number
