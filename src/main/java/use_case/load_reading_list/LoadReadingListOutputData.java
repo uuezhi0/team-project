@@ -6,13 +6,13 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class LoadReadingListOutputData {
-    private final List<Book> books;
+  private final List<Book> books;
 
-    public LoadReadingListOutputData(List<Book> books) {
-        this.books = new ArrayList<>(books);
-    }
+  public LoadReadingListOutputData(List<Book> books) {
+    this.books = new ArrayList<>(books);
+  }
 
-    public List<Book> getBooks() {
-        return new ArrayList<>(books);
-    }
+  public List<Book> getBooks() {
+    return new ArrayList<>(books);
+  }
 }

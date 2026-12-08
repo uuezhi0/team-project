@@ -20,9 +20,7 @@ public class FindFloorState {
     this.callNumber = callNumber;
   }
 
-  /**
-   * Returns the floor, or null if there is no location to show.
-   */
+  /** Returns the floor, or null if there is no location to show. */
   public Integer getFloor() {
     return floor;
   }

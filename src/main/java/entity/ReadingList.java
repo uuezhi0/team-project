@@ -4,43 +4,43 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class ReadingList {
-    private final List<Book> books;
+  private final List<Book> books;
 
-    public ReadingList() {
-        this.books = new ArrayList<>();
+  public ReadingList() {
+    this.books = new ArrayList<>();
+  }
+
+  public boolean containsBook(String bookId) {
+    for (Book book : books) {
+      if (book.getId().equals(bookId)) {
+        return true;
+      }
     }
 
-    public boolean containsBook(String bookId) {
-        for (Book book : books) {
-            if (book.getId().equals(bookId)) {
-                return true;
-            }
-        }
+    return false;
+  }
 
-        return false;
+  public boolean addBook(Book book) {
+    if (containsBook(book.getId())) {
+      return false;
     }
 
-    public boolean addBook(Book book) {
-        if (containsBook(book.getId())) {
-            return false;
-        }
+    books.add(book);
+    return true; // returns boolean to communicate result of operation
+  }
 
-        books.add(book);
-        return true; // returns boolean to communicate result of operation
+  public boolean removeBook(String bookId) {
+    for (int i = 0; i < books.size(); i++) {
+      if (books.get(i).getId().equals(bookId)) {
+        books.remove(i);
+        return true;
+      }
     }
 
-    public boolean removeBook(String bookId) {
-        for (int i = 0; i < books.size(); i++) {
-            if (books.get(i).getId().equals(bookId)) {
-                books.remove(i);
-                return true;
-            }
-        }
+    return false;
+  }
 
-        return false;
-    }
-
-    public List<Book> getBooks() {
-        return new ArrayList<>(books); // returns copy of saved books
-    }
+  public List<Book> getBooks() {
+    return new ArrayList<>(books); // returns copy of saved books
+  }
 }

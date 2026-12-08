@@ -10,46 +10,38 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class ClassificationUseCaseTest {
 
-    @Test
-    void testEmptyTopic() {
-        ClassificationViewModel viewModel = new ClassificationViewModel();
+  @Test
+  void testEmptyTopic() {
+    ClassificationViewModel viewModel = new ClassificationViewModel();
 
-        CallNumberClassificationInteractor interactor =
-                new CallNumberClassificationInteractor(() -> List.of());
+    CallNumberClassificationInteractor interactor =
+        new CallNumberClassificationInteractor(() -> List.of());
 
-        ClassificationPresenter presenter =
-                new ClassificationPresenter(viewModel);
+    ClassificationPresenter presenter = new ClassificationPresenter(viewModel);
 
-        ClassificationUseCase useCase =
-                new ClassificationUseCase(interactor, presenter);
+    ClassificationUseCase useCase = new ClassificationUseCase(interactor, presenter);
 
-        useCase.executeTopic("");
+    useCase.executeTopic("");
 
-        assertEquals(
-                "Please enter a topic, e.g. Computer science.",
-                viewModel.getMessage()
-        );
-        assertTrue(viewModel.getClassifications().isEmpty());
-    }
+    assertEquals("Please enter a topic, e.g. Computer science.", viewModel.getMessage());
+    assertTrue(viewModel.getClassifications().isEmpty());
+  }
 
-    @Test
-    void testInvalidCallNumber() {
-        ClassificationViewModel viewModel = new ClassificationViewModel();
+  @Test
+  void testInvalidCallNumber() {
+    ClassificationViewModel viewModel = new ClassificationViewModel();
 
-        CallNumberClassificationInteractor interactor =
-                new CallNumberClassificationInteractor(() -> List.of());
+    CallNumberClassificationInteractor interactor =
+        new CallNumberClassificationInteractor(() -> List.of());
 
-        ClassificationPresenter presenter =
-                new ClassificationPresenter(viewModel);
+    ClassificationPresenter presenter = new ClassificationPresenter(viewModel);
 
-        ClassificationUseCase useCase =
-                new ClassificationUseCase(interactor, presenter);
+    ClassificationUseCase useCase = new ClassificationUseCase(interactor, presenter);
 
-        useCase.execute("123");
+    useCase.execute("123");
 
-        assertTrue(viewModel.getMessage()
-                .contains("Not a valid call number"));
+    assertTrue(viewModel.getMessage().contains("Not a valid call number"));
 
-        assertTrue(viewModel.getClassifications().isEmpty());
-    }
+    assertTrue(viewModel.getClassifications().isEmpty());
+  }
 }

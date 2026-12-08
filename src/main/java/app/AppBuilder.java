@@ -197,8 +197,9 @@ public class AppBuilder {
   public AppBuilder addSearchUseCase() {
     final SearchOutputBoundary searchOutputBoundary =
         new SearchPresenter(viewManagerModel, searchViewModel);
-    final APIInterface api = new API();
-    final SearchInputBoundary searchInteractor = new SearchInteractor(searchOutputBoundary, api);
+    final APIInterface topicAPI = new APITopicState();
+    final APIInterface titleAPI = new APITitleState();
+    final SearchInputBoundary searchInteractor = new SearchInteractor(searchOutputBoundary, topicAPI, titleAPI);
 
     SearchController searchController = new SearchController(searchInteractor);
     searchView.setSearchController(searchController);
