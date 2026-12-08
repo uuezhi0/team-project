@@ -16,18 +16,18 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 ---
 ## User Stories
 ### User Story 1
-“As a user I want to enter a Library of Congress call number and see which classifications it falls under, so I can better understand how books are organized”
-
-Additional functionality: Users can also enter a topic to discover related classifications and their ancestors.
+“As a user, I want to enter a Library of Congress call number and see which classifications it falls under, so I can better understand how books are organized”
 ### User Story 2
-“As a user, I want to enter a topic like "english" and see the related Robarts books, so I can browse a section the way I would in person.”
+"As a user, I want to enter a topic and see its matching classifications and their ancestors, so I can understand how that subject is categorized
 ### User Story 3
-“As a user, I want to see which floor a book’s call number is on, so I can go straight to the right part of the stacks.”
+“As a user, I want to enter a topic like "english" and see the related Robarts books, so I can browse a section the way I would in person.”
 ### User Story 4
-“As a user, I want to save books to a list, so I can record the books I am interested in.”
+“As a user, I want to see which floor a book’s call number is on, so I can go straight to the right part of the stacks.”
 ### User Story 5
-“As a user, I want to remove books from a list, so I can remove books irrelevant to my current search goal.”
+“As a user, I want to save books to a list, so I can record the books I am interested in.”
 ### User Story 6
+“As a user, I want to remove books from a list, so I can remove books irrelevant to my current search goal.”
+### User Story 7
 “As a user, I want to keep a list that’s still there next time I open the app, so I can collect sources over several visits.”
 
 ---
@@ -40,14 +40,27 @@ Additional functionality: Users can also enter a topic to discover related class
 2. The system checks that it is a valid Library of Congress call number.
 3. The system finds classification ranges that contain the number and match the class letters.
 4. The system finds the parent classifications for each match.
-5. The system shows the subjects the call number belongs to, from the broadest class to the most specific (e.g. *Q: Science → QA1-939: Mathematics → QA71-90: Instruments and machines → QA75-76.95: Calculating Machines → QA75.5-76.95: Electronic computers. Computer science*).
+5. The system shows the subjects the call number belongs to, from the broadest class to the most specific (e.g., *Q: Science → QA1-939: Mathematics → QA71-90: Instruments and machines → QA75-76.95: Calculating Machines → QA75.5-76.95: Electronic computers. Computer science*).
 
 **Alternative Flows:**
-- The call number isn't valid (e.g. a Dewey number) → The system says so and shows an example.
+- The call number isn't valid (e.g., a Dewey number) → The system says so and shows an example.
 - No specific subject is known for that call number → The system shows the broadest subject it can identify and says no more specific subject is available.
-- Empty topic → The system asks the user to enter a topic.
 - No specific numerical match → The system attempts to find broader classifications based on the class letters. It identifies these results as fallbacks rather than exact numerical matches.
-### Use Case 2: Search by Topic
+### Use Case 2: Find Classifications by Topic
+**Lead:** Maria Eduarda Melo Queiroz (Duda)
+
+**Main Flow:**
+1. The user selects the topic search option and enters a topic (e.g. Computer science).
+2. The system searches the Library of Congress classification subjects for descriptions containing the entered topic.
+3. The system finds all classifications whose subject descriptions match the topic.
+4. The system recovers the parent classifications for each match.
+5. The system displays the matching classifications and their ancestors, from the broadest to the most specific (e.g. *Q: Science → QA1-939: Mathematics → QA71-90: Instruments and machines → QA75.5-76.95: Electronic computers. Computer science*).
+
+**Alternative Flows:**
+- Empty topic → The system asks the user to enter a topic.
+- No matching subjects → The system tells the user no classifications were found and suggests trying a broader topic.
+- Multiple matching classifications → The system displays each match with its corresponding parent classifications.
+### Use Case 3: Search by Topic
 **Lead:** David Shen
  
 **Main Flow:**
@@ -60,7 +73,7 @@ Additional functionality: Users can also enter a topic to discover related class
 - The topic is empty → The system asks for a topic.
 - No Robarts books match → The system says so and suggests a broader topic.
 - The catalogue can't be reached → The system says so and asks the user to try again.
-### Use Case 3: Find It in Robarts
+### Use Case 4: Find It in Robarts
 **Lead:** Ayesha Abdul-Cader
  
 **Main Flow:**
@@ -71,7 +84,7 @@ Additional functionality: Users can also enter a topic to discover related class
 **Alternative Flows:**
 - The call number isn't a valid Library of Congress call number (e.g. a Dewey number) → The system says it can't place that call number and shows an example.
 - The call number isn't shelved in the Robarts stacks (e.g. it comes before every section, or is in a class Robarts doesn't shelve, like M for music) → The system says Robarts doesn't shelve it, that it may be in another U of T library, and suggests asking at a library service desk.
-### Use Case 4: Save Book to Reading List
+### Use Case 5: Save Book to Reading List
 **Lead:** Emma Yuezhi Liu
  
 **Main Flow:**
@@ -83,7 +96,7 @@ Additional functionality: Users can also enter a topic to discover related class
 **Alternative Flows:**
 - The book is already in the reading list → The system says so, and the list is unchanged.
 - The list can't be stored → The system says the book wasn't saved and that the user may try again.
-### Use Case 5: Remove Book from Reading List
+### Use Case 6: Remove Book from Reading List
 **Lead:** Emma Yuezhi Liu
 
 **Main Flow:**
@@ -95,7 +108,7 @@ Additional functionality: Users can also enter a topic to discover related class
 **Alternative Flows:**
 - The book is no longer in the reading list → The system says so, and the list is unchanged.
 - The list can't be stored → The system says the book wasn't removed and that the user may try again.
-### Use Case 6: Load Reading List
+### Use Case 7: Load Reading List
 **Lead:** Emma Yuezhi Liu
 
 **Main Flow:**
