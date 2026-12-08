@@ -1,9 +1,10 @@
 package use_case.call_number_classification;
 
 import entity.CallNumber;
+import entity.Classification;
 import java.util.Collections;
 import java.util.List;
-import entity.Classification;
+
 
 /** Handles a request to explain a call number. */
 public class ClassificationUseCase implements ClassificationInputBoundary {

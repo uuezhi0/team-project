@@ -1,13 +1,12 @@
 package use_case.call_number_classification;
 
-import entity.Classification;
 import entity.CallNumber;
-import use_case.call_number_classification.ClassificationDataAccessInterface;
-
+import entity.Classification;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Set;
 import java.util.HashSet;
+import java.util.Set;
+
 
 /**
  * Finds the subjects related to a call number. Checks which ranges match and finds their parent
@@ -117,30 +116,7 @@ public class CallNumberClassificationInteractor {
   }
 
   /**
-   * Finds classifications and checks whether a numerical range matched.
-   *
-   * @param callNumber the call number to look up
-   * @return the classifications and whether the match was exact
-   */
-  public ClassificationLookupResult lookup(CallNumber callNumber) {
-    String prefix = callNumber.getClassLetters();
-
-    if (!callNumber.hasClassNumber()) {
-      List<Classification> result = findBroadClassifications(prefix);
-      return new ClassificationLookupResult(result, false);
-    }
-
-    double number = callNumber.getClassNumber();
-
-    boolean exactMatch = !findMatches(prefix, number).isEmpty();
-
-    List<Classification> result = findAllClassifications(prefix, number);
-
-    return new ClassificationLookupResult(result, exactMatch);
-  }
-
-  /**
-   * Finds all the classifications that match a call number
+   * Finds all the classifications that match a call number.
    *
    * @param prefix the class letters of the call number
    * @param number the numerical part of the call number
@@ -161,6 +137,29 @@ public class CallNumberClassificationInteractor {
     }
 
     return result;
+  }
+
+  /**
+   * Finds classifications and checks whether a numerical range matched.
+   *
+   * @param callNumber the call number to look up
+   * @return the classifications and whether the match was exact
+   */
+  public ClassificationLookupResult lookup(CallNumber callNumber) {
+    String prefix = callNumber.getClassLetters();
+
+    if (!callNumber.hasClassNumber()) {
+      List<Classification> result = findBroadClassifications(prefix);
+      return new ClassificationLookupResult(result, false);
+    }
+
+    double number = callNumber.getClassNumber();
+
+    boolean exactMatch = !findMatches(prefix, number).isEmpty();
+
+    List<Classification> result = findAllClassifications(prefix, number);
+
+    return new ClassificationLookupResult(result, exactMatch);
   }
 
   /**
