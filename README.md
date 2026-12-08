@@ -1,13 +1,3 @@
-# Team Project
-
-Please keep this up-to-date with information about your project throughout the term.
-
-The readme should include information such as:
-- a summary of what your application is all about
-- a list of the user stories, along with who is responsible for each one
-- information about the API(s) that your project uses 
-- screenshots or animations demonstrating current functionality
-
 # Project Name: Robarts Shelf Finder
 ## Team Information
 ### Team Members
@@ -81,7 +71,7 @@ Additional functionality: Users can also enter a topic to discover related class
 **Alternative Flows:**
 - The call number isn't a valid Library of Congress call number (e.g. a Dewey number) → The system says it can't place that call number and shows an example.
 - The call number isn't shelved in the Robarts stacks (e.g. it comes before every section, or is in a class Robarts doesn't shelve, like M for music) → The system says Robarts doesn't shelve it, that it may be in another U of T library, and suggests asking at a library service desk.
-### Use Case 4: Save a Book to a Reading List
+### Use Case 4: Save Book to Reading List
 **Lead:** Emma Yuezhi Liu
  
 **Main Flow:**
@@ -93,7 +83,7 @@ Additional functionality: Users can also enter a topic to discover related class
 **Alternative Flows:**
 - The book is already in the reading list → The system says so, and the list is unchanged.
 - The list can't be stored → The system says the book wasn't saved and that the user may try again.
-### Use Case 5: Remove a Book from the Reading List
+### Use Case 5: Remove Book from Reading List
 **Lead:** Emma Yuezhi Liu
 
 **Main Flow:**
