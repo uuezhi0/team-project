@@ -192,7 +192,7 @@ E-books carry an `AVE` field instead of `AVA` and are skipped, since they aren't
 
 **Find It in Robarts**
 
-![Find It in Robarts UML class diagram](Find_in_Robarts_UML_Class_Diagram.png)
+![Find It in Robarts UML class diagram](images/Find_in_Robarts_UML_Class_Diagram.png)
 
 ### Sequence Diagrams
 // TODO
