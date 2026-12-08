@@ -19,7 +19,6 @@ at the end of the term.
 - Ayesha Abdul-Cader
 - Maria Eduarda Melo Queiroz
 - David Shen
-- Yutong Rao
 ---
 ## Project Description
 ### Information/Utility
@@ -88,6 +87,18 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 **Alternative Flows:**
 - The book is already in the reading list → The system says so, and the list is unchanged.
 - The list can't be stored → The system says the book wasn't saved and that the student may try again.
+### Use Case 5: Remove a Book from the Reading List
+**Lead:** Emma Yuezhi Liu
+
+**Main Flow:**
+1. The student selects a book from the reading list and asks to remove it.
+2. The system removes the book from the reading list and stores the list.
+3. When the student reopens the app, the reading list preserves the change..
+
+**Alternative Flows:**
+- The book is already in the reading list → The system says so, and the list is unchanged.
+- The list can't be stored → The system says the book wasn't saved and that the student may try again.
+// TODO: make edits to alt. flow
 
 ---
 ## Entities
