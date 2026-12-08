@@ -7,6 +7,11 @@ import use_case.find_floor.FindFloorInputData;
 public class FindFloorController {
   private final FindFloorInputBoundary findFloorInteractor;
 
+  /**
+   * Creates a controller that sends lookups to the Find Floor use case.
+   *
+   * @param findFloorInteractor the use case that finds where a call number is shelved
+   */
   public FindFloorController(FindFloorInputBoundary findFloorInteractor) {
     this.findFloorInteractor = findFloorInteractor;
   }
