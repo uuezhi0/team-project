@@ -6,10 +6,20 @@ import use_case.call_number_classification.ClassificationInputBoundary;
 public class ClassificationController {
   private final ClassificationInputBoundary inputBoundary;
 
+  /**
+   * Creates a controller for classification searches.
+   *
+   * @param inputBoundary the input boundary that handles classification searches
+   */
   public ClassificationController(ClassificationInputBoundary inputBoundary) {
     this.inputBoundary = inputBoundary;
   }
 
+  /**
+   * Sends a call number to the use case to find its classifications.
+   *
+   * @param callNumberText the call number entered by the user
+   */
   public void execute(String callNumberText) {
     inputBoundary.execute(callNumberText);
   }
