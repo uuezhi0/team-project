@@ -130,15 +130,7 @@ the same book is never saved twice.
 A Library of Congress call number split into its parts: class letters (`PN`), class number (`6728`), cutters (`P4`, `S245515`) and any remainder (`2013`). Call numbers can be compared, so they can be put in shelf order and checked against a range. Class-only values like `DA` are allowed.
 
 ### Entity 3: Classification
-Represents a subject within the Library of Congress Classification system. They can check whether a numerical value falls within their range, and their parent IDs allow the system to build classification hierarchies.
-
-Each classification stores:
-- Classification ID
-- Class prefix
-- Numerical start and end
-- Subject description
-- Parent classification ID
-- Obsolete-start and obsolete-end flags
+Represents a subject within the Library of Congress Classification system. It can check whether a numerical value falls within its range, and its parent IDs allow the system to build classification hierarchies.
 
 ### Entity 4: FloorSection
 One colour-coded section of the Robarts stacks: its floor, colour, and the first and last call numbers shelved there. Can tell whether a call number falls inside it.
