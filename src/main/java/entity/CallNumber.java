@@ -7,11 +7,9 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * A Library of Congress call number, split into its parts. For example.
- * PN6728 .P4 S245515 2013" has class letters "PN", class number 6728,
- * cutters ["P4", "S245515"] and remainder "2013"
+ * A Library of Congress call number, split into its parts. For example. PN6728 .P4 S245515 2013"
+ * has class letters "PN", class number 6728, cutters ["P4", "S245515"] and remainder "2013"
  */
-
 public class CallNumber implements Comparable<CallNumber> {
   // Matches the start of a call number
   //  ([A-Z]{1,3})        class letters, eg "PN"
@@ -20,7 +18,7 @@ public class CallNumber implements Comparable<CallNumber> {
   //  (.*)                everything after, parsed below as cutters
 
   private static final Pattern CLASS_PART =
-          Pattern.compile("^([A-Z]{1,3})\\s*(\\d+(\\.\\d+)?)?(.*)$");
+      Pattern.compile("^([A-Z]{1,3})\\s*(\\d+(\\.\\d+)?)?(.*)$");
 
   // Matches one cutter at the front of the text
   //   \.?\s*              optional dot and space, e.g. "P4" or " P4"
@@ -29,26 +27,23 @@ public class CallNumber implements Comparable<CallNumber> {
   //                       e.g. the "B" in "HD 1445 B" on a range-end sign
   //   (.*)                everything after, checked for another cutter
 
-  private static final Pattern CUTTER =
-          Pattern.compile("^\\.?\\s*([A-Z])(\\d+|$)(.*)$");
+  private static final Pattern CUTTER = Pattern.compile("^\\.?\\s*([A-Z])(\\d+|$)(.*)$");
   // LC call numbers have at most three cutters.
   private static final int MAX_CUTTERS = 3;
 
-  private final String code;             // "PN6728 .P4 S245515 2013"
-  private final String classLetters;     // "PN"
-  private final double classNumber;      // 6728
-  private final boolean hasClassNumber;  // false for class-only values like "DA"
-  private final List<String> cutters;            // ["P4", "S245515"]
-  private final String remainder;        // "2013"
+  private final String code; // "PN6728 .P4 S245515 2013"
+  private final String classLetters; // "PN"
+  private final double classNumber; // 6728
+  private final boolean hasClassNumber; // false for class-only values like "DA"
+  private final List<String> cutters; // ["P4", "S245515"]
+  private final String remainder; // "2013"
 
   /**
-   * Parses a call number into its part
+   * Parses a call number into its part.
    *
    * @param text the call number, e.g. ""PN6728 .P4 S245515 2013" or "DA"
    * @throws IllegalArgumentException if text is missing or not a valid call number
    */
-
-
   public CallNumber(String text) {
     // Step 1: reject null or blank input
     if (text == null || text.trim().isEmpty()) {
@@ -63,14 +58,15 @@ public class CallNumber implements Comparable<CallNumber> {
     final Matcher classMatch = CLASS_PART.matcher(normalized);
     if (!classMatch.matches()) {
       throw new IllegalArgumentException(
-              "Not a valid call number: " + text + " (example: PN6728 .P4 S245515 2013)");
+          "Not a valid call number: " + text + " (example: PN6728 .P4 S245515 2013)");
     }
     this.code = normalized;
 
     // Step 4: save the class letters
     this.classLetters = classMatch.group(1);
 
-    // Step 5: turn the class number into a double. Class-only values like "DA" have no number so use 0
+    // Step 5: turn the class number into a double. Class-only values like "DA" have no number so
+    // use 0
     this.hasClassNumber = classMatch.group(2) != null;
     if (hasClassNumber) {
       this.classNumber = Double.parseDouble(classMatch.group(2));
@@ -82,7 +78,7 @@ public class CallNumber implements Comparable<CallNumber> {
     // means it isn't a call number, e.g. "HELLO" would be "HEL" followed by "LO"
     if (!hasClassNumber && !classMatch.group(4).trim().isEmpty()) {
       throw new IllegalArgumentException(
-              "Not a valid call number: " + text + " (example: PN6728 .P4 S245515 2013)");
+          "Not a valid call number: " + text + " (example: PN6728 .P4 S245515 2013)");
     }
 
     // Step 6: take the cutters off the front of the rest, one at a time, until there are none left
@@ -91,21 +87,19 @@ public class CallNumber implements Comparable<CallNumber> {
     String rest = classMatch.group(4).trim();
     Matcher cutterMatch = CUTTER.matcher(rest);
     while (cutters.size() < MAX_CUTTERS && cutterMatch.matches()) {
-      cutters.add (cutterMatch.group(1) + cutterMatch.group(2));
+      cutters.add(cutterMatch.group(1) + cutterMatch.group(2));
       rest = cutterMatch.group(3).trim();
       cutterMatch = CUTTER.matcher(rest);
     }
 
     // Step 7; whatever is left (year, volume, copy is the remainder
     this.remainder = rest;
-
   }
 
   /**
-   * Returns the cleaned up call number
+   * Returns the cleaned up call number.
    *
    * @return the call number in uppercase with single spaces
-   *
    */
   public String getCode() {
 
@@ -113,17 +107,17 @@ public class CallNumber implements Comparable<CallNumber> {
   }
 
   /**
-   * Returns the class letters
+   * Returns the class letters.
    *
    * @return the class letters, e.g. "PN"
    */
-  public String getClassLetters () {
+  public String getClassLetters() {
 
     return classLetters;
   }
 
   /**
-   * Returns the class number, or 0 if the call number has none
+   * Returns the class number, or 0 if the call number has none.
    *
    * @return the class e.g. 6728
    */
@@ -133,7 +127,7 @@ public class CallNumber implements Comparable<CallNumber> {
   }
 
   /**
-   * Return whether this call number has a class number
+   * Return whether this call number has a class number.
    *
    * @return false for class-only class numbers like "DA" or "FC"
    */
@@ -143,10 +137,9 @@ public class CallNumber implements Comparable<CallNumber> {
   }
 
   /**
-   * Returns a copy of the cutters, so callers can't change this call number
+   * Returns a copy of the cutters, so callers can't change this call number.
    *
    * @return the cutters in order e.g ["P4", "S245515"]
-   *
    */
   public List<String> getCutters() {
 
@@ -154,7 +147,7 @@ public class CallNumber implements Comparable<CallNumber> {
   }
 
   /**
-   * Returns whatever follows the cutters such as a year or volume
+   * Returns whatever follows the cutters such as a year or volume.
    *
    * @return the remainder, or an empty string if there is none
    */
@@ -163,13 +156,12 @@ public class CallNumber implements Comparable<CallNumber> {
     return remainder;
   }
 
-
   /**
-   * Compares this call number with another in shelf order
+   * Compares this call number with another in shelf order.
    *
    * @param other the call number to compare with
-   * @return a negative number if this comes first on the shelf
-   * 0 if they are the same, or a positive number if this comes after
+   * @return a negative number if this comes first on the shelf 0 if they are the same, or a
+   *     positive number if this comes after
    */
   @Override
   public int compareTo(CallNumber other) {
@@ -208,20 +200,20 @@ public class CallNumber implements Comparable<CallNumber> {
   }
 
   /**
-   * Returns whether o is a CallNumber in the same shelf position as this one
+   * Returns whether o is a CallNumber in the same shelf position as this one.
    *
    * @param o the object to compare with
    * @return true if o is a CallNumber and compareTo gives 0
    */
   @Override
-  public boolean equals (Object o) {
+  public boolean equals(Object o) {
     // Step 1: same object, so equal
     if (this == o) {
       return true;
     }
 
     // Step 2: null or not a CallNumber, so not equal
-    if (!( o instanceof CallNumber)) {
+    if (!(o instanceof CallNumber)) {
       return false;
     }
     // Step 3: equal exactly when compareTO says they're in the same spot
@@ -229,7 +221,7 @@ public class CallNumber implements Comparable<CallNumber> {
   }
 
   /**
-   * Returns a hash code that matches equals: equal call numbers give the same value
+   * Returns a hash code that matches equals: equal call numbers give the same value.
    *
    * @return a hash code built from the same parts compareTo uses
    */
@@ -239,7 +231,7 @@ public class CallNumber implements Comparable<CallNumber> {
   }
 
   @Override
-  public String toString(){
+  public String toString() {
     return code;
   }
 }
