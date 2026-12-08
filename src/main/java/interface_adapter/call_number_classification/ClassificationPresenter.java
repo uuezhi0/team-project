@@ -51,7 +51,7 @@ public class ClassificationPresenter implements ClassificationOutputBoundary {
    */
   @Override
   public void prepareFailView(String errorMessage) {
-    viewModel.update(new ArrayList<>(), errorMessage + " Example: QA76.73.J38 2018");
+    viewModel.update(new ArrayList<>(), errorMessage);
   }
 
   /**

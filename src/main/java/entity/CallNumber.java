@@ -58,7 +58,7 @@ public class CallNumber implements Comparable<CallNumber> {
     final Matcher classMatch = CLASS_PART.matcher(normalized);
     if (!classMatch.matches()) {
       throw new IllegalArgumentException(
-          "Not a valid call number: " + text + " (example: PN6728 .P4 S245515 2013)");
+          "Not a valid call number: " + text);
     }
     this.code = normalized;
 
@@ -78,7 +78,7 @@ public class CallNumber implements Comparable<CallNumber> {
     // means it isn't a call number, e.g. "HELLO" would be "HEL" followed by "LO"
     if (!hasClassNumber && !classMatch.group(4).trim().isEmpty()) {
       throw new IllegalArgumentException(
-          "Not a valid call number: " + text + " (example: PN6728 .P4 S245515 2013)");
+          "Not a valid call number: " + text);
     }
 
     // Step 6: take the cutters off the front of the rest, one at a time, until there are none left
