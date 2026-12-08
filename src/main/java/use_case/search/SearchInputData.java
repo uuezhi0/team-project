@@ -19,5 +19,8 @@ public class SearchInputData {
   public String getNumRecords() {
     return numRecords;
   }
-  public boolean getSearchByTitle() { return searchByTitle;}
+
+  public boolean getSearchByTitle() {
+    return searchByTitle;
+  }
 }

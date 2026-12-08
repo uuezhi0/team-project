@@ -10,7 +10,6 @@ import java.util.List;
 
 public class APITopicState extends APIState {
 
-
   public List<Book> get(String topic, int numRecords) {
     String url = BASE_LINK + "alma.subjects=\"" + topic + "\"";
 
@@ -32,6 +31,4 @@ public class APITopicState extends APIState {
     }
     return null;
   }
-
-
 }

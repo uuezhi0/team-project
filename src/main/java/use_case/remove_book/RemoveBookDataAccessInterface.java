@@ -5,7 +5,7 @@ import entity.ReadingList;
 import java.io.IOException;
 
 public interface RemoveBookDataAccessInterface {
-    ReadingList load() throws IOException;
+  ReadingList load() throws IOException;
 
-    void save(ReadingList readingList) throws IOException;
+  void save(ReadingList readingList) throws IOException;
 }

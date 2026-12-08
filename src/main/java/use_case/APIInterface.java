@@ -9,7 +9,4 @@ import java.util.List;
 public interface APIInterface {
 
   List<Book> get(String title, int numRecords);
-
-
-
 }

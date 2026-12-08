@@ -10,7 +10,8 @@ public class SearchInteractor implements SearchInputBoundary {
   private APIInterface topicAPI;
   private APIInterface titleAPI;
 
-  public SearchInteractor(SearchOutputBoundary searchPresenter, APIInterface topicApi, APIInterface titleApi) {
+  public SearchInteractor(
+      SearchOutputBoundary searchPresenter, APIInterface topicApi, APIInterface titleApi) {
 
     this.searchPresenter = searchPresenter;
     this.topicAPI = topicApi;
@@ -54,6 +55,7 @@ public class SearchInteractor implements SearchInputBoundary {
   public void setTopicAPI(APIInterface api) {
     this.topicAPI = api;
   }
+
   public void setTitleAPI(APIInterface api) {
     this.titleAPI = api;
   }

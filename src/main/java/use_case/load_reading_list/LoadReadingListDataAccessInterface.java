@@ -5,5 +5,5 @@ import entity.ReadingList;
 import java.io.IOException;
 
 public interface LoadReadingListDataAccessInterface {
-    ReadingList load() throws IOException;
+  ReadingList load() throws IOException;
 }

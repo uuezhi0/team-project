@@ -127,6 +127,7 @@ public class SearchInteractorTest {
 
     assertEquals("Number of records must be an integer.", recorder.fail);
   }
+
   @Test
   void TestSetters() {
     SearchInputData inputData = new SearchInputData("english", "10", false);
@@ -138,8 +139,7 @@ public class SearchInteractorTest {
         return new ArrayList<>(List.of(new Book("1", "title", "author", "callNumber")));
       }
     }
-    SearchInputBoundary interactor =
-            new SearchInteractor(recorder, null, null);
+    SearchInputBoundary interactor = new SearchInteractor(recorder, null, null);
 
     interactor.setTopicAPI(new FakeAPIState());
     interactor.setTitleAPI(new APITitleState());

@@ -5,14 +5,14 @@ import use_case.remove_book.RemoveBookInputData;
 import use_case.remove_book.RemoveBookOutputBoundary;
 
 public class RemoveBookController {
-    private final RemoveBookInputBoundary removeBookInteractor;
+  private final RemoveBookInputBoundary removeBookInteractor;
 
-    public RemoveBookController(RemoveBookInputBoundary removeBookInteractor) {
-        this.removeBookInteractor = removeBookInteractor;
-    }
+  public RemoveBookController(RemoveBookInputBoundary removeBookInteractor) {
+    this.removeBookInteractor = removeBookInteractor;
+  }
 
-    public void execute(String bookId) {
-        RemoveBookInputData inputData = new RemoveBookInputData(bookId);
-        removeBookInteractor.execute(inputData);
-    }
+  public void execute(String bookId) {
+    RemoveBookInputData inputData = new RemoveBookInputData(bookId);
+    removeBookInteractor.execute(inputData);
+  }
 }

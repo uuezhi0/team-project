@@ -102,6 +102,7 @@ public class CallNumberTest {
     assertEquals(List.of("J38"), cn.getCutters());
     assertEquals("SUPPL", cn.getRemainder());
   }
+
   @Test
   void rejectsLettersWithoutClassNumberFollowedByText() {
     // "HELLO" would otherwise parse as class "HEL" with remainder "LO"
@@ -155,12 +156,14 @@ public class CallNumberTest {
 
   @Test
   void sortingPutsCallNumbersInShelfOrder() {
-    List<CallNumber> list = new ArrayList<>(List.of(
-            new CallNumber("DA1"),
-            new CallNumber("D1050"),
-            new CallNumber("PN6728 .P4"),
-            new CallNumber("D840"),
-            new CallNumber("PN6728 .P35")));
+    List<CallNumber> list =
+        new ArrayList<>(
+            List.of(
+                new CallNumber("DA1"),
+                new CallNumber("D1050"),
+                new CallNumber("PN6728 .P4"),
+                new CallNumber("D840"),
+                new CallNumber("PN6728 .P35")));
     Collections.sort(list);
     List<String> codes = new ArrayList<>();
     for (CallNumber cn : list) {

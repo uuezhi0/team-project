@@ -27,10 +27,11 @@ public class NavigationBar extends JPanel {
    */
   public void addLink(String label, String viewName) {
     final JButton button = new JButton(label);
-    button.addActionListener(evt -> {
-      viewManagerModel.setState(viewName);
-      viewManagerModel.notifyViewChanged();
-    });
+    button.addActionListener(
+        evt -> {
+          viewManagerModel.setState(viewName);
+          viewManagerModel.notifyViewChanged();
+        });
     this.add(button);
   }
 }
