@@ -30,7 +30,9 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 ---
 ## User Stories
 ### User Story 1
-“As a user I want to input a call number and see which classifications it falls under”
+“As a user I want to enter a Library of Congress call number and see which classifications it falls under, so I can better understand how books are organized”
+
+Additional functionality: Users can also enter a topic to discover related classifications and their ancestors.
 ### User Story 2
 “As a user, I want to enter a topic like "english" and see the related Robarts books, so I can browse a section the way I would in person.”
 ### User Story 3
@@ -46,11 +48,15 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 **Main Flow:**
 1. The student enters a call number (e.g. QA76.73).
 2. The system checks that it is a valid Library of Congress call number.
-3. The system shows the subjects the call number belongs to, from the broadest class to the most specific (e.g. *Q: Science → QA: Mathematics → QA76: Computer science*).
+3. The system finds classification ranges that contain the number and match the class letters.
+4. The system finds the parent classifications for each match.
+5. The system shows the subjects the call number belongs to, from the broadest class to the most specific (e.g. *Q: Science → QA1-939: Mathematics → QA71-90: Instruments and machines → QA75-76.95: Calculating Machines → QA75.5-76.95: Electronic computers. Computer science*).
 
 **Alternative Flows:**
 - The call number isn't valid (e.g. a Dewey number) → The system says so and shows an example.
 - No specific subject is known for that call number → The system shows the broadest subject it can identify and says no more specific subject is available.
+- Empty topic → The system asks the user to enter a topic.
+- No specific numerical match → The system attempts to find broader classifications based on the class letters. It identifies these results as fallbacks rather than exact numerical matches.
 ### Use Case 2: Search by Topic
 **Lead:** David Shen
  
@@ -107,12 +113,21 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 ### Entity 2: CallNumber
 A Library of Congress call number split into its parts: class letters (`PN`), class number (`6728`), cutters (`P4`, `S245515`) and any remainder (`2013`). Call numbers can be compared, so they can be put in shelf order and checked against a range. Class-only values like `DA` are allowed.
 
-### Entity 3: 
+### Entity 3: Classification
+Represents a subject within the Library of Congress Classification system. They can check whether a numerical value falls within their range, and their parent IDs allow the system to build classification hierarchies.
 
-### Entity 4:
+Each classification stores:
+- Classification ID
+- Class prefix
+- Numerical start and end
+- Subject description
+- Parent classification ID
+- Obsolete-start and obsolete-end flags
 
-### Entity 5: FloorSection
+### Entity 4: FloorSection
 One colour-coded section of the Robarts stacks: its floor, colour, and the first and last call numbers shelved there. Can tell whether a call number falls inside it.
+
+### Entity 5: RedingList
 
 ---
 ## API Usage
@@ -162,6 +177,7 @@ E-books carry an `AVE` field instead of `AVA` and are skipped, since they aren't
 [Search use case UML](https://github.com/uuezhi0/team-project/blob/main/SearchUseCaseUML.png)
 
 ### Sequence Diagrams
+
 ---
 ## How to Run
 [Instructions for running the program.]
