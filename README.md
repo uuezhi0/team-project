@@ -20,13 +20,15 @@ The readme should include information such as:
 ### Information/Utility
 Students often know what they want to read about but not where it’s shelved, and Library of Congress call numbers are
 confusing if you’ve never used them. Shelf Finder takes a topic or call number and tells you exactly which Robarts books
-match, where they are, and whether a copy is on the shelf right now. It’s for U of T students and researchers,
+match and where they are. It’s for U of T students and researchers,
 especially first-years and anyone new to Robarts, and for library staff answering “where would I find…” questions.
 
 ---
 ## User Stories
 ### User Story 1
-“As a user I want to input a call number and see which classifications it falls under”
+“As a user I want to enter a Library of Congress call number and see which classifications it falls under, so I can better understand how books are organized”
+
+Additional functionality: Users can also enter a topic to discover related classifications and their ancestors.
 ### User Story 2
 “As a user, I want to enter a topic like "english" and see the related Robarts books, so I can browse a section the way I would in person.”
 ### User Story 3
@@ -46,11 +48,15 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 **Main Flow:**
 1. The user enters a call number (e.g. QA76.73).
 2. The system checks that it is a valid Library of Congress call number.
-3. The system shows the subjects the call number belongs to, from the broadest class to the most specific (e.g. *Q: Science → QA: Mathematics → QA76: Computer science*).
+3. The system finds classification ranges that contain the number and match the class letters.
+4. The system finds the parent classifications for each match.
+5. The system shows the subjects the call number belongs to, from the broadest class to the most specific (e.g. *Q: Science → QA1-939: Mathematics → QA71-90: Instruments and machines → QA75-76.95: Calculating Machines → QA75.5-76.95: Electronic computers. Computer science*).
 
 **Alternative Flows:**
 - The call number isn't valid (e.g. a Dewey number) → The system says so and shows an example.
 - No specific subject is known for that call number → The system shows the broadest subject it can identify and says no more specific subject is available.
+- Empty topic → The system asks the user to enter a topic.
+- No specific numerical match → The system attempts to find broader classifications based on the class letters. It identifies these results as fallbacks rather than exact numerical matches.
 ### Use Case 2: Search by Topic
 **Lead:** David Shen
  
@@ -68,7 +74,7 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 **Lead:** Ayesha Abdul-Cader
  
 **Main Flow:**
-1. The user selects a book from search results, or enters a call number.
+1. The student enters a call number (e.g. copied from a search result).
 2. The system finds the section of the Robarts stacks whose call number range includes it.
 3. The system shows the floor, the colour of the section, and the call number range shelved there.
 
@@ -121,13 +127,21 @@ the same book is never saved twice.
 A Library of Congress call number split into its parts: class letters (`PN`), class number (`6728`), cutters (`P4`, `S245515`) and any remainder (`2013`). Call numbers can be compared, so they can be put in shelf order and checked against a range. Class-only values like `DA` are allowed.
 
 ### Entity 3: Classification
-// TODO (Duda)
+Represents a subject within the Library of Congress Classification system. They can check whether a numerical value falls within their range, and their parent IDs allow the system to build classification hierarchies.
 
-### Entity 4: ReadingList
-Books saved by the user. It can add and remove a book.
+Each classification stores:
+- Classification ID
+- Class prefix
+- Numerical start and end
+- Subject description
+- Parent classification ID
+- Obsolete-start and obsolete-end flags
 
-### Entity 5: FloorSection
+### Entity 4: FloorSection
 One colour-coded section of the Robarts stacks: its floor, colour, and the first and last call numbers shelved there. Can tell whether a call number falls inside it.
+
+### Entity 5: ReadingList
+Books saved by the user. It can add and remove a book.
 
 ---
 ## API Usage
@@ -147,7 +161,7 @@ https://ca01.alma.exlibrisgroup.com/view/sru/01UTORONTO_INST?version=1.2&operati
  
 **How it is used in the program:**
 - **Search by Topic** sends a subject query and builds a `Book` from each record held in the Robarts stacks.
-- **Find It in Robarts** takes a book's Robarts call number from those records and looks it up in our own floor table (`floors.csv`), which isn't part of the API.
+- **Find It in Robarts** takes a book's Robarts call number from those records and looks it up in our own floor table (`robarts_floors.csv`), which isn't part of the API.
 - **Save a Book to a Reading List** stores each book's catalogue ID (MMS ID) so the saved book can be identified later.
 Each response is a list of MARC21 records in XML. The fields we read are:
  
@@ -177,6 +191,10 @@ E-books carry an `AVE` field instead of `AVA` and are skipped, since they aren't
 [Search use case UML](https://github.com/uuezhi0/team-project/blob/main/SearchUseCaseUML.png)
 // TODO
 
+**Find It in Robarts**
+
+![Find It in Robarts UML class diagram](Find_in_Robarts_UML_Class_Diagram.png)
+
 ### Sequence Diagrams
 // TODO
 
@@ -184,6 +202,7 @@ E-books carry an `AVE` field instead of `AVA` and are skipped, since they aren't
 ## How to Run
 [Instructions for running the program.]
 // TODO
+
 ---
 ## Notes
 [Any additional project information.]
