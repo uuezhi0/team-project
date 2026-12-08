@@ -1,63 +1,68 @@
 package app;
 
 import data_access.ClassificationCsvReader;
+import data_access.CsvFloorDataAccessObject;
 import data_access.FileReadingListDataAccessObject;
 import interface_adapter.ViewManagerModel;
-import interface_adapter.reading_list.ReadingListViewModel;
-import interface_adapter.load_reading_list.LoadReadingListController;
-import interface_adapter.load_reading_list.LoadReadingListPresenter;
-import interface_adapter.save_book.SaveBookController;
-import interface_adapter.save_book.SaveBookPresenter;
 import interface_adapter.call_number_classification.ClassificationController;
 import interface_adapter.call_number_classification.ClassificationPresenter;
 import interface_adapter.call_number_classification.ClassificationViewModel;
-import interface_adapter.search.SearchController;
-import interface_adapter.search.SearchPresenter;
-import interface_adapter.search.SearchViewModel;
-import interface_adapter.remove_book.RemoveBookController;
-import interface_adapter.remove_book.RemoveBookPresenter;
-
-import use_case.APIInterface;
-import use_case.load_reading_list.LoadReadingListDataAccessInterface;
-import use_case.load_reading_list.LoadReadingListInputBoundary;
-import use_case.load_reading_list.LoadReadingListInteractor;
-import use_case.load_reading_list.LoadReadingListOutputBoundary;
-import use_case.call_number_classification.CallNumberClassificationInteractor;
-import use_case.call_number_classification.ClassificationInputBoundary;
-import use_case.call_number_classification.ClassificationOutputBoundary;
-import use_case.call_number_classification.ClassificationUseCase;
-import use_case.search.SearchInputBoundary;
-import use_case.search.SearchInteractor;
-import use_case.search.SearchOutputBoundary;
-import use_case.save_book.SaveBookDataAccessInterface;
-import use_case.save_book.SaveBookInputBoundary;
-import use_case.save_book.SaveBookInteractor;
-import use_case.save_book.SaveBookOutputBoundary;
-import use_case.remove_book.RemoveBookDataAccessInterface;
-import use_case.remove_book.RemoveBookInputBoundary;
-import use_case.remove_book.RemoveBookInteractor;
-import use_case.remove_book.RemoveBookOutputBoundary;
-import view.ClassificationView;
-import view.SearchView;
-import view.ViewManager;
-import view.ReadingListView;
-
-import data_access.CsvFloorDataAccessObject;
 import interface_adapter.find_floor.FindFloorController;
 import interface_adapter.find_floor.FindFloorPresenter;
 import interface_adapter.find_floor.FindFloorViewModel;
+import interface_adapter.load_reading_list.LoadReadingListController;
+import interface_adapter.load_reading_list.LoadReadingListPresenter;
+import interface_adapter.reading_list.ReadingListViewModel;
+import interface_adapter.remove_book.RemoveBookController;
+import interface_adapter.remove_book.RemoveBookPresenter;
+import interface_adapter.save_book.SaveBookController;
+import interface_adapter.save_book.SaveBookPresenter;
+import interface_adapter.search.SearchController;
+import interface_adapter.search.SearchPresenter;
+import interface_adapter.search.SearchViewModel;
+import java.awt.BorderLayout;
+import java.awt.CardLayout;
+import java.io.IOException;
+import javax.swing.JFrame;
+import javax.swing.JOptionPane;
+import javax.swing.JPanel;
+import javax.swing.WindowConstants;
+import use_case.APIInterface;
+import use_case.call_number_classification.CallNumberClassificationInteractor;
 import use_case.call_number_classification.ClassificationDataAccessInterface;
+import use_case.call_number_classification.ClassificationInputBoundary;
+import use_case.call_number_classification.ClassificationOutputBoundary;
+import use_case.call_number_classification.ClassificationUseCase;
 import use_case.find_floor.FindFloorDataAccessInterface;
 import use_case.find_floor.FindFloorInputBoundary;
 import use_case.find_floor.FindFloorInteractor;
 import use_case.find_floor.FindFloorOutputBoundary;
+import use_case.load_reading_list.LoadReadingListDataAccessInterface;
+import use_case.load_reading_list.LoadReadingListInputBoundary;
+import use_case.load_reading_list.LoadReadingListInteractor;
+import use_case.load_reading_list.LoadReadingListOutputBoundary;
+import use_case.remove_book.RemoveBookDataAccessInterface;
+import use_case.remove_book.RemoveBookInputBoundary;
+import use_case.remove_book.RemoveBookInteractor;
+import use_case.remove_book.RemoveBookOutputBoundary;
+import use_case.save_book.SaveBookDataAccessInterface;
+import use_case.save_book.SaveBookInputBoundary;
+import use_case.save_book.SaveBookInteractor;
+import use_case.save_book.SaveBookOutputBoundary;
+import use_case.search.SearchInputBoundary;
+import use_case.search.SearchInteractor;
+import use_case.search.SearchOutputBoundary;
+import view.ClassificationView;
 import view.FindFloorView;
 import view.NavigationBar;
+import view.ReadingListView;
+import view.SearchView;
+import view.ViewManager;
 
-import javax.swing.*;
-import java.awt.*;
-import java.io.IOException;
 
+/**
+ * Builds the Shelf Finder application and connects its views and use cases.
+ */
 public class AppBuilder {
   private final JPanel cardPanel = new JPanel();
   private final CardLayout cardLayout = new CardLayout();
@@ -84,6 +89,9 @@ public class AppBuilder {
   // Read classifications.csv once and share it between Classification Explorer and Find in Robarts
   private ClassificationCsvReader classificationReader;
 
+  /**
+   * Creates the application builder with a card-based layout.
+   */
   public AppBuilder() {
     cardPanel.setLayout(cardLayout);
   }
@@ -92,6 +100,8 @@ public class AppBuilder {
    * Creates reading list view and registers it with existing CardLayout nav system.
    *
    * <p>Required to be called before addSearchView() as both views share same ReadingListViewModel.
+   *
+   * @return this builder
    */
   public AppBuilder addReadingListView() {
     readingListViewModel = new ReadingListViewModel();
@@ -103,6 +113,11 @@ public class AppBuilder {
     return this;
   }
 
+  /**
+   * Adds the book search view.
+   *
+   * @return this builder
+   */
   public AppBuilder addSearchView() {
     searchViewModel = new SearchViewModel();
 
@@ -115,7 +130,10 @@ public class AppBuilder {
     return this;
   }
 
-  /** Connects components of Save Book use case and adds its controller into SearchView. */
+  /** Connects components of Save Book use case and adds its controller into SearchView.
+   *
+   * @return this builder
+   */
   public AppBuilder addSaveBookUseCase() {
     // Reuse shared reading list DAO.
     final SaveBookDataAccessInterface dataAccessObject = readingListDataAccessObject;
@@ -131,7 +149,10 @@ public class AppBuilder {
     return this;
   }
 
-  /** Connect components of Remove Book use case and adds its controller into ReadingListView. */
+  /** Connect components of Remove Book use case and adds its controller into ReadingListView.
+   *
+   * @return this builder
+   */
   public AppBuilder addRemoveBookUseCase() {
     final RemoveBookDataAccessInterface dataAccessObject = readingListDataAccessObject;
 
@@ -146,6 +167,11 @@ public class AppBuilder {
     return this;
   }
 
+  /**
+   * Loads saved books into the reading list view model.
+   *
+   * @return this builder
+   */
   public AppBuilder addLoadReadingListUseCase() {
     final LoadReadingListDataAccessInterface dataAccessObject = readingListDataAccessObject;
 
@@ -163,6 +189,11 @@ public class AppBuilder {
     return this;
   }
 
+  /**
+   * Connects the catalogue search use case to the search view.
+   *
+   * @return this builder
+   */
   public AppBuilder addSearchUseCase() {
     final SearchOutputBoundary searchOutputBoundary =
         new SearchPresenter(viewManagerModel, searchViewModel);
@@ -174,6 +205,11 @@ public class AppBuilder {
     return this;
   }
 
+  /**
+   * Adds the classification explorer view.
+   *
+   * @return this builder
+   */
   public AppBuilder addClassificationView() {
     classificationViewModel = new ClassificationViewModel();
     classificationView = new ClassificationView(classificationViewModel);
@@ -183,6 +219,11 @@ public class AppBuilder {
     return this;
   }
 
+  /**
+   * Connects the classification use case to its view.
+   *
+   * @return this builder
+   */
   public AppBuilder addClassificationUseCase() {
     CallNumberClassificationInteractor interactor =
         new CallNumberClassificationInteractor(getClassificationReader());
@@ -192,6 +233,11 @@ public class AppBuilder {
     return this;
   }
 
+  /**
+   * Adds the floor lookup view.
+   *
+   * @return this builder
+   */
   public AppBuilder addFindFloorView() {
     findFloorViewModel = new FindFloorViewModel();
     findFloorView = new FindFloorView(findFloorViewModel);
@@ -200,6 +246,11 @@ public class AppBuilder {
     return this;
   }
 
+  /**
+   * Connects the floor lookup use case to its view.
+   *
+   * @return this builder
+   */
   public AppBuilder addFindFloorUseCase() {
     final FindFloorOutputBoundary findFloorOutputBoundary =
         new FindFloorPresenter(viewManagerModel, findFloorViewModel);
@@ -216,7 +267,11 @@ public class AppBuilder {
     return this;
   }
 
-  /** Returns the classifications reader, loading classifications.csv the first time it's needed. */
+  /**
+   * Gets the shared classification reader, loading its CSV data when first needed.
+   *
+   * @return the shared classification CSV reader
+   */
   private ClassificationCsvReader getClassificationReader() {
     if (classificationReader == null) {
       try {
@@ -228,6 +283,11 @@ public class AppBuilder {
     return classificationReader;
   }
 
+  /**
+   * Creates the main application window and initializes its starting view.
+   *
+   * @return the configured application window
+   */
   public JFrame build() {
     final JFrame application = new JFrame("Shelf Finder");
 
