@@ -29,8 +29,10 @@ public class SearchInteractor implements SearchInputBoundary {
           searchPresenter.prepareFailView("Number of records must be at most 10.");
           return;
         }
-
-        this.API.changeState(searchInputData.getSearchByTitle());
+        APIInterface otherAPI = this.API.changeState(searchInputData.getSearchByTitle());
+        if (!otherAPI.getClass().isInstance(this.API)) {
+          this.API = otherAPI;
+        }
 
         List<Book> books = API.get((searchInputData.getTopic()), numRecords);
         if (books == null) {

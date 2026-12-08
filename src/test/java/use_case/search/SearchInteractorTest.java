@@ -1,5 +1,6 @@
 package use_case.search;
 
+import app.APIState;
 import app.APITopicState;
 import entity.Book;
 
@@ -28,16 +29,16 @@ public class SearchInteractorTest {
 
   @Test
   void SuccessTest() {
-    SearchInputData inputData = new SearchInputData("english", "10");
+    SearchInputData inputData = new SearchInputData("english", "10", false);
     OutputRecorder recorder = new OutputRecorder();
 
-    class FakeAPITopicState extends APITopicState {
+    class FakeAPIState extends APITopicState {
       @Override
-      public List<Book> getByTopic(String topic, int numRecords) {
+      public List<Book> get(String topic, int numRecords) {
         return new ArrayList<>(List.of(new Book("1", "title", "author", "callNumber")));
       }
     }
-    SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPITopicState());
+    SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPIState());
 
     interactor.execute(inputData);
 
@@ -53,7 +54,7 @@ public class SearchInteractorTest {
 
   @Test
   void NumRecordTooLowFailTest() {
-    SearchInputData inputData = new SearchInputData("english", "0");
+    SearchInputData inputData = new SearchInputData("english", "0", false);
     OutputRecorder recorder = new OutputRecorder();
 
     SearchInputBoundary interactor = new SearchInteractor(recorder, new APITopicState());
@@ -64,7 +65,7 @@ public class SearchInteractorTest {
 
   @Test
   void NumRecordTooHighFailTest() {
-    SearchInputData inputData = new SearchInputData("english", "11");
+    SearchInputData inputData = new SearchInputData("english", "11", false);
     OutputRecorder recorder = new OutputRecorder();
 
     SearchInputBoundary interactor = new SearchInteractor(recorder, new APITopicState());
@@ -75,17 +76,17 @@ public class SearchInteractorTest {
 
   @Test
   void APIFailTest() {
-    SearchInputData inputData = new SearchInputData("english", "1");
+    SearchInputData inputData = new SearchInputData("english", "1", false);
     OutputRecorder recorder = new OutputRecorder();
 
-    class FakeAPITopicState extends APITopicState {
+    class FakeAPIState extends APITopicState {
       @Override
-      public List<Book> getByTopic(String topic, int numRecords) {
+      public List<Book> get(String topic, int numRecords) {
         return null;
       }
     }
 
-    SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPITopicState());
+    SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPIState());
     interactor.execute(inputData);
 
     assertEquals("Unable to retrieve books. Try again.", recorder.fail);
@@ -93,17 +94,17 @@ public class SearchInteractorTest {
 
   @Test
   void NoBooksFoundFailTest() {
-    SearchInputData inputData = new SearchInputData("english", "1");
+    SearchInputData inputData = new SearchInputData("english", "1", false);
     OutputRecorder recorder = new OutputRecorder();
 
-    class FakeAPITopicState extends APITopicState {
+    class FakeAPIState extends APITopicState {
       @Override
-      public List<Book> getByTopic(String topic, int numRecords) {
+      public List<Book> get(String topic, int numRecords) {
         return new ArrayList<>();
       }
     }
 
-    SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPITopicState());
+    SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPIState());
     interactor.execute(inputData);
 
     assertEquals("No books found in Robarts. Try another topic.", recorder.fail);
@@ -111,7 +112,7 @@ public class SearchInteractorTest {
 
   @Test
   void NumRecordsIsStringFailTest() {
-    SearchInputData inputData = new SearchInputData("english", "a");
+    SearchInputData inputData = new SearchInputData("english", "a", false);
     OutputRecorder recorder = new OutputRecorder();
 
     SearchInputBoundary interactor = new SearchInteractor(recorder, new APITopicState());
