@@ -1,6 +1,7 @@
 package use_case.search;
 
 import app.APIState;
+import app.APITitleState;
 import app.APITopicState;
 import entity.Book;
 
@@ -38,7 +39,8 @@ public class SearchInteractorTest {
         return new ArrayList<>(List.of(new Book("1", "title", "author", "callNumber")));
       }
     }
-    SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPIState());
+    SearchInputBoundary interactor =
+        new SearchInteractor(recorder, new FakeAPIState(), new APITitleState());
 
     interactor.execute(inputData);
 
@@ -57,7 +59,8 @@ public class SearchInteractorTest {
     SearchInputData inputData = new SearchInputData("english", "0", false);
     OutputRecorder recorder = new OutputRecorder();
 
-    SearchInputBoundary interactor = new SearchInteractor(recorder, new APITopicState());
+    SearchInputBoundary interactor =
+        new SearchInteractor(recorder, new APITopicState(), new APITitleState());
     interactor.execute(inputData);
 
     assertEquals("Number of records must be at least one.", recorder.fail);
@@ -68,7 +71,8 @@ public class SearchInteractorTest {
     SearchInputData inputData = new SearchInputData("english", "11", false);
     OutputRecorder recorder = new OutputRecorder();
 
-    SearchInputBoundary interactor = new SearchInteractor(recorder, new APITopicState());
+    SearchInputBoundary interactor =
+        new SearchInteractor(recorder, new APITopicState(), new APITitleState());
     interactor.execute(inputData);
 
     assertEquals("Number of records must be at most 10.", recorder.fail);
@@ -86,7 +90,8 @@ public class SearchInteractorTest {
       }
     }
 
-    SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPIState());
+    SearchInputBoundary interactor =
+        new SearchInteractor(recorder, new FakeAPIState(), new APITitleState());
     interactor.execute(inputData);
 
     assertEquals("Unable to retrieve books. Try again.", recorder.fail);
@@ -104,7 +109,8 @@ public class SearchInteractorTest {
       }
     }
 
-    SearchInputBoundary interactor = new SearchInteractor(recorder, new FakeAPIState());
+    SearchInputBoundary interactor =
+        new SearchInteractor(recorder, new FakeAPIState(), new APITitleState());
     interactor.execute(inputData);
 
     assertEquals("No books found in Robarts. Try another topic.", recorder.fail);
@@ -115,9 +121,32 @@ public class SearchInteractorTest {
     SearchInputData inputData = new SearchInputData("english", "a", false);
     OutputRecorder recorder = new OutputRecorder();
 
-    SearchInputBoundary interactor = new SearchInteractor(recorder, new APITopicState());
+    SearchInputBoundary interactor =
+        new SearchInteractor(recorder, new APITopicState(), new APITitleState());
     interactor.execute(inputData);
 
     assertEquals("Number of records must be an integer.", recorder.fail);
+  }
+  @Test
+  void TestSetters() {
+    SearchInputData inputData = new SearchInputData("english", "10", false);
+    OutputRecorder recorder = new OutputRecorder();
+
+    class FakeAPIState extends APITopicState {
+      @Override
+      public List<Book> get(String topic, int numRecords) {
+        return new ArrayList<>(List.of(new Book("1", "title", "author", "callNumber")));
+      }
+    }
+    SearchInputBoundary interactor =
+            new SearchInteractor(recorder, null, null);
+
+    interactor.setTopicAPI(new FakeAPIState());
+    interactor.setTitleAPI(new APITitleState());
+    interactor.execute(inputData);
+
+    assertInstanceOf(List.class, recorder.success.getBooks());
+    assertTrue(recorder.success.getBooks().size() >= 1);
+    assertTrue(recorder.success.getBooks().size() <= 1);
   }
 }

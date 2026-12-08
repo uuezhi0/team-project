@@ -7,12 +7,14 @@ import java.util.List;
 
 public class SearchInteractor implements SearchInputBoundary {
   private SearchOutputBoundary searchPresenter;
-  private APIInterface API;
+  private APIInterface topicAPI;
+  private APIInterface titleAPI;
 
-  public SearchInteractor(SearchOutputBoundary searchPresenter, APIInterface api) {
+  public SearchInteractor(SearchOutputBoundary searchPresenter, APIInterface topicApi, APIInterface titleApi) {
 
     this.searchPresenter = searchPresenter;
-    this.API = api;
+    this.topicAPI = topicApi;
+    this.titleAPI = titleApi;
   }
 
   public void execute(SearchInputData searchInputData) {
@@ -29,12 +31,9 @@ public class SearchInteractor implements SearchInputBoundary {
           searchPresenter.prepareFailView("Number of records must be at most 10.");
           return;
         }
-        APIInterface otherAPI = this.API.changeState(searchInputData.getSearchByTitle());
-        if (!otherAPI.getClass().isInstance(this.API)) {
-          this.API = otherAPI;
-        }
+        APIInterface api = searchInputData.getSearchByTitle() ? titleAPI : topicAPI;
 
-        List<Book> books = API.get((searchInputData.getTopic()), numRecords);
+        List<Book> books = api.get((searchInputData.getTopic()), numRecords);
         if (books == null) {
           searchPresenter.prepareFailView("Unable to retrieve books. Try again.");
           return;
@@ -52,7 +51,10 @@ public class SearchInteractor implements SearchInputBoundary {
     }
   }
 
-  public void setAPI(APIInterface api) {
-    this.API = api;
+  public void setTopicAPI(APIInterface api) {
+    this.topicAPI = api;
+  }
+  public void setTitleAPI(APIInterface api) {
+    this.titleAPI = api;
   }
 }

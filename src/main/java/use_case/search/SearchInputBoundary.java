@@ -6,5 +6,6 @@ public interface SearchInputBoundary {
 
   void execute(SearchInputData searchInputData);
 
-  void setAPI(APIInterface api);
+  void setTopicAPI(APIInterface api);
+  void setTitleAPI(APIInterface api);
 }
