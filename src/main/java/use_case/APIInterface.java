@@ -10,12 +10,6 @@ public interface APIInterface {
 
   List<Book> get(String title, int numRecords);
 
-  default APIInterface changeState(boolean searchByTitle) {
-    if(searchByTitle) {
-      return new APITitleState();
-    }
-    return new APITopicState();
-  }
 
 
 }
