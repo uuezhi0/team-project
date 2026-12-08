@@ -191,7 +191,26 @@ E-books carry an `AVE` field instead of `AVA` and are skipped, since they aren't
 ---
 ## How to Run
 [Instructions for running the program.]
-// TODO
+### Requirements
+- Java JDK 11 or later
+- Maven
+- Internet connection (to access UofT Libraries catalogue)
+
+### Running Application
+1. Clone the repository.
+2. Open the project in IntelliJ IDEA as a Maven project.
+3. Allow Maven to download required dependencies.
+4. Navigate to `src/main/java/app/Main.java`.
+5. Run the `main` method.
+
+### Running Tests
+Run `mvn test` from the project root; alternatively you may run the tests under `src/test/java` using IntelliJ IDEA.
+
+### Data Persistence
+The application auto-creates `reading_list.json` in the working directory when a reading list is saved. Saved books
+are restored when app is reopened.
+
+Classification and Robarts Library floor data are included in `src/main/resources`.
 
 ---
 ## Notes
