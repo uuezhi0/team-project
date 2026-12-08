@@ -74,7 +74,7 @@ Additional functionality: Users can also enter a topic to discover related class
 **Lead:** Ayesha Abdul-Cader
  
 **Main Flow:**
-1. The student selects a book from search results, or enters a call number.
+1. The student enters a call number (e.g. copied from a search result).
 2. The system finds the section of the Robarts stacks whose call number range includes it.
 3. The system shows the floor, the colour of the section, and the call number range shelved there.
 
@@ -147,7 +147,7 @@ https://ca01.alma.exlibrisgroup.com/view/sru/01UTORONTO_INST?version=1.2&operati
  
 **How it is used in the program:**
 - **Search by Topic** sends a subject query and builds a `Book` from each record held in the Robarts stacks.
-- **Find It in Robarts** takes a book's Robarts call number from those records and looks it up in our own floor table (`floors.csv`), which isn't part of the API.
+- **Find It in Robarts** takes a book's Robarts call number from those records and looks it up in our own floor table (`robarts_floors.csv`), which isn't part of the API.
 - **Save a Book to a Reading List** stores each book's catalogue ID (MMS ID) so the saved book can be identified later.
 Each response is a list of MARC21 records in XML. The fields we read are:
  
