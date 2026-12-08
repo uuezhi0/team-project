@@ -183,8 +183,12 @@ E-books carry an `AVE` field instead of `AVA` and are skipped, since they aren't
 ---
 ## Design Diagrams
 ### UML Class Diagram
-[Search use case UML](https://github.com/uuezhi0/team-project/blob/main/SearchUseCaseUML.png)
-// TODO
+**Search Use Case**
+![Search Use Case UML](images/SearchUseCaseUML.png)
+
+**Explain Call Number**
+
+![Classification Explorer UML](images/ExplainCallNumberUML.png)
 
 **Find It in Robarts**
 
