@@ -8,10 +8,6 @@ The readme should include information such as:
 - information about the API(s) that your project uses 
 - screenshots or animations demonstrating current functionality
 
-By keeping this README up-to-date,
-your team will find it easier to prepare for the final presentation
-at the end of the term.
-
 # Project Name: Robarts Shelf Finder
 ## Team Information
 ### Team Members
@@ -36,7 +32,11 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 ### User Story 3
 “As a user, I want to see which floor a book’s call number is on, so I can go straight to the right part of the stacks.”
 ### User Story 4
-“As a user, I want to save books to a list that’s still there next time I open the app, so I can collect sources over several visits.”
+“As a user, I want to save books to a list, so I can record the books I am interested in.”
+### User Story 5
+“As a user, I want to remove books from a list, so I can remove books irrelevant to my current search goal.”
+### User Story 6
+“As a user, I want to keep a list that’s still there next time I open the app, so I can collect sources over several visits.”
 
 ---
 ## Use Cases
@@ -44,7 +44,7 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 **Lead:** Maria Eduarda Melo Queiroz (Duda)
  
 **Main Flow:**
-1. The student enters a call number (e.g. QA76.73).
+1. The user enters a call number (e.g. QA76.73).
 2. The system checks that it is a valid Library of Congress call number.
 3. The system shows the subjects the call number belongs to, from the broadest class to the most specific (e.g. *Q: Science → QA: Mathematics → QA76: Computer science*).
 
@@ -55,7 +55,7 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 **Lead:** David Shen
  
 **Main Flow:**
-1. The student enters a topic.
+1. The user enters a topic.
 2. The system searches the U of T Libraries catalogue for books on that topic.
 3. The system keeps only books held in the Robarts stacks.
 4. The system shows the matching books with title, author, year and call number, in shelf order.
@@ -63,12 +63,12 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 **Alternative Flows:**
 - The topic is empty → The system asks for a topic.
 - No Robarts books match → The system says so and suggests a broader topic.
-- The catalogue can't be reached → The system says so and asks the student to try again.
+- The catalogue can't be reached → The system says so and asks the user to try again.
 ### Use Case 3: Find It in Robarts
 **Lead:** Ayesha Abdul-Cader
  
 **Main Flow:**
-1. The student selects a book from search results, or enters a call number.
+1. The user selects a book from search results, or enters a call number.
 2. The system finds the section of the Robarts stacks whose call number range includes it.
 3. The system shows the floor, the colour of the section, and the call number range shelved there.
 
@@ -79,37 +79,52 @@ especially first-years and anyone new to Robarts, and for library staff answerin
 **Lead:** Emma Yuezhi Liu
  
 **Main Flow:**
-1. The student selects a book from search results and asks to save it.
+1. The user selects a book from search results and asks to save it.
 2. The system adds the book to the reading list and stores the list.
 3. The system confirms the book was saved.
-4. When the student reopens the app, the saved books are still in the reading list.
+4. When the user reopens the app, the saved books are still in the reading list.
 
 **Alternative Flows:**
 - The book is already in the reading list → The system says so, and the list is unchanged.
-- The list can't be stored → The system says the book wasn't saved and that the student may try again.
+- The list can't be stored → The system says the book wasn't saved and that the user may try again.
 ### Use Case 5: Remove a Book from the Reading List
 **Lead:** Emma Yuezhi Liu
 
 **Main Flow:**
-1. The student selects a book from the reading list and asks to remove it.
+1. The user selects a book from the reading list and asks to remove it.
 2. The system removes the book from the reading list and stores the list.
-3. When the student reopens the app, the reading list preserves the change..
+3. The system shows the updated reading list and confirms the book was removed.
+4. When the user reopens the app, the book is still gone.
 
 **Alternative Flows:**
-- The book is already in the reading list → The system says so, and the list is unchanged.
-- The list can't be stored → The system says the book wasn't saved and that the student may try again.
-// TODO: make edits to alt. flow
+- The book is no longer in the reading list → The system says so, and the list is unchanged.
+- The list can't be stored → The system says the book wasn't removed and that the user may try again.
+### Use Case 6: Load Reading List
+**Lead:** Emma Yuezhi Liu
+
+**Main Flow:**
+1. The user opens the app.
+2. The system retrieves the reading list the user saved earlier.
+3. The system shows the saved books in the reading list.
+
+**Alternative Flows:**
+- The user has never saved a book (e.g. first time using app) -> The system shows an empty reading list.
+- The saved list can't be read -> The system says the saved list couldn't be loaded and shows an empty reading list.
 
 ---
 ## Entities
 ### Entity 1: Book
+A book from the U of T catalogue: book ID, title, author, and call number. The book ID is the identifier for a book, so
+the same book is never saved twice.
 
 ### Entity 2: CallNumber
 A Library of Congress call number split into its parts: class letters (`PN`), class number (`6728`), cutters (`P4`, `S245515`) and any remainder (`2013`). Call numbers can be compared, so they can be put in shelf order and checked against a range. Class-only values like `DA` are allowed.
 
-### Entity 3: 
+### Entity 3: Classification
+// TODO (Duda)
 
-### Entity 4:
+### Entity 4: ReadingList
+Books saved by the user. It can add and remove a book.
 
 ### Entity 5: FloorSection
 One colour-coded section of the Robarts stacks: its floor, colour, and the first and last call numbers shelved there. Can tell whether a call number falls inside it.
@@ -160,11 +175,16 @@ E-books carry an `AVE` field instead of `AVA` and are skipped, since they aren't
 ## Design Diagrams
 ### UML Class Diagram
 [Search use case UML](https://github.com/uuezhi0/team-project/blob/main/SearchUseCaseUML.png)
+// TODO
 
 ### Sequence Diagrams
+// TODO
+
 ---
 ## How to Run
 [Instructions for running the program.]
+// TODO
 ---
 ## Notes
 [Any additional project information.]
+// TODO
